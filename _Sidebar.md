@@ -3,7 +3,7 @@
 [Git and GitHub](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-&-GitHub)    
 [Online Lessons]()   
 [Coding Principals](https://github.com/BNU-CO453/ConsoleApps15/wiki/Coding-Principles)    
-[Wiki Documentation]()    
+[Wiki Documentation](https://github.com/BNU-CO453/ConsoleApps15/wiki/Wiki-Documentation)    
 [Example Home Page]()   
 ## Apps Part A
 [App01: Distance Converter]()   
