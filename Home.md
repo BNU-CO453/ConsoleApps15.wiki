@@ -5,10 +5,10 @@
 | 01 | 01 Feb | <a href="#" target="_blank">PPT-01: C# Input, Output & Arithmetic<a/> | [Start App01: Distance Converter](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01:--LabClass) |
 | 02 | 08 Feb | [PPT-02: Selection, Return Values & Parameters](https://www.youtube.com/watch?v=x4oNbtHxDqg&t=2612s&ab_channel=NicholasDay) | Continue App01 [Start App02: BMI]() |
 | 03 | 15 Feb | Workshop | Continue App01 and App02 |
-| 04 | 22 Feb | [PPT-03: Test Driven Development]() | End App01, End App02, [Start App03: Student Marks]() |
-| 05 | 01 Mar | Workshop | Continue App03  |
-| 06 | 08 Mar | [PPT-04: Inheritance & Polymorphism]()  | [Start App04: Social Network]() |
-| 07 | 15 Mar | [PPT-05: Design Patterns]() |  [Start App05: RPS Game]() |
+| 04 | 22 Feb | [PPT-03: Repetition & Arrays]() | End App01, End App02, [Start App03: Student Marks]() |
+| 05 | 01 Mar | [PPT-04: Test Driven Development]() | Continue App03  |
+| 06 | 08 Mar | [PPT-05: Inheritance & Polymorphism]()  | [Start App04: Social Network]() |
+| 07 | 15 Mar | [PPT-06: Design Patterns]() |  [Start App05: RPS Game]() |
 | 08 | 22 Mar | Workshop | Continue App05  |
 | 3 Weeks | **EASTER VACATION** |
 | 09 | 19 Apr | [PPT-07: Windows Forms]() | **End App05**, Start App06: RPS Form |
