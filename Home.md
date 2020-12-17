@@ -7,7 +7,7 @@
 | 03 | 15 Feb | Workshop | Continue App01 and App02 |
 | 04 | 22 Feb | [PPT-03: Repetition & Arrays]() | End App01, End App02, [Start App03: Student Marks]() |
 | 05 | 01 Mar | [PPT-04: Test Driven Development]() | Continue App03  |
-| 06 | 08 Mar | [PPT-05: Inheritance & Polymorphism]()  | [Start App04: Social Network]() |
+| 06 | 08 Mar | [PPT-05: Inheritance & Polymorphism]()  | **End App03** [Start App04: Social Network]() |
 | 07 | 15 Mar | [PPT-06: Design Patterns]() |  [Start App05: RPS Game]() |
 | 08 | 22 Mar | Workshop | Continue App05  |
 | 3 Weeks | **EASTER VACATION** |
