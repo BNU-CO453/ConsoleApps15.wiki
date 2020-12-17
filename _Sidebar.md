@@ -2,7 +2,7 @@
 [Module Scheme](https://github.com/BNU-CO453/ConsoleApps15/wiki)   
 [Git and GitHub](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-&-GitHub)    
 [Online Lessons]()   
-[Coding Principals]()    
+[Coding Principals](https://github.com/BNU-CO453/ConsoleApps15/wiki/Coding-Principles)    
 [Wiki Documentation]()    
 [Example Home Page]()   
 ## Apps Part A
