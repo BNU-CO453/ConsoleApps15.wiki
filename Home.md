@@ -10,7 +10,7 @@
 | 06 | 08 Mar | [PPT-05: Inheritance & Polymorphism]()  | **End App03** [Start App04: Social Network]() |
 | 07 | 15 Mar | [PPT-06: Design Patterns]() |  **End App04** [Start App05: RPS Game]() |
 | 08 | 22 Mar | Workshop | Continue App05  |
-| 3 Weeks | **EASTER VACATION** |
+|  |  | 3 Weeks | **EASTER VACATION** |
 | 09 | 19 Apr | [PPT-07: Windows Forms]() | **End App05**, [Start App06: RPS Form]() |
 | 10 | 26 Apr | Workshop | Continue App06 |
 | 11 | 03 May | [PPT-08: Simulations]() | **End App06**, [Start App07: Foxes & Rabbits]() |
