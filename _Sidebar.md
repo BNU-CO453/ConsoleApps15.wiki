@@ -1,10 +1,10 @@
 ### CO453 Module Index
 [Module Scheme](https://github.com/BNU-CO453/ConsoleApps15/wiki)   
-[Git and GitHub](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Git-and-GitHub)    
-[Online Lessons](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Online-Lessons)   
-[Coding Principals](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Programming-Principles)    
-[Wiki Documentation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Wiki-Documentation)    
-[Example Home Page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Student-Home-Page)   
+[Git and GitHub](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-&-GitHub)    
+[Online Lessons]()   
+[Coding Principals]()    
+[Wiki Documentation]()    
+[Example Home Page]()   
 ## Apps Part A
 [App01: Distance Converter]()   
 [App02: BMI Calculator]()   
