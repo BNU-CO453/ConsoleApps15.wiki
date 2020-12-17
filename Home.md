@@ -8,13 +8,13 @@
 | 04 | 22 Feb | [PPT-03: Test Driven Development]() | End App01, End App02, [Start App03: Student Marks]() |
 | 05 | 01 Mar | Workshop | Continue App03  |
 | 06 | 08 Mar | [PPT-04: Inheritance & Polymorphism]()  | Start App04: Social Network |
-| 07 | 15 Mar |  |   |
-| 08 | 22 Mar | [Chapter 6 Sophisticated Behaviour 2](https://www.youtube.com/watch?v=NY33-ErTvjw&ab_channel=NicholasDay) |  Continue App05  |
+| 07 | 15 Mar | [PPT-05: Design Patterns]() |  Start App05: RPS Game |
+| 08 | 22 Mar | Workshop | Continue App05  |
 | 3 Weeks | **EASTER VACATION** |
-| 09 | 19 Apr | [Chapter 7 Arrays](https://youtu.be/xs9HnwBAg14) | Continue App05 |
-| 10 | 26 Apr |  | |
-| 11 | 03 May |  | |
-| 12 | 10 May | Workshop |  |
-| 13 | 17 May | Workshop |  |
-| 14 | 24 May |  |   |
-| 15 | 31 May | | |
+| 09 | 19 Apr | PPT-07: Windows Forms | **End App05**, Start App06: RPS Form |
+| 10 | 26 Apr | Workshop | Continue App06 |
+| 11 | 03 May | PPT-08: Simulations | **End App06**, Start App07 |
+| 12 | 10 May | Workshop |  Continue App07 |
+| 13 | 17 May | PPT-09: ASP.NET MVC | Start App08: WebStockManager |
+| 14 | 24 May | Workshop | Continue App08  |
+| 15 | 31 May | FINAL SUBMISSION | **End App08**  |
