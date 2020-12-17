@@ -1,5 +1,6 @@
  
 
+# CO453 Applications Programming - Module Scheme 2021
 | Week No | Beginning | Subject | Application|
 | :---: | :---: | ---- | ---- |
 | 01 | 01 Feb | <a href="#" target="_blank">PPT-01: C# Input, Output & Arithmetic<a/> | [Start App01: Distance Converter](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01:--LabClass) |
@@ -10,11 +11,11 @@
 | 06 | 08 Mar | [PPT-05: Inheritance & Polymorphism]()  | **End App03** [Start App04: Social Network]() |
 | 07 | 15 Mar | [PPT-06: Design Patterns]() |  **End App04** [Start App05: RPS Game]() |
 | 08 | 22 Mar | Workshop | Continue App05  |
-|  |  | 3 Weeks | **EASTER VACATION** |
+| 3 | Weeks | **EASTER VACATION** | **EASTER VACATION** |
 | 09 | 19 Apr | [PPT-07: Windows Forms]() | **End App05**, [Start App06: RPS Form]() |
 | 10 | 26 Apr | Workshop | Continue App06 |
 | 11 | 03 May | [PPT-08: Simulations]() | **End App06**, [Start App07: Foxes & Rabbits]() |
 | 12 | 10 May | Workshop |  Continue App07 |
 | 13 | 17 May | [PPT-09: ASP.NET MVC]() | **End App07** [Start App08: WebStockManager]() |
 | 14 | 24 May | Workshop | Continue App08  |
-| 15 | 31 May | FINAL SUBMISSION | **End App08**  |
+| 15 | 31 May | **FINAL SUBMISSION** | **End App08**  |
