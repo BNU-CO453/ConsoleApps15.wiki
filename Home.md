@@ -15,6 +15,6 @@
 | 10 | 26 Apr | Workshop | Continue App06 |
 | 11 | 03 May | [PPT-08: Simulations]() | **End App06**, [Start App07: Foxes & Rabbits]() |
 | 12 | 10 May | Workshop |  Continue App07 |
-| 13 | 17 May | [PPT-09: ASP.NET MVC]() | Start App08: WebStockManager |
+| 13 | 17 May | [PPT-09: ASP.NET MVC]() | **End App07** [Start App08: WebStockManager]() |
 | 14 | 24 May | Workshop | Continue App08  |
 | 15 | 31 May | FINAL SUBMISSION | **End App08**  |
