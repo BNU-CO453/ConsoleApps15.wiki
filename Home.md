@@ -3,7 +3,7 @@
 # CO453 Applications Programming - Module Scheme 2021
 | Week No | Beginning | Subject | Application|
 | :---: | :---: | ---- | ---- |
-| 01 | 01 Feb | <a href="#" target="_blank">PPT-01: C# Input, Output & Arithmetic<a/> | [Start App01: Distance Converter](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01:--LabClass) |
+| 01 | 01 Feb | <a href="https://1drv.ms/p/s!AmiDMVNBuB8YhMBMx9Dq_oltObNKSg?e=388pdA" target="_blank">PPT-01: C# Input, Output & Arithmetic<a/> | [Start App01: Distance Converter](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01:--LabClass) |
 | 02 | 08 Feb | [PPT-02: Selection, Return Values & Parameters](https://www.youtube.com/watch?v=x4oNbtHxDqg&t=2612s&ab_channel=NicholasDay) | Continue App01 [Start App02: BMI]() |
 | 03 | 15 Feb | Workshop | Continue App01 and App02 |
 | 04 | 22 Feb | [PPT-03: Repetition & Arrays]() | **End App01**, **End App02**, [Start App03: Student Marks]() |
