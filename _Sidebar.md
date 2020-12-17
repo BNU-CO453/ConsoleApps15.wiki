@@ -4,7 +4,7 @@
 [Online Lessons]()   
 [Coding Principals](https://github.com/BNU-CO453/ConsoleApps15/wiki/Coding-Principles)    
 [Wiki Documentation](https://github.com/BNU-CO453/ConsoleApps15/wiki/Wiki-Documentation)    
-[Example Home Page]()   
+[Example Home Page](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)   
 ## Apps Part A
 [App01: Distance Converter]()   
 [App02: BMI Calculator]()   
