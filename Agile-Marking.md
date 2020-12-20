@@ -30,7 +30,7 @@ For each of the Apps students will be awarded by their tutor marks for each of t
 3. **Coding:** The quality of the code written.
 4. **Documentation:** requirements, analysis, design, testing and evaluation
 
-![Marks Summary](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/CW1A-2.jpg)
+![Marks Summary](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Marking4.jpg)
 
 The mark for functionality is the most important in line with the Agile Principles.  The software must work!  If only half of the features for that week work, then the maximum mark for that week will be limited to 50%.  
 In App01 the testing will be worth 60% and the Code quality worth 40% as there is very little coding.
