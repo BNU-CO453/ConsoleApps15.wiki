@@ -1,0 +1,28 @@
+# App01: Distance Converter
+## Description
+This App allows the user to convert distances measured in one unit of distance into another unit of distance, for example it will convert a distance measured in miles into the same distance measured in feet.
+## Features Stage 1
+The application should:-
+1. Output a heading with the name of the application and the name of the programmer.
+2. Input any valid distance measured in miles
+3. Convert that distance into feet
+4. Output the equivalent distance in feet
+The input and output should accept numbers that include the decimal point, and this app can use the fact that 1.0 miles is exactly 5280 feet.
+## Features Stage 2
+The application should:-
+1. Output a heading with the name of the application and the name of the programmer.
+2. Input miles and convert it to feet.
+3. Input feet and convert it to miles
+4. Input miles and convert it to metres
+This app can use the fact that 1.0 miles contains 1609.34 metres
+## Features Stage 3
+The Application should:
+1. Output a heading with the name of the application and the name of the programmer.
+2. Prompt the user to select which unit to convert from (Miles, Feet or Metres)
+3. Prompt the user to select which unit to convert to (Miles, feet or Metres)
+4. Convert the from distance entered into the to distance using the selected units.
+5. Output the distance in the to distance units.
+## Design: UML Activity Diagram
+## Testing
+## Evaluation
+
