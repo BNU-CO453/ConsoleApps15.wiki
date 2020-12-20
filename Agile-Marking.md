@@ -35,7 +35,7 @@ For each of the Apps students will be awarded by their tutor marks for each of t
 The mark for functionality is the most important in line with the Agile Principles.  The software must work!  If only half of the features for that week work, then the maximum mark for that week will be limited to 50%.  
 In App01 the testing will be worth 60% and the Code quality worth 40% as there is very little coding.
 
-As an example the fictitious student Abdol Diaz only got 50% of the features to work, made a couple of quality mistakes (the marking of quality starts generous but gets more rigorous later), and did well in testing.  The overall mark is 43%.
+As an example the student only got 50% of the features to work, made a couple of quality mistakes (the marking of quality starts generous but gets more rigorous later), and did well in testing.  The overall mark could be 43%.
 
 Students must raise any issues over marking with their tutor during the weekly lessons.  Tutors can make mistakes, but usually the tutor will be able to explain why your marks are not as high as you would like.
 
