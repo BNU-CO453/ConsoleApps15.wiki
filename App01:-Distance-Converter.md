@@ -30,11 +30,26 @@ The Application should:
 ## Design: UML Class Diagram (10 Marks)
 *The student should add a Class diagram of the completed App01 here*
 ![App01 Class Diagram]()
-## Testing
-### Example Screen Shot
+## Testing: Screen Shots
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
-### Black Box Testing (34 Marks)
-
+## Testing: Black Box (22 Marks)
+## Valid Data
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Miles to Feet | miles = 1.0 | 5280 |  | |
+| 02 | Miles to Feet | miles = 2.0 | 10560 |  | |
+| 03 | Feet to Miles | feet = 5280 | 1.0 |  | |
+| 04 | Miles to Metres | feet = 10560 | 2.0 |  | |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | |
+| 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | |
+| 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
+## Invalid Data
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
+| 02 | Invalid unit | choice = 55 | Error Message |  | |
+| 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
