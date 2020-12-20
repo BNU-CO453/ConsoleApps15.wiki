@@ -16,7 +16,7 @@
 ## Repo Part C
 [App08: WebStockManager]()     
 ## Marking
-[Agile Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Agile-Marking)   
+[Agile Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Agile-Marking)   
 [Functionality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/2.-Marking:-Function)   
 [Testing Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/3.-Marking:-Testing)  
 [Quality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Marking:-Quality)   
