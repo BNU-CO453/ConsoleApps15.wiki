@@ -27,10 +27,19 @@ The Application should:
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/AD_MilesToFeet.jpg)
 ### Stage 3
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
-## Design: UML Class Diagram
+## Design: UML Class Diagram (10 Marks)
+*The student should add a Class diagram of the completed App01 here*
 ![App01 Class Diagram]()
 ## Testing
 ### Example Screen Shot
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
-## Evaluation
+### Black Box Testing (34 Marks)
+
+## Evaluation (10 Marks)
+*The student should add five limitations or useful extensions that could be added to the application*
+1. Improvement, Extension or limitation
+2. Improvement, Extension or limitation
+3. Improvement, Extension or limitation
+4. Improvement, Extension or limitation
+5. Improvement, Extension or limitation
 
