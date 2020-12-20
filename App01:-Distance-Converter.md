@@ -28,5 +28,7 @@ The Application should:
 ### Stage 3
 ![Activity Diagram]()
 ## Testing
+### Example Screen Shot
+![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
 ## Evaluation
 
