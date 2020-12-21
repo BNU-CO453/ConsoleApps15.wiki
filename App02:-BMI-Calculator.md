@@ -30,5 +30,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ## Testing
 ### Example Screen Shot
 ### BMI Chart Used
+![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box Tests
 ## Evaluation
