@@ -8,6 +8,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Muscle Builders
 4. BAME: Black, Asian and other minority ethnic groups.
 ## Features
+1. Output a heading and a introduction explaining the application
 1. Allow the use a choice of imperial (weight in stones and pounds, height in feet and inches) or metric units (weight in Kg, and height in metres)
 2. Prompts the use to enter their weight and height.
 3. Calculates and displays their BMI value.
@@ -27,9 +28,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ## Design
 ### UML Activity Diagram
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
+### UML Class Diagram (10 Marks)
+*The student should add a full class diagram here*
 ## Testing
-### Example Screen Shot
+### Example Screen Shot (10 Marks)
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
-### Black Box Tests
-## Evaluation
+### Black Box Tests (xx Marks)
+## Evaluation (10 Marks)
