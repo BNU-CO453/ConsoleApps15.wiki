@@ -11,10 +11,13 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 1. Allow the use a choice of imperial (weight in stones and pounds, height in feet and inches) or metric units (weight in Kg, and height in metres)
 2. Prompts the use to enter their weight and height.
 3. Calculates and displays their BMI value.
+    * BMI = (weight in kg) / (height in metres)<sup>2</sup>
+    * BMI = (weight in pounds) x 703 / (height in inches)<sup>2</sup>
 4. Outputs the WHO (World Health Organisation) weight status as illustrated below
 5. Displays a message explaining to BAME groups their extra risks.
-| WHO Weight Status | BMI kg/m2 |
-|-----|-------|
+
+| WHO Weight Status | BMI kg/m<sup>2</sup> |
+| ----- | ------- |
 | Underweight | < 18.50 |
 | Normal      | 18.5 - 24.9 |
 | Overweight  | 25.0 - 29.9 |
