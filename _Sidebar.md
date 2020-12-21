@@ -6,7 +6,7 @@
 [Example Home Page](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)   
 ## Repo Part A
 [App01: Distance Converter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01:-Distance-Converter)   
-[App02: BMI Calculator]()   
+[App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02:-BMI-Calculator)   
 [App03: Student Marks]()   
 [App04: Social Network]()  
 [App05: RPS Game]() 
