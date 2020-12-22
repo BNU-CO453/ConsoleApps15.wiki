@@ -15,9 +15,9 @@ The application should:
 7. Ask the player at the end of a game if they want to play again.
 8. Restart the game if required.
 ## Design
-### UML: Use Case Diagram (10 Marks)
+### UML: Use Case Diagram (28 Marks)
 *to be inserted by the student*
-### UML: Class Diagram (10 Marks)
+### UML: Class Diagram (28 Marks)
 *to be inserted by the student*
 ## Testing
 ### Example Screen Shots of each feature
