@@ -1,0 +1,21 @@
+# App04: Social Network - Inheritance
+## Description
+This application is the first version of a system that will allow users to post messages and photos that other users can view and like. (Any similarities to FaceBook is purely coincidental!)
+## Features
+The user can:-
+1. Add messages to the posts.
+2. Add images or photos to the posts.
+3. Save the posts in a list.
+4. Display the posts in date/time order
+5. Display the posts of a particular user
+6. Remove a post.
+7. Add comments to a post.
+8. Like and unlike posts.
+## Design
+### UML: Use Case Diagram
+*to be inserted by the student*
+### UML: Class Diagram
+*to be inserted by the student*
+## Testing
+### Screen Shots of Each Feature
+
