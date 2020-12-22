@@ -6,7 +6,7 @@
 | 01 | 01 Feb | <a href="https://1drv.ms/p/s!AmiDMVNBuB8YhMBMx9Dq_oltObNKSg?e=388pdA" target="_blank">PPT-01: C# Input, Output & Arithmetic<a/> | [App01: Distance Converter]() |  |
 | 02 | 08 Feb | [PPT-02: Selection, Return Values & Parameters](https://1drv.ms/p/s!AmiDMVNBuB8YhMBvHHmg4ST5PFS9Xg?e=w8DGvA) | App01 [App02: BMI]() | |
 | 03 | 15 Feb | Workshop | App01 and App02 | |
-| 04 | 22 Feb | [PPT-03: Repetition & Arrays]() | [App03: Student Marks]() |  **End App01**, **End App02**, | 
+| 04 | 22 Feb | [PPT-03: Repetition & Arrays](https://1drv.ms/p/s!AmiDMVNBuB8YhMFA2sBpVVCPjHsZQg?e=tWrpzc) | [App03: Student Marks]() |  **End App01**, **End App02**, | 
 | 05 | 01 Mar | [PPT-04: Test Driven Development]() | App03  | |
 | 06 | 08 Mar | [PPT-05: Inheritance & Polymorphism]()  | [Start App04: Social Network]() | **End App03**  |
 | 07 | 15 Mar | [PPT-06: Design Patterns]() |  [Start App05: RPS Game]() | **End App04** 
