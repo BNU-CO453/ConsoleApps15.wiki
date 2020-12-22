@@ -7,6 +7,14 @@ The first version of this application will allow a tutor to enter a single mark 
 3. Display a list of the students together with their mark and their grade
 3. Calculate and display the mean mark, the minimum mark and the maximum mark
 4. Calculate and display a grade profile (the percentage of students obtaining each grade)
+
+| Mark Range | Grade | Classification |
+| :----: | :----: | ---- |
+| 70-100 | A | First Class |
+| 60-69 | B | Upper Second Class |
+| 50-59 | C | Lower Second Class |
+| 40-49 | D | Third Class |
+| 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram
 *to be inserted by the student*
