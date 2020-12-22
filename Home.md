@@ -8,7 +8,7 @@
 | 03 | 15 Feb | Workshop | App01 and App02 | |
 | 04 | 22 Feb | [PPT-03: Repetition & Arrays](https://1drv.ms/p/s!AmiDMVNBuB8YhMFA2sBpVVCPjHsZQg?e=tWrpzc) | [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03:-Student-Marks) |  **End App01**, **End App02**, | 
 | 05 | 01 Mar | [PPT-04: Test Driven Development]() | App03  | |
-| 06 | 08 Mar | [PPT-05: Inheritance & Polymorphism]()  | [Start App04: Social Network]() | **End App03**  |
+| 06 | 08 Mar | [PPT-05: Inheritance & Polymorphism]()  | [Start App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network) | **End App03**  |
 | 07 | 15 Mar | [PPT-06: Design Patterns]() |  [Start App05: RPS Game]() | **End App04** 
 | 08 | 22 Mar | Workshop | Continue App05  | |
 | 3 | Weeks | **EASTER VACATION** | **EASTER VACATION** | |
