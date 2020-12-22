@@ -15,9 +15,18 @@ The application should:
 7. Ask the player at the end of a game if they want to play again.
 8. Restart the game if required.
 ## Design
-### UML: Use Case Diagram
+### UML: Use Case Diagram (10 Marks)
 *to be inserted by the student*
-### UML: Class Diagram
+### UML: Class Diagram (10 Marks)
 *to be inserted by the student*
 ## Testing
 ### Example Screen Shots of each feature
+### Black Box Testing
+*to be inserted by the student*
+## Evaluation (10 Marks)
+*The student should add five limitations or useful extensions that could be added to the application*
+1. Improvement, Extension or limitation
+2. Improvement, Extension or limitation
+3. Improvement, Extension or limitation
+4. Improvement, Extension or limitation
+5. Improvement, Extension or limitation
