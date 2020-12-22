@@ -8,7 +8,7 @@
 [App01: Distance Converter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01:-Distance-Converter)   
 [App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02:-BMI-Calculator)   
 [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03:-Student-Marks)   
-[App04: Social Network]()  
+[App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network)  
 [App05: RPS Game]() 
 ## Repo Part B
 [App06: RPS GUI]()  
