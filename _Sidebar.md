@@ -1,7 +1,7 @@
 ### CO453 Module Index
 [Module Scheme](https://github.com/BNU-CO453/ConsoleApps15/wiki)   
-[Git and GitHub](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-&-GitHub)
-[Coding Guide](https://github.com/BNU-CO453/ConsoleApps15/wiki/Coding-Guide-C%23)    
+[Git and GitHub](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-&-GitHub)    
+[Coding Guide](https://github.com/BNU-CO453/ConsoleApps15/wiki/Coding-Guide-C%23)       
 [Online Lessons]()   
 [Wiki Documentation](https://github.com/BNU-CO453/ConsoleApps15/wiki/Wiki-Documentation)    
 [Example Home Page](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)   
