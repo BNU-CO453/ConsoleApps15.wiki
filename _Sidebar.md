@@ -1,6 +1,7 @@
 ### CO453 Module Index
 [Module Scheme](https://github.com/BNU-CO453/ConsoleApps15/wiki)   
 [Git and GitHub](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-&-GitHub)    
+[Visual Studio 2019](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Studio-2019)     
 [Coding Guide](https://github.com/BNU-CO453/ConsoleApps15/wiki/Coding-Guide-C%23)       
 [Online Lessons]()   
 [Wiki Documentation](https://github.com/BNU-CO453/ConsoleApps15/wiki/Wiki-Documentation)    
