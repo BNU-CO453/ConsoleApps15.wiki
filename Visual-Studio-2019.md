@@ -1,4 +1,5 @@
 # Short Guide to Visual Studio 2019
+![VS 2019 16.8.3](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/VisualStudio168.jpg)
 ## New Git Experience in Visual Studio 
 As of version 16.8.3 Visual Studio is now the default experience and there is a Git menu in the main menu bar.
 
