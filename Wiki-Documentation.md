@@ -1,7 +1,7 @@
 # CO453 Wiki Page Documentation
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/4udf5WoJd2U)
 ## This repository
-This repository contains all the starting java projects for module CO453 as well as the requirements for each of the applications.
+This repository contains the first 5 starting C# Apps for module CO453 as well as the requirements for each of the applications.
 ## The Apps Wiki Pages
 The user requirements for each of the applications that must be completed for the assessment have a wiki page which must be used as a starting point to add required application documentation.
 Please see the video [Introduction to GitHub Wikis]() and create a wiki home page based on this [Home Page Template]()
