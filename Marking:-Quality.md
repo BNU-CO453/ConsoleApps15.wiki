@@ -70,7 +70,13 @@ function DoFoo()
 
 see [Architectural Principles](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles)
 
-we do not want **WET Solutions** where WET stands for:-
+In particular:-
+1. Separation of Concerns
+2. Encapsulation
+3. Single Responsibility
+4. Don't Repeat Yourself (DRY)
+
+We also do not want **WET Solutions** where WET stands for:-
 
 * We enjoy typing
 * Waste everyone's time
