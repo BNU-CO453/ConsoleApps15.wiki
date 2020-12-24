@@ -20,6 +20,6 @@ App08: WebStockManager
 ## Marking
 [Agile Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Agile-Marking)   
 [Functionality Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Marking:-Functionality)   
-[Testing Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/3.-Marking:-Testing)  
+[Testing Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Marking:-Testing)  
 [Quality Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Marking:-Quality)   
  
