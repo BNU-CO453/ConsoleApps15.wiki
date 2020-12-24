@@ -3,5 +3,15 @@
 As of version 16.8.3 Visual Studio is now the default experience and there is a Git menu in the main menu bar.
 
 [This is summarised in this 5 minute video](https://youtu.be/UHrAg3iKoe0)    
+
 [More details can be found in this Microsoft Documentation](https://docs.microsoft.com/en-us/visualstudio/ide/git-with-visual-studio?view=vs-2019)
 ## Download Visual Studio 2019
+For use at home you can download and install the Community edition of Visual Studio 2019 for free
+
+[Downloading Visual Studio for Windows and Mac](https://visualstudio.microsoft.com/downloads/)
+
+Alternatively you can go to [BucksAnywhere](https://bucksanywhere.bucks.ac.uk/login) and use Visual Studio 2019 Enterprise edition.  This does not install the software in the usual way.  It uses Microsoft's [System Centre Configuration Manager (SCCM) ](https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction) which has been available since 2012 and requires the installation of an AppsAnywhere client.
+
+PLEASE DO NOT USE BUCKSANYWHERE AND VISUAL STUDIO 2019 UNTIL THEY HAVE UPDATED IT TO VERSION 16.8.3
+
+BucksAnywhere can be used currently with **Visual Paradigm 16.2** which is the current version of VP
