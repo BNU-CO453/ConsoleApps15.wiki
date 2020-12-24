@@ -6,3 +6,4 @@
 4. [Names of Methods, Attributes and Properties](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/names-of-type-members)
 5. [Names of Parameters](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-parameters)
 ## Architectural Principles
+[Architectural Principles](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles)
