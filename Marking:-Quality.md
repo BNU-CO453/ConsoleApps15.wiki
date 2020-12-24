@@ -18,16 +18,16 @@ These are not normally required, and you will not normally lose marks if you hav
 Comments that do not add any further information should not be added, for example:-
 ~~~java
     // Get the name
-    public void getName()
+    public void GetName()
     {
         return name;
     }
 ~~~
-Coders will waste valuable seconds reading the comment when the comment does not add to understanding.
+Coders will waste valuable seconds reading the comment when the comment does not add to understanding.  No comments are required for methods with less than 3 lines of code.
 ### Block Comments
 Block comments must be added to every class, and to every method that has 3 or more lines of code.  These comments can be extracted to produce API documentation which can be used by other people who wish to use that code.
 
-See [How to Create Java API Documentation](https://www.developer.com/java/data/how-to-create-java-api-documentation.html)
+See [C# API Documentation](https://dotnet.github.io/docfx/tutorial/docfx_getting_started.html)
 
 ## Naming Issues
 
