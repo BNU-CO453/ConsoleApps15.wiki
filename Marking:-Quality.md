@@ -40,7 +40,7 @@ Selecting the right name for variables, methods and classes is the most importan
 3. Every other word in a name with multiple words must start with a capital letter.
 4. Field/Attribute/variable/parameter names always start with a lower case letter.
 
-[Microsoft Naming Conventions]()
+[Microsoft Naming Conventions](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/general-naming-conventions)
 ## Layout Issues
 
 ![Layout](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Layout.jpg)
