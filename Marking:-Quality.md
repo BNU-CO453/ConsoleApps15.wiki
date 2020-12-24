@@ -33,7 +33,7 @@ See [C# API Documentation](https://dotnet.github.io/docfx/tutorial/docfx_getting
 
 ![Naming](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Naming.jpg)
 
-Selecting the right name for variables, methods and classes is the most important part of making a program readable, understandable and easy to maintain.  However Java is a case sensitive language, using case correctly is very important.  To summarise the Java naming convention:-
+Selecting the right name for variables, methods and classes is the most important part of making a program readable, understandable and easy to maintain.  However Java is a case sensitive language, using case correctly is very important.  To summarise the C# naming convention:-
 
 1. Class names always start with a capital letter, and must contain a noun.
 2. Method names always start with a capital letter and must start with a verb.
@@ -49,9 +49,9 @@ See [Best Practices for Writing Readable Code](https://code.tutsplus.com/tutoria
 
 Although a lot of sources suggest that an open brace { can be left at the end of a line with the close brace } is at the beginning of a new line, I find it is much easier to scan code if the open brace and close brace are aligned at the beginning of lines as shown below.  It also spaces the code out vertically.
 
-SO PLEASE USE THE STYLE INDICATED BELOW.
+SO PLEASE USE THE STYLE INDICATED BELOW FOR BRACES.
 ~~~c#
-function foo()
+function DoFoo()
 {
     if (someThingIsTrue)
     {
@@ -68,7 +68,7 @@ function foo()
 ## Structural Issues
 ![Naming](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Structure.jpg)
 
-see [Object Oriented Design Principles in Java](https://stackabuse.com/object-oriented-design-principles-in-java/)
+see [Architectural Principles](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles)
 
 we do not want **WET Solutions** where WET stands for:-
 
@@ -84,8 +84,8 @@ If you have 34 or more points for issues then the mark will be zero, if you have
 
 You can request your tutor to mark your work in a lesson or by email, then your tutor will record that your code quality has been reviewed, and if you make any changes you must inform your tutor to adjust the mark.  
 
-As you are just starting to program and will not understand all these issues, they will be phased in gradually.  So in App01 and App02, only commenting and Naming issues will be applied as shown below:-
+As you are just starting to program and will not understand all these issues, they will be phased in gradually.  So in App01 and App02, only commenting and Naming issues will be applied, after that all issues will apply:-
 
 1. App01: Commenting and Naming
 2. App02: Commenting and Naming
-4. App03 - App08: All Issues
+4. App03 - App08: All 4 Coding Issues
