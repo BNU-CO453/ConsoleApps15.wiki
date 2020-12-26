@@ -3,7 +3,7 @@
 # CO453 Applications Programming - Module Scheme 2021
 Before attending your weekly online or face-to-face lesson please watch the appropriate videos.<br>Complete as much of the coding as possible before attending the class.<br>
 
-[Click on this link to go to the pre-lesson videos]()
+[Click on this link to go to the pre-lesson videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/CO453-Videos)
 
 | Week No | Beginning | Subject | App Start | App End |
 | :---: | :---: | ---- | ---- | ---- |
