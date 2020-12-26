@@ -7,7 +7,7 @@ Before attending your weekly online or face-to-face lesson please watch the appr
 
 | Week No | Beginning | Subject | App Start | App End |
 | :---: | :---: | ---- | ---- | ---- |
-| 01 | 01 Feb | <a href="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-01%20ComputerPrograms.pdf" target="_blank">PPT-01: C# Input, Output & Arithmetic<a/><br> | [Start App01:DistanceConverter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01:-Distance-Converter) | |
+| 01 | 01 Feb | <a href="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-01%20ComputerPrograms.pdf" target="_blank">PPT-01: C# Input, Output & Arithmetic<a/><br>[Video 01 Parts A-D]() | [Start App01:DistanceConverter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01:-Distance-Converter) | |
 | 02 | 08 Feb | [PPT-02: Selection, Return Values & Parameters](https://1drv.ms/p/s!AmiDMVNBuB8YhMBvHHmg4ST5PFS9Xg?e=w8DGvA) | App01, [Start App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02:-BMI-Calculator) | |
 | 03 | 15 Feb | Workshop | App01 and App02 | |
 | 04 | 22 Feb | [PPT-03: Repetition & Arrays](https://1drv.ms/p/s!AmiDMVNBuB8YhMFA2sBpVVCPjHsZQg?e=tWrpzc) | [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03:-Student-Marks) |  **End App01**, **End App02**, | 
