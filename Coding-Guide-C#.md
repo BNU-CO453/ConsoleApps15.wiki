@@ -13,7 +13,11 @@ The following article is a good guide to the main elements of best practice in w
 5. [Names of Parameters](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-parameters)
 ## Architectural Principles
 [Architectural Principles](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles)
-## Agile Alliance .org
+## Refactoring
+1. [Refactoring Guru](https://refactoring.guru/refactoring)     
+2. [Design Patterns](https://refactoring.guru/design-patterns)
+## Agile Alliance .org    
+
 Many of the principles used in CO453 come from the Agile approach to software development including these 12 principles.
 
 ![Agile manifesto](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/AgileManifesto.jpg)
