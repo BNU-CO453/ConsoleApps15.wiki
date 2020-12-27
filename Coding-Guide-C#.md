@@ -15,6 +15,7 @@ The following article is a good guide to the main elements of best practice in w
 [Architectural Principles](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles)
 ## Agile Alliance .org
 Many of the principles used in CO453 come from the Agile approach to software development including these 12 principles.
+![Agile manifesto](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/AgileManifesto.jpg)
 1. [12 Principles Behind the Agile Methodology](https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/)
 2. [Refactoring](https://www.agilealliance.org/glossary/refactoring/)
 3. [Pair Programming](https://www.agilealliance.org/glossary/pairing/)
