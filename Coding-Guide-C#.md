@@ -1,4 +1,10 @@
 # Coding Guide for C#
+<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BestPractice.jpg" width="600" />
+
+## Readable Code
+The following article is a good guide to the main elements of best practice in writing code.  The recommended indentation used for CO452 and CO453 is style 2.  
+  
+[Top 15+ Best Practices for Writing Super Readable Code](https://code.tutsplus.com/tutorials/top-15-best-practices-for-writing-super-readable-code--net-8118)
 ## Naming Conventions
 1. [Capitalisation Conventions](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions)
 2. [General Naming Conventions](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/general-naming-conventions)
@@ -7,3 +13,11 @@
 5. [Names of Parameters](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-parameters)
 ## Architectural Principles
 [Architectural Principles](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles)
+## Agile Alliance .org
+Many of the principles used in CO453 come from the Agile approach to software development including these 12 principles.
+1. [12 Principles Behind the Agile Methodology](https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/)
+2. [Refactoring](https://www.agilealliance.org/glossary/refactoring/)
+3. [Pair Programming](https://www.agilealliance.org/glossary/pairing/)
+4. [Test Driven Development](https://www.agilealliance.org/glossary/tdd/)
+5. [Rule of Simplicity](https://www.agilealliance.org/glossary/rules-of-simplicity/)
+6. [Extreme Programming](https://www.agilealliance.org/glossary/xp/)
