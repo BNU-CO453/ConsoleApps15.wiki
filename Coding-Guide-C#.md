@@ -1,4 +1,10 @@
 # Coding Guide for C#
+## C# Guides
+1. [Syntax](https://www.w3schools.com/cs/cs_syntax.asp)
+2. [Data Types](https://www.w3schools.com/cs/cs_data_types.asp)
+3. [Strings](https://www.w3schools.com/cs/cs_strings.asp)
+3. [if..else Statements](https://www.w3schools.com/cs/cs_conditions.asp)
+2. [Switch Statements](https://www.w3schools.com/cs/cs_switch.asp)
 <img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BestPractice.jpg" width="600" />
 
 ## Readable Code
