@@ -1,12 +1,10 @@
 # Coding Guide for C#
-## C# Guides
-1. [Syntax](https://www.w3schools.com/cs/cs_syntax.asp)
-2. [Data Types](https://www.w3schools.com/cs/cs_data_types.asp)
-3. [Strings](https://www.w3schools.com/cs/cs_strings.asp)
-3. [if..else Statements](https://www.w3schools.com/cs/cs_conditions.asp)
-2. [Switch Statements](https://www.w3schools.com/cs/cs_switch.asp)
 <img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BestPractice.jpg" width="600" />
 
+## C# Guides
+1. [W3Schools.com C# Tutorial](https://www.w3schools.com/cs/default.asp)
+2. [TutorialsPoint C# Tutorial](https://www.tutorialspoint.com/csharp/index.htm)
+3. [Microsoft Documentation C#](https://docs.microsoft.com/en-gb/dotnet/csharp/)
 ## Readable Code
 The following article is a good guide to the main elements of best practice in writing code.  The recommended indentation used for CO452 and CO453 is style 2.  
   
