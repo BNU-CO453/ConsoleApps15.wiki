@@ -1,5 +1,5 @@
 # General Videos
-1. [Git & GitHub Videos]()
+1. [Git & GitHub Videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-&-GitHub)
 2. [Introduction to Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&list=PLCStQIkaOgPUI-jzC0YWd0d16E_OeNe7W&index=2&ab_channel=DerekPeacock)
 3. [Visual Studio 2019]()
 # Pre-Lesson Videos
