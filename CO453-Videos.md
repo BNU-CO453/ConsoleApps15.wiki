@@ -8,4 +8,4 @@
 | 01 | [01 Part-C](https://www.youtube.com/watch?v=ivXhbH1eZus&list=PLCStQIkaOgPU4FA3tDzd7CcT-z5RR7ztW&index=3&t=2s&ab_channel=DerekPeacock) | 14 mins |  How to create your wiki documentation |
 | 01 | [01 Part-D](https://www.youtube.com/watch?v=tdRhiHN9ygM&list=PLCStQIkaOgPU4FA3tDzd7CcT-z5RR7ztW&index=4&t=9s&ab_channel=DerekPeacock) | 23 mins | Top down development of the Distance converter. <br> Stage 1 coding converting Miles to Feet |    
 | 02 | [02 Refactor](https://www.youtube.com/watch?v=Bf5akHowZyk&list=PLCStQIkaOgPU4FA3tDzd7CcT-z5RR7ztW&index=5&ab_channel=DerekPeacock) | 56 mins | Refactoring the stage 2 version to the final stage 3 version using selection |
-| 02/03 | [Finish App01](https://www.youtube.com/watch?v=MxE1WsEqNcc&list=PLCStQIkaOgPU4FA3tDzd7CcT-z5RR7ztW&index=6&ab_channel=DerekPeacock) | 16 mins | Completing App01 and Starting App02 |
+| 02<br>03 | [Finish App01](https://www.youtube.com/watch?v=MxE1WsEqNcc&list=PLCStQIkaOgPU4FA3tDzd7CcT-z5RR7ztW&index=6&ab_channel=DerekPeacock) | 16 mins | Completing App01 with Black Box Testing and Starting App02 |
