@@ -90,8 +90,4 @@ If you have 34 or more points for issues then the mark will be zero, if you have
 
 You can request your tutor to mark your work in a lesson or by email, then your tutor will record that your code quality has been reviewed, and if you make any changes you must inform your tutor to adjust the mark.  
 
-As you are just starting to program and will not understand all these issues, they will be phased in gradually.  So in App01 and App02, only commenting and Naming issues will be applied, after that all issues will apply:-
-
-1. App01: Commenting and Naming
-2. App02: Commenting and Naming
-4. App03 - App08: All 4 Coding Issues
+As you are just starting to program and will not understand all these issues, they will be phased in gradually.  
