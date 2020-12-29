@@ -15,7 +15,7 @@ Before attending your weekly online or face-to-face lesson please watch the appr
 | 06 | 08 Mar | 05 | [PPT-05: Inheritance & Polymorphism]()  | [Start App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network) | **End App03**  |
 | 07 | 15 Mar | 06 | [PPT-06: Design Patterns]() |  [Start App05: RPS Game]() | **End App04** 
 | 08 | 22 Mar |  | Workshop | Continue App05  | |
-| 3 | Weeks |  | **EASTER VACATION** | **EASTER VACATION** | |
+| **3** | **Weeks** |  | **EASTER VACATION** | **EASTER VACATION** | |
 | 09 | 19 Apr | 07 | [PPT-07: Windows Forms]() |[Start App06: RPS Form]() |  **End App05** |
 | 10 | 26 Apr |  | Workshop | Continue App06 |
 | 11 | 03 May | 08  | [PPT-08: Simulations]() | [Start App07: Foxes & Rabbits]()  | **End App06**, |
