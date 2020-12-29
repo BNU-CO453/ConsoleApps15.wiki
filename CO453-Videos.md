@@ -10,5 +10,5 @@
 | 01 | [01 Part-B](https://youtu.be/4iV0PMCs5RU) | 12 mins | Using the [ConsoleApps15 template](https://github.com/BNU-CO453/ConsoleApps15), cloning it and opening it in Visual Studio.<br>  How to use Git in Visual Studio 2019 to pull, commit and push changes. |
 | 01 | [01 Part-C](https://youtu.be/ivXhbH1eZus) | 14 mins |  How to create your wiki documentation |
 | 01 | [01 Part-D](https://youtu.be/tdRhiHN9ygM) | 23 mins | Top down development of the Distance converter. <br> Stage 1 coding converting Miles to Feet |    
-| 02 | [02 Refactor](https://youtu.be/Bf5akHowZyk) | 56 mins | Refactoring the stage 2 version to the final stage 3 version using selection |
-| 02<br>03 | [Finish App01](https://youtu.be/MxE1WsEqNcc) | 16 mins | Completing App01 with Black Box Testing and Starting App02 |
+| 02 | [02 Part-A](https://youtu.be/Bf5akHowZyk) | 56 mins | Refactoring the stage 2 version to the final stage 3 version using selection |
+| 02<br>03 | [02 Part B](https://youtu.be/MxE1WsEqNcc) | 16 mins | Completing App01 with Black Box Testing and Starting App02 |
