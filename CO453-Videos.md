@@ -5,7 +5,7 @@
 3. [Visual Studio 2019](https://youtu.be/4iV0PMCs5RU)
 # Pre-Lesson Videos
 | Week | Video | Time | Topics Covered |
-| ---- | ---- | :----: | ---- |
+| :----: | :----: | :----: | ---- |
 | 1 | [01 Part-A](https://youtu.be/0KPN_kr4r7E) | 14 mins |  A general introduction to the module and to programming in C# |
 | 1 | [01 Part-B](https://youtu.be/4iV0PMCs5RU) | 12 mins | Using the [ConsoleApps15 template](https://github.com/BNU-CO453/ConsoleApps15), cloning it and opening it in Visual Studio.<br>  How to use Git in Visual Studio 2019 to pull, commit and push changes. |
 | 1 | [01 Part-C](https://youtu.be/ivXhbH1eZus) | 14 mins |  How to create your wiki documentation |
