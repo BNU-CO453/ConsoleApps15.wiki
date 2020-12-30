@@ -3,9 +3,8 @@
 The basic idea behind the marking is to simulate the principles of how software development is practiced in the workplace.  It will largely follow the principles of agile development ([The 12 Principles Behind Agile](https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/)) where a set of new features of value to the user are scheduled to be completed in a short time span.
 ## Sprint-Planning
 The timespan for a [sprint](https://www.agilealliance.org/glossary/sprint-planning/) in the case of CO453 will vary for each of the Apps, and is documented in the Module Scheme (usually between 1and 3 weeks).  Each week developer (student) must attend the provided training by:-
-1. Reading the appropriate chapter in the book (Objects First With Java v6)
-2. Watch the appropriate pre-lesson video
-3. Attend the lesson workshop
+1. Watch the appropriate pre-lesson video
+2. Attend the lesson workshop
 3. Implement and test the given requirements
 
 Each week in the lesson there will be an opportunity for students to show their work so far and get feedback, either face-to-face/online in the timetabled lesson, or by arranging a short online session with their tutor. 
