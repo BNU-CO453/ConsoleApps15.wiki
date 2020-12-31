@@ -31,3 +31,5 @@ Many of the principles used in CO453 come from the Agile approach to software de
 4. [Test Driven Development](https://www.agilealliance.org/glossary/tdd/)
 5. [Rule of Simplicity](https://www.agilealliance.org/glossary/rules-of-simplicity/)
 6. [Extreme Programming](https://www.agilealliance.org/glossary/xp/)
+## Unit Testing
+[How to Write Testable Code and Why it Matters](https://www.toptal.com/qa/how-to-write-testable-code-and-why-it-matters)
