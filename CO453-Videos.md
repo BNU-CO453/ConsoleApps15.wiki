@@ -12,6 +12,6 @@
 | 1 | [01 Part-D](https://youtu.be/tdRhiHN9ygM) | 23 mins | Top down development of the Distance converter.<br>Stage 1 coding converting Miles to Feet |    
 | 2 | [02 Part-A](https://youtu.be/Bf5akHowZyk) | 56 mins | Refactoring the stage 2 version to the final stage 3 version using selection |
 | 2-3 | [02 Part B](https://youtu.be/MxE1WsEqNcc) | 16 mins | Completing App01 with Black Box Testing and Starting App02 |
-| 4 | [03 Part A](https://youtu.be/qIU7ZZemciY) | 10 mins | Starting App03 using repetition and arrays |
+| 4 | [03 Part A](https://youtu.be/qIU7ZZemciY) | 10 mins | App01 & App02 refactor using repetition and arrays |
 | 4 | [03 Part B](https://youtu.be/sdgRW0rBRc8) | 34 mins | Developing ConsoleHelper |
 | 5 | [04 Part A]() | 24 mins | Test Driven Development using App03 |
