@@ -10,8 +10,8 @@ Before attending your weekly online or face-to-face lesson please watch the appr
 | 01 | 01 Feb | 01 | <a href="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-01%20ComputerPrograms.pdf" target="_blank">PPT-01: C# Input, Output & Arithmetic<a/><br>| [App01:DistanceConverter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01:-Distance-Converter) | |
 | 02 | 08 Feb | 02 | [PPT-02: Refactoring & Selection](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-02%20Refactoring%20Selection.pdf) | App01 | |
 | 03 | 15 Feb |  | Workshop | [App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02:-BMI-Calculator) | |
-| 04 | 22 Feb | 03 | [PPT-03: Repetition & Arrays](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-03%20RepetitionTesting.pdf) | [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03:-Student-Marks) |**End App01**, **End App02** | 
-| 05 | 01 Mar | 04 | [PPT-04: Test Driven Development]() | App03  | |
+| 04 | 22 Feb | 03 | [PPT-03: Repetition & Arrays](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-03%20RepetitionTesting.pdf) | | | 
+| 05 | 01 Mar | 04 | [PPT-04: Test Driven Development]() | [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03:-Student-Marks)   | **End App01**, **End App02** |
 | 06 | 08 Mar | 05 | [PPT-05: Inheritance & Polymorphism]()  | [Start App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network) | **End App03**  |
 | 07 | 15 Mar | 06 | [PPT-06: Design Patterns]() |  [Start App05: RPS Game]() | **End App04** 
 | 08 | 22 Mar |  | Workshop | Continue App05  | |
