@@ -13,5 +13,5 @@
 | 2 | [02 Part-A](https://youtu.be/Bf5akHowZyk) | 56 mins | Refactoring the stage 2 version to the final stage 3 version using selection |
 | 2-3 | [02 Part B](https://youtu.be/MxE1WsEqNcc) | 16 mins | Completing App01 with Black Box Testing and Starting App02 |
 | 4 | [03 Part A](https://youtu.be/qIU7ZZemciY) | 10 mins | Starting App03 using repetition and arrays |
-| 4 | [03 Part B]() | 24 mins | Developing ConsoleHelper |
+| 4 | [03 Part B](https://youtu.be/sdgRW0rBRc8) | 34 mins | Developing ConsoleHelper |
 | 5 | [04 Part A]() | 24 mins | Test Driven Development using App03 |
