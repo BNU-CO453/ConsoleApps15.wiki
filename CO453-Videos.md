@@ -25,6 +25,6 @@
 | [VS Class Diagram](https://youtu.be/A2cNizik1O0) | 5 mins | Creating a Class Diagram in Visual Studio |
 | [VP Class Diagram](https://youtu.be/_eiKjYQ99ZM) | 15 mins | Creating a class diagram in Visual Paradigm from Code (use C# not Java) |
 ## Week 5 Videos
-| Week | Video | Time | Topics Covered |
-| ---- | :----: | :----: | ---- |
-| 5 | [04 Part A]() | 24 mins | Test Driven Development using App03 |
+| Video | Time | Topics Covered |
+| ---- | :----: | ---- |
+| [App03 TDD]() | 24 mins | Test Driven Development starting with App03 |
