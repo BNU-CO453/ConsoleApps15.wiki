@@ -7,15 +7,15 @@
 ## Week 1 Videos
 | Video | Time | Topics Covered |
 | :----: | :----: | ---- |
-[Part-A Console Applications](https://youtu.be/0KPN_kr4r7E) | 14 mins |  A general introduction to the module and to programming in C# |
-[Part-B](https://youtu.be/4iV0PMCs5RU) | 12 mins | Using the [ConsoleApps15 template](https://github.com/BNU-CO453/ConsoleApps15), cloning it and opening it in Visual Studio.<br>  How to use Git in Visual Studio 2019 to pull, commit and push changes. |
-| [Part-C](https://youtu.be/ivXhbH1eZus) | 14 mins |  How to create your wiki documentation |
-| [Part-D](https://youtu.be/tdRhiHN9ygM) | 23 mins | Top down development of the Distance converter.<br>Stage 1 coding converting Miles to Feet |    
-## Week 2/3 Videos
-| Week | Video | Time | Topics Covered |
-| :----: | :----: | :----: | ---- |
-| 2 | [02 Part-A](https://youtu.be/Bf5akHowZyk) | 56 mins | Refactoring the stage 2 version to the final stage 3 version using selection |
-| 2-3 | [02 Part B](https://youtu.be/MxE1WsEqNcc) | 16 mins | Completing App01 with Black Box Testing and Starting App02 |
+[Part-A Intro to Console Apps](https://youtu.be/0KPN_kr4r7E) | 14 mins |  A general introduction to the module and to programming in C# |
+[Part-B Starting Console App](https://youtu.be/4iV0PMCs5RU) | 12 mins | Using the [ConsoleApps15 template](https://github.com/BNU-CO453/ConsoleApps15), cloning it and opening it in Visual Studio.<br>  How to use Git in Visual Studio 2019 to pull, commit and push changes. |
+|[Part-C](https://youtu.be/ivXhbH1eZus) | 14 mins |  How to create your wiki documentation |
+|[Part-D](https://youtu.be/tdRhiHN9ygM) | 23 mins | Top down development of the Distance converter.<br>Stage 1 coding converting Miles to Feet |    
+## Week 2 or 3 Videos
+| Video | Time | Topics Covered |
+| :----: | :----: | ---- |
+[Part-A](https://youtu.be/Bf5akHowZyk) | 56 mins | Refactoring the stage 2 version to the final stage 3 version using selection |
+[Part B](https://youtu.be/MxE1WsEqNcc) | 16 mins | Completing App01 with Black Box Testing and Starting App02 |
 ## Week 4 Videos
 | Week | Video | Time | Topics Covered |
 | :----: | :----: | :----: | ---- |
