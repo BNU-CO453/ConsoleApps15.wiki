@@ -10,20 +10,20 @@
 [Intro to Console Apps](https://youtu.be/0KPN_kr4r7E) | 14 mins |  A general introduction to the module and to programming in C# |
 [Starting Console App](https://youtu.be/4iV0PMCs5RU) | 12 mins | Using the [ConsoleApps15 template](https://github.com/BNU-CO453/ConsoleApps15), cloning it and opening it in Visual Studio.<br>  How to use Git in Visual Studio 2019 to pull, commit and push changes. |
 |[Creating Wiki Pages](https://youtu.be/ivXhbH1eZus) | 14 mins |  How to create your wiki documentation |
-|[Coding App01 Stage 1](https://youtu.be/tdRhiHN9ygM) | 23 mins | Top down development of the Distance converter.<br>Stage 1 coding converting Miles to Feet |    
+|[App01 Coding Stage 1](https://youtu.be/tdRhiHN9ygM) | 23 mins | Top down development of the Distance converter.<br>Stage 1 coding converting Miles to Feet |    
 ## Week 2 or 3 Videos
 | Video | Time | Topics Covered |
 | :----: | :----: | ---- |
-[Part-A](https://youtu.be/Bf5akHowZyk) | 56 mins | Refactoring the stage 2 version to the final stage 3 version using selection |
-[Part B](https://youtu.be/MxE1WsEqNcc) | 16 mins | Completing App01 with Black Box Testing and Starting App02 |
+[App01 Coding Stage 2 to 3](https://youtu.be/Bf5akHowZyk) | 56 mins | Refactoring the stage 2 version to the final stage 3 version using selection |
+[Black Box Testing](https://youtu.be/MxE1WsEqNcc) | 16 mins | Completing App01 with Black Box Testing and Starting App02 |
 ## Week 4 Videos
-| Week | Video | Time | Topics Covered |
-| :----: | :----: | :----: | ---- |
-| 4 | [03 Part A](https://youtu.be/qIU7ZZemciY) | 10 mins | App01 & App02 refactor using repetition and arrays |
-| 4 | [03 Part B](https://youtu.be/sdgRW0rBRc8) | 34 mins | Developing ConsoleHelper |
-| 4 | [03 Part C](https://youtu.be/qMSlGG-am7g) | 11 mins | Unit Testing |
-| 4 | [03 Part D](https://youtu.be/A2cNizik1O0) | 5 mins | Creating a Class Diagram in Visual Studio |
-| 4 | [03 Part E](https://youtu.be/_eiKjYQ99ZM) | 15 mins | Creating a class diagram from Code (use C# not Java) |
+| Video | Time | Topics Covered |
+| :----: | :----: | ---- |
+| [](https://youtu.be/qIU7ZZemciY) | 10 mins | App01 & App02 refactor using repetition and arrays |
+| [03 Part B](https://youtu.be/sdgRW0rBRc8) | 34 mins | Developing and using the ConsoleHelper for App01 and App02|
+| [App01 Unit Testing](https://youtu.be/qMSlGG-am7g) | 11 mins | Unit Testing of App01|
+| [VS Class Diagram](https://youtu.be/A2cNizik1O0) | 5 mins | Creating a Class Diagram in Visual Studio |
+| [VP Class Diagram](https://youtu.be/_eiKjYQ99ZM) | 15 mins | Creating a class diagram in Visual Paradigm from Code (use C# not Java) |
 ## Week 5 Videos
 | Week | Video | Time | Topics Covered |
 | :----: | :----: | :----: | ---- |
