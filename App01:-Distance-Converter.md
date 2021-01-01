@@ -32,8 +32,8 @@ The Application should:
 ![App01 Class Diagram]()
 ## Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
-## Unit Testing (12 Marks)
-![Unit Testing]()
+## Unit Testing (24 Marks)
+![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 ## Testing: Black Box (30 Marks)
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -57,7 +57,7 @@ The Application should:
 | 01 | Invalid distance | miles = 1.0m | Error Message |  | |
 | 02 | Invalid unit | choice = 55 | Error Message |  | |
 | 03 | Invalid number | choice = "miles" | Error Message |  | |
-## Evaluation (10 Marks)
+## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
 2. Improvement, Extension or limitation
