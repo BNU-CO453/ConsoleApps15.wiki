@@ -9,8 +9,8 @@
 | :----: | :----: | ---- |
 [Intro to Console Apps](https://youtu.be/0KPN_kr4r7E) | 14 mins |  A general introduction to the module and to programming in C# |
 [Starting Console App](https://youtu.be/4iV0PMCs5RU) | 12 mins | Using the [ConsoleApps15 template](https://github.com/BNU-CO453/ConsoleApps15), cloning it and opening it in Visual Studio.<br>  How to use Git in Visual Studio 2019 to pull, commit and push changes. |
-|Creating Wiki Pages](https://youtu.be/ivXhbH1eZus) | 14 mins |  How to create your wiki documentation |
-|Coding App01 Stage 1](https://youtu.be/tdRhiHN9ygM) | 23 mins | Top down development of the Distance converter.<br>Stage 1 coding converting Miles to Feet |    
+|[Creating Wiki Pages](https://youtu.be/ivXhbH1eZus) | 14 mins |  How to create your wiki documentation |
+|[Coding App01 Stage 1](https://youtu.be/tdRhiHN9ygM) | 23 mins | Top down development of the Distance converter.<br>Stage 1 coding converting Miles to Feet |    
 ## Week 2 or 3 Videos
 | Video | Time | Topics Covered |
 | :----: | :----: | ---- |
