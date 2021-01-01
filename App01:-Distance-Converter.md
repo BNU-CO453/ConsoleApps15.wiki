@@ -30,7 +30,7 @@ The Application should:
 ## Design: UML Class Diagram (10 Marks)
 *The student should add a Class diagram of the completed App01 here*
 ![App01 Class Diagram]()
-## Testing: Screen Shots
+## Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
 ## Testing: Black Box (30 Marks)
 ## Valid Data
