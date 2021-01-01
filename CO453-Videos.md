@@ -19,8 +19,8 @@
 ## Week 4 Videos
 | Video | Time | Topics Covered |
 | :----: | :----: | ---- |
-| [](https://youtu.be/qIU7ZZemciY) | 10 mins | App01 & App02 refactor using repetition and arrays |
-| [03 Part B](https://youtu.be/sdgRW0rBRc8) | 34 mins | Developing and using the ConsoleHelper for App01 and App02|
+| [Intro to Repetition & Arrays](https://youtu.be/qIU7ZZemciY) | 10 mins | Introduction repetition and arrays in C# |
+| [Library Classes](https://youtu.be/sdgRW0rBRc8) | 34 mins | Developing and using the ConsoleHelper for App01 and App02|
 | [App01 Unit Testing](https://youtu.be/qMSlGG-am7g) | 11 mins | Unit Testing of App01|
 | [VS Class Diagram](https://youtu.be/A2cNizik1O0) | 5 mins | Creating a Class Diagram in Visual Studio |
 | [VP Class Diagram](https://youtu.be/_eiKjYQ99ZM) | 15 mins | Creating a class diagram in Visual Paradigm from Code (use C# not Java) |
