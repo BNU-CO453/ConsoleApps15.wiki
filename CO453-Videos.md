@@ -30,4 +30,4 @@ In the lesson students are expected to extend App01 to stage 2 before next weeks
 ## Week 5 Videos
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
-| [App03 TDD]() | 24 mins | Test Driven Development starting with App03 |
+| [App03 TDD](https://youtu.be/3qBBgyZb-8I) | 24 mins | Test Driven Development starting with App03 |
