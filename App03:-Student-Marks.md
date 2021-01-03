@@ -16,16 +16,16 @@ The first version of this application will allow a tutor to enter a single mark 
 | 40-49 | D | Third Class |
 | 0-39 | F | Fail |
 ## Design
-### UML: Use Case Diagram
+### UML: Use Case Diagram (12 Marks)
 *to be inserted by the student*
-### UML: Class Diagram
+### UML: Class Diagram (16 Marks)
 *to be inserted by the student*
 ## Testing
-### Example Screen Shots
-*to be inserted by the student, should include examples of each of the features*
-### Results of Unit Testing
-*to be inserted by the student*
-## Evaluation
+### Example Screen Shots (36 Marks)
+*Screen shots oo be inserted by the student, should include examples of each of the features and the student's name*
+### Results of Unit Testing (44 Marks)
+*Unit testing screen shot to be inserted by the student*
+## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
 2. Improvement, Extension or limitation
