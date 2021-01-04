@@ -6,8 +6,8 @@ The user can:-
 1. Add messages to the posts.
 2. Add images or photos to the posts.
 3. Save the posts in a list.
-4. Display the posts in date/time order
-5. Display the posts of a particular user
+4. Display the posts for a date/time period
+5. Display the posts of a particular author
 6. Remove a post.
 7. Add comments to a post.
 8. Like and unlike posts.
