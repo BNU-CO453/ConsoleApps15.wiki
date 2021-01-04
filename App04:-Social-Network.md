@@ -1,6 +1,6 @@
 # App04: Social Network - Inheritance
 ## Description
-This application is the first version of a system that will allow users to post messages and photos that other users can view and like. (Any similarities to FaceBook is purely coincidental!)
+This application is the first version of a system that will allow users to post messages and photos that other users can view and like. (Any similarities to FaceBook is purely coincidental!).  This App is based on the BlueJ book chapter 8 in version 5, there is no video of that chapter.  There is a video to guide you through the code refactoring.  Please read the book for a deeper understanding of the concepts covered.
 ## Features
 The user can:-
 1. Add messages to the posts.
@@ -20,7 +20,7 @@ The user can:-
 ### Screen Shots of Each Feature
 ### Black Box Testing
 *to be inserted by the student*
-## Evaluation
+## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
 2. Improvement, Extension or limitation
