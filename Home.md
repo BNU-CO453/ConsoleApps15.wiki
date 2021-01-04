@@ -13,8 +13,8 @@ Before attending your weekly online or face-to-face lesson please watch the appr
 | 04 | 22 Feb | 03 | [PPT-03: Repetition & Arrays](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-03%20RepetitionTesting.pdf) | App01, App02| | 
 | 05 | 01 Mar | 04 | [PPT-04: Test Driven Development](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-04%20Test%20Driven%20Development.pdf) | [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03:-Student-Marks)   | **End App01**, **End App02** |
 | 06 | 08 Mar | 05 | [PPT-05: Inheritance & Polymorphism]()  | [Start App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network) | **End App03**  |
-| 07 | 15 Mar | 06 | [PPT-06: Design Patterns]() |  [Start App05: RPS Game]() | **End App04** 
-| 08 | 22 Mar |  | Workshop | Continue App05  | |
+| 07 | 15 Mar | 06 | [PPT-06: Design Patterns]() |  [Start App05: RPS Game]() | |
+| 08 | 22 Mar |  | Workshop | Continue App05  | **End App04** |
 | **3** | **Weeks** |  | **EASTER VACATION** | **EASTER VACATION** | |
 | 09 | 19 Apr | 07 | [PPT-07: Windows Forms]() |[Start App06: RPS Form]() |  **End App05** |
 | 10 | 26 Apr |  | Workshop | Continue App06 |
