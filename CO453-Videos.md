@@ -4,7 +4,7 @@
 2. [Introduction to Visual Paradigm](https://youtu.be/_eiKjYQ99ZM)
 3. [Visual Studio 2019](https://youtu.be/4iV0PMCs5RU)
 # Pre-Lesson Videos
-## Week 1 Videos
+## Week 1 Videos: App01 Distance Converter
 Ideally student should come to the lesson in week one have started App01 and have completed to Stage 1 before the lesson starts.    
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
@@ -14,12 +14,12 @@ Ideally student should come to the lesson in week one have started App01 and hav
 |[App01 Coding Stage 1](https://youtu.be/tdRhiHN9ygM) | 23 mins | Top down development of the Distance converter.<br>Stage 1 coding converting Miles to Feet |
     
 In the lesson students are expected to extend App01 to stage 2 before next weeks lesson.  Students should bring any issues with the 4 videos to the lesson.
-## Week 2 or 3 Videos
+## Week 2 or 3 Videos: App01 Distance Converter
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
 [App01 Coding Stage 2 to 3](https://youtu.be/Bf5akHowZyk) | 56 mins | Refactoring the stage 2 version to the final stage 3 version using selection |
 [Black Box Testing](https://youtu.be/MxE1WsEqNcc) | 16 mins | Completing App01 with Black Box Testing and Starting App02 |
-## Week 4 Videos
+## Week 4 Videos: App01 & App02
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
 | [Intro to Repetition & Arrays](https://youtu.be/qIU7ZZemciY) | 10 mins | Introduction repetition and arrays in C# |
@@ -27,7 +27,7 @@ In the lesson students are expected to extend App01 to stage 2 before next weeks
 | [App01 Unit Testing](https://youtu.be/qMSlGG-am7g) | 11 mins | Unit Testing of App01|
 | [VS Class Diagram](https://youtu.be/A2cNizik1O0) | 5 mins | Creating a Class Diagram in Visual Studio |
 | [VP Class Diagram](https://youtu.be/_eiKjYQ99ZM) | 15 mins | Creating a class diagram in Visual Paradigm from Code (use C# not Java) |
-## Week 5 Videos
+## Week 5 Videos: App03 StudentMarks
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
 | [App03 TDD](https://youtu.be/3qBBgyZb-8I) | 24 mins | Test Driven Development starting with App03 |
