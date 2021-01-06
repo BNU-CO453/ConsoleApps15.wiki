@@ -4,7 +4,7 @@
 2. [Introduction to Visual Paradigm](https://youtu.be/_eiKjYQ99ZM)
 3. [Visual Studio 2019](https://youtu.be/4iV0PMCs5RU)
 # Pre-Lesson Videos
-## Week 1 Videos: App01 Distance Converter
+## Week 1 Videos: App01 Distance Converter Stage 1
 Ideally student should come to the lesson in week one have started App01 and have completed to Stage 1 before the lesson starts.    
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
@@ -14,12 +14,12 @@ Ideally student should come to the lesson in week one have started App01 and hav
 |[App01 Coding Stage 1](https://youtu.be/tdRhiHN9ygM) | 23 mins | Top down development of the Distance converter.<br>Stage 1 coding converting Miles to Feet |
     
 In the lesson students are expected to extend App01 to stage 2 before next weeks lesson.  Students should bring any issues with the 4 videos to the lesson.
-## Week 2 or 3 Videos: App01 Distance Converter
+## Week 2 or 3 Videos: App01 Distance Converter Stages 2/3
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
 [App01 Coding Stage 2 to 3](https://youtu.be/Bf5akHowZyk) | 56 mins | Refactoring the stage 2 version to the final stage 3 version using selection |
 [Black Box Testing](https://youtu.be/MxE1WsEqNcc) | 16 mins | Completing App01 with Black Box Testing and Starting App02 |
-## Week 4 Videos: App01 & App02
+## Week 4 Videos: Completing App01 & App02
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
 | [Intro to Repetition & Arrays](https://youtu.be/qIU7ZZemciY) | 10 mins | Introduction repetition and arrays in C# |
