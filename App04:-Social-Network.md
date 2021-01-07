@@ -2,7 +2,7 @@
 ## Description
 This application is the first version of a system that will allow users to post messages and photos that other users can view and like. (Any similarities to FaceBook is purely coincidental!).  This App is based on the BlueJ book chapter 8 in version 5, there is no video of that chapter.  In BlueJ version 6 it is discussed in chapters 10 and 11.  
 
-There is a video to guide you through the code refactoring.  Please read the BlueJ book for a deeper understanding of the concepts covered.
+[There is a video to guide you through the code refactoring.](https://youtu.be/5zQTaEsYHoE)  Please read the BlueJ book for a deeper understanding of the concepts covered.
 ## Features
 The user can:-
 1. Add a message Post to the list of posts.
