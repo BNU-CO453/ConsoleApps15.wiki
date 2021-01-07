@@ -35,3 +35,4 @@ In the lesson students are expected to extend App01 to stage 2 before next weeks
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
 | [App04 Social Network ](https://youtu.be/5zQTaEsYHoE) | 33 mins |  Refactoring using inheritance |
+| App04 Supplementary | 6 mins |  How find a Post (to be viewed in week 7) |
