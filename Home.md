@@ -12,7 +12,7 @@ Before attending your weekly online or face-to-face lesson please watch the appr
 | 03 | 15 Feb |  | Workshop | [App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02:-BMI-Calculator), App01 | |
 | 04 | 22 Feb | 03 | [PPT-03: Repetition & Arrays](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-03%20RepetitionTesting.pdf) | App01, App02| | 
 | 05 | 01 Mar | 04 | [PPT-04: Test Driven Development](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-04%20Test%20Driven%20Development.pdf) | [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03:-Student-Marks)   | **End App01**, **End App02** |
-| 06 | 08 Mar | 05 | [PPT-05: Inheritance & Polymorphism]()  | [Start App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network) | **End App03**  |
+| 06 | 08 Mar | 05 | [PPT-05: Inheritance & Polymorphism](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-05%20Using%20Inheritance.pdf)  | [Start App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network) | **End App03**  |
 | 07 | 15 Mar |  |  Workshop |Continue App04 | |
 | 08 | 22 Mar | 06 |[PPT-06: Design Patterns]() |  [Start App05: RPS Game]()| **End App04** |
 | **3** | **Weeks** |  | **EASTER VACATION** | **EASTER VACATION** | |
