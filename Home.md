@@ -14,7 +14,7 @@ Before attending your weekly online or face-to-face lesson please watch the appr
 | 05 | 01 Mar | 04 | [PPT-04: Test Driven Development](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-04%20Test%20Driven%20Development.pdf) | [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03:-Student-Marks)   | **End App01**, **End App02** |
 | 06 | 08 Mar | 05 | [PPT-05: Inheritance & Polymorphism](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-05%20Using%20Inheritance.pdf)  | [Start App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network) | **End App03**  |
 | 07 | 15 Mar |  |  Workshop |Continue App04 | |
-| 08 | 22 Mar | 06 |[PPT-06: Design Patterns]() |  [Start App05: RPS Game]()| **End App04** |
+| 08 | 22 Mar | 06 |[PPT-06: Design Patterns]() |  [Start App05: RPS Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05:-RPS-Game)| **End App04** |
 | **3** | **Weeks** |  | **EASTER VACATION** | **EASTER VACATION** | |
 | 09 | 19 Apr | 07 | [PPT-07: Windows Forms]() |[Start App06: RPS Form]() |  **End App05** |
 | 10 | 26 Apr |  | Workshop | Continue App06 |
