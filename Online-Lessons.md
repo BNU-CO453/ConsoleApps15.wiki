@@ -6,5 +6,5 @@ All lessons are currently online, if and when we return to face-to-face lessons 
 [Thu 10:00 Nick Regular Online Lesson (Room G3.02)]    
 [Thu 11:30 Nick Regular Online Lesson (Room G3.02)]    
 ## Regular Online Lessons Friday
-[Fri 09:30 Derek Regular Online Lesson (Room G3.02)]    
+[Fri 09:30 Derek Regular Online Lesson (Room G3.02)](https://teams.microsoft.com/l/meetup-join/19%3acade1fa8356b49caae89fb3f5b049749%40thread.tacv2/1611861936821?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%2285b2ffab-7112-48e6-92de-d2da18eedfeb%22%7d)    
 [Fri 11:30 Nick Regular Online Lesson (Room G3.02)]
