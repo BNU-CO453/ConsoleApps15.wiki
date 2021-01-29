@@ -3,7 +3,7 @@ All lessons are currently online, if and when we return to face-to-face lessons 
 ## Regular Online Lessons Thursday
 [Thu 09:00 Derek Regular Online Lesson (Room G3.01)](https://teams.microsoft.com/l/meetup-join/19%3a070ddefb568342388b569affaf7cd9b5%40thread.tacv2/1611832213223?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%2285b2ffab-7112-48e6-92de-d2da18eedfeb%22%7d)    
 [Thu 10:30 Derek Regular Online Lesson (Room G3.01)](https://teams.microsoft.com/l/meetup-join/19%3a4c70b501ae1c4943bb27c2756f982d9e%40thread.tacv2/1611861704698?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%2285b2ffab-7112-48e6-92de-d2da18eedfeb%22%7d)    
-[Thu 10:00 Nick Regular Online Lesson (Room G3.02)]    
+[Thu 10:00 Nick Regular Online Lesson (Room G3.02)](https://teams.microsoft.com/l/meetup-join/19%3a6c737454facf40a28a8b6a5d00bdc7b4%40thread.tacv2/1611913446224?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%22434d96ed-aded-4cc3-86e4-57a4b5034845%22%7d)    
 [Thu 11:30 Nick Regular Online Lesson (Room G3.02)]    
 ## Regular Online Lessons Friday
 [Fri 09:30 Derek Regular Online Lesson (Room G3.02)](https://teams.microsoft.com/l/meetup-join/19%3acade1fa8356b49caae89fb3f5b049749%40thread.tacv2/1611861936821?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%2285b2ffab-7112-48e6-92de-d2da18eedfeb%22%7d)    
