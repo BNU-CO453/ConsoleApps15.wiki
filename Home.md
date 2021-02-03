@@ -1,13 +1,12 @@
  
 
 # CO453 Applications Programming - Module Scheme 2021
-Before attending your weekly online or face-to-face lesson please watch the appropriate videos.<br>
+Before attending your weekly online or face-to-face lesson please watch the appropriate pre-lesson videos [Click on this link to go to the pre-lesson videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/CO453-Videos)   
+<br>
 Complete as much of the coding as possible before attending the class.  The power point presentations may be useful to remind you of the videos contents. 
- You may work in pairs with one other student on App02 to App08, however it must be a different person for each app.<br>
-
-[Click on this link to go to the pre-lesson videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/CO453-Videos)   
+You may work in pairs with one other student on App02 to App08, however it must be a different person for each app.<br>
   
-Lessons are on Thursdays and Fridays (please see [Online Lessons Page](https://github.com/BNU-CO453/ConsoleApps15/wiki/Online-Lessons)) the following dates are week beginning dates, the actual date depends on your individual student timetable.
+Lessons are on Thursdays and Fridays (please see [Online Lessons Page](https://github.com/BNU-CO453/ConsoleApps15/wiki/Online-Lessons)) the following dates are week beginning dates, the actual date depends on your individual student timetable.  For extra help please watch [C# Tutorial YouTube Series](https://www.youtube.com/watch?v=SXmVym6L8dw&list=PLAC325451207E3105&index=1&ab_channel=kudvenkat)
 
 | Week | Begin | Video | Subject | App Start | App End |
 | :---: | :---: | ---- | ---- | ---- | ---- |
