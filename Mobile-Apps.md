@@ -1,6 +1,7 @@
 # Platform Independent Mobile Apps
 ## Mobile Development Systems
 [Choosing the best mobile app framework](https://www.youtube.com/watch?v=4m7msadL5iA&ab_channel=MicrosoftforStartups)
+Microsoft offer a range of approaches to platform independent mobile app development as do Google and Apple.  The following frameworks work in C# with Visual Studio and/or Visual Studio Code.
 ## Xamarin Forms or Windows Forms
 [Pros & Cons of Xamarin Development](https://www.youtube.com/watch?v=Yy29uRKpzhY&ab_channel=WebDevSimplified)
 ## ASP.NET Core 5.0 Blazor, Razor Pages and MVC
