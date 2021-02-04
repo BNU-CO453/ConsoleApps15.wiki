@@ -13,3 +13,5 @@ If you would rather attend another group other than the one on your timetable, p
 [TBA]()
 ## Lesson Recordings Derek Thu 9:00
 [Week 01: App01 Stage 2](https://youtu.be/gOs_GdZ_JBs)
+## Lesson Recordings Derek Thu 10:30
+[Week 01: App01 Stage 2](https://youtu.be/xXjDfntH1KE)
