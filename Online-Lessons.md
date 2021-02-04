@@ -11,3 +11,5 @@ If you would rather attend another group other than the one on your timetable, p
 [Fri 11:30 Nick Regular Online Lesson (Room G3.02)](https://teams.microsoft.com/l/meetup-join/19%3a41ad4b3e859f4b96857a8431d0a69f2e%40thread.tacv2/1611912124289?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%22434d96ed-aded-4cc3-86e4-57a4b5034845%22%7d)    
 ## Regular Help for February Starters
 [TBA]()
+## Online Lesson Recordings Derek Thu 9:00
+[Week 01](https://youtu.be/gOs_GdZ_JBs)
