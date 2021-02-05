@@ -31,7 +31,7 @@ In the lesson students are expected to extend App01 to stage 2 before next weeks
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
 | [App03 TDD](https://youtu.be/3qBBgyZb-8I) | 24 mins | Test Driven Development starting with App03 |
-## Week 6 Videos App04: Social Network
+## Week 7 Videos App04: Social Network
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
 | [App04 Social Network ](https://youtu.be/5zQTaEsYHoE) | 33 mins |  Refactoring using inheritance |
