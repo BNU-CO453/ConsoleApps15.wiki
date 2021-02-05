@@ -17,7 +17,7 @@ Lessons are on Thursdays and Fridays (please see [Online Lessons Page](https://g
 | 07 | 15 Mar | 05 | [PPT-05: Inheritance & Polymorphism](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-05%20Using%20Inheritance.pdf)  | [Start App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network) | **End App03**  |
 | 08 | 22 Mar |  |  Workshop |Continue App04 | 
 | **3** | **Weeks** |  | **EASTER VACATION** | **EASTER VACATION** | |
-| 09 | 19 Apr | 06 |[PPT-06: MonoGame 2D Games]() |  [Start App05: RPS Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05:-RPS-Game)| **End App04** | 
+| 09 | 19 Apr | 06 |[PPT-06: MonoGame 2D Games]() |  [Start App05: 2D Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05:-RPS-Game)| **End App04** | 
 | 10 | 26 Apr |  | Workshop | Continue App05 | |
 | 12 | 03 May |  | Code Walkthrough | Continue App05 | |
 | 11 | 10 May | 07  | PPT-07: MonoGame Simulations | Start App06: Foxes & Rabbits  | **End App05**, |
