@@ -15,14 +15,14 @@ Lessons are on Thursdays and Fridays (please see [Online Lessons Page](https://g
 | 03 | 15 Feb |  | Workshop | [App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02:-BMI-Calculator), App01 | |
 | 04 | 22 Feb | 03 | [PPT-03: Repetition & Arrays](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-03%20RepetitionTesting.pdf) | App01, App02| | 
 | 05 | 01 Mar | 04 | [PPT-04: Test Driven Development](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-04%20Test%20Driven%20Development.pdf) | [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03:-Student-Marks)   | **End App01**, **End App02** |
-| 06 | 08 Mar | 05 | [PPT-05: Inheritance & Polymorphism](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-05%20Using%20Inheritance.pdf)  | [Start App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network) | **End App03**  |
-| 07 | 15 Mar |  |  Workshop |Continue App04 | |
-| 08 | 22 Mar | 06 |[PPT-06: Design Patterns]() |  [Start App05: RPS Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05:-RPS-Game)| **End App04** |
+| 06 | 08 Mar |  |  Workshop |Continue App03 | |
+| 07 | 15 Mar | 05 | [PPT-05: Inheritance & Polymorphism](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-05%20Using%20Inheritance.pdf)  | [Start App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network) | **End App03**  |
+| 08 | 22 Mar |  |  Workshop |Continue App04 | 
 | **3** | **Weeks** |  | **EASTER VACATION** | **EASTER VACATION** | |
-| 09 | 19 Apr | 07 |[PPT-07: Windows Forms | Start App06: RPS Form |  **End App05** |
-| 10 | 26 Apr |  | Workshop | Continue App06 |
-| 11 | 03 May | 08  | PPT-08: Simulations | Start App07: Foxes & Rabbits  | **End App06**, |
-| 12 | 10 May |  | Workshop |  Continue App07 | |
-| 13 | 17 May | 09 | Workshop |  |  **End App07** 
-| 14 | 24 May |  | Workshop  | Continue App08  | |
-| 15 | 31 May |  | **FINAL SUBMISSION** |  | **End App08**  |
+| 09 | 19 Apr | 06 |[PPT-06: 2D Games]() |  [Start App05: RPS Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05:-RPS-Game)| **End App04** | 
+| 10 | 26 Apr |  | Workshop | Continue App05 |
+| 12 | 03 May |  | Code Walkthrough | Continue App05 | |
+| 11 | 10 May | 08  | PPT-07: Simulations | Start App06: Foxes & Rabbits  | **End App05**, |
+| 13 | 17 May | 09 | Workshop | Continue App06  |   |
+| 14 | 24 May |  | Code Walkthrough  | Continue App06  | |
+| 15 | 31 May |  | **FINAL SUBMISSION** |  | **End App06**  |
