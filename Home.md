@@ -19,10 +19,10 @@ Lessons are on Thursdays and Fridays (please see [Online Lessons Page](https://g
 | 07 | 15 Mar |  |  Workshop |Continue App04 | |
 | 08 | 22 Mar | 06 |[PPT-06: Design Patterns]() |  [Start App05: RPS Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05:-RPS-Game)| **End App04** |
 | **3** | **Weeks** |  | **EASTER VACATION** | **EASTER VACATION** | |
-| 09 | 19 Apr | 07 | [PPT-07: Windows Forms]() |[Start App06: RPS Form]() |  **End App05** |
+| 09 | 19 Apr | 07 |[PPT-07: Windows Forms | Start App06: RPS Form |  **End App05** |
 | 10 | 26 Apr |  | Workshop | Continue App06 |
-| 11 | 03 May | 08  | [PPT-08: Simulations]() | [Start App07: Foxes & Rabbits]()  | **End App06**, |
+| 11 | 03 May | 08  | PPT-08: Simulations | Start App07: Foxes & Rabbits  | **End App06**, |
 | 12 | 10 May |  | Workshop |  Continue App07 | |
-| 13 | 17 May | 09 |[PPT-09: ASP.NET MVC]() |[Start App08: WebStockManager]() |  **End App07** 
+| 13 | 17 May | 09 |PPT-09: ASP.NET MVC | Start App08: WebStockManager |  **End App07** 
 | 14 | 24 May |  | Workshop  | Continue App08  | |
 | 15 | 31 May |  | **FINAL SUBMISSION** |  | **End App08**  |
