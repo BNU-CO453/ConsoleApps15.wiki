@@ -23,6 +23,6 @@ Lessons are on Thursdays and Fridays (please see [Online Lessons Page](https://g
 | 10 | 26 Apr |  | Workshop | Continue App06 |
 | 11 | 03 May | 08  | PPT-08: Simulations | Start App07: Foxes & Rabbits  | **End App06**, |
 | 12 | 10 May |  | Workshop |  Continue App07 | |
-| 13 | 17 May | 09 |PPT-09: ASP.NET MVC | Start App08: WebStockManager |  **End App07** 
+| 13 | 17 May | 09 | Workshop |  |  **End App07** 
 | 14 | 24 May |  | Workshop  | Continue App08  | |
 | 15 | 31 May |  | **FINAL SUBMISSION** |  | **End App08**  |
