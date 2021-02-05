@@ -1,12 +1,12 @@
 [Module Scheme](https://github.com/BNU-CO453/ConsoleApps15/wiki)   
 [Pre-Lesson Videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/CO453-Videos)    
+[Online Lessons](https://github.com/BNU-CO453/ConsoleApps15/wiki/Online-Lessons)   
+[Lesson Recordings](https://github.com/BNU-CO453/ConsoleApps15/wiki/Lesson-Recordings)     
 ### CO453 Module Index
 [Mobile Apps](https://github.com/BNU-CO453/ConsoleApps15/wiki/Mobile-Apps)    
 [Git and GitHub](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-&-GitHub)    
 [Visual Studio 2019](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Studio-2019)     
 [Coding Guide](https://github.com/BNU-CO453/ConsoleApps15/wiki/Coding-Guide-C%23)       
-[Online Lessons](https://github.com/BNU-CO453/ConsoleApps15/wiki/Online-Lessons)   
-[Lesson Recordings](https://github.com/BNU-CO453/ConsoleApps15/wiki/Lesson-Recordings)     
 [Wiki Documentation](https://github.com/BNU-CO453/ConsoleApps15/wiki/Wiki-Documentation)    
 [Example Home Page](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)   
 ## Repo Part A
