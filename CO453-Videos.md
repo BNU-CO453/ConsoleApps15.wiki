@@ -36,7 +36,7 @@ In the lesson students are expected to extend App01 to stage 2 before next weeks
 | ---- | :----: | ---- |
 | [App04 Social Network ](https://youtu.be/5zQTaEsYHoE) | 33 mins |  Refactoring using inheritance |
 | App04 Supplementary | 6 mins |  How find a Post (to be viewed in week 7) |
-## Week 8 Videos App05: RPS Game v1
+## Week 9 Videos App05: RPS Game v1
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
 | [App05 RPS Game ](https://youtu.be/PK9niCjEwIc) | 39 mins |  MVC Design Pattern |
