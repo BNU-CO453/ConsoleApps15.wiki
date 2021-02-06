@@ -35,3 +35,21 @@ The description or alternative name can then be accessed e.g.
     ...
     Console.WriteLine(enum.GetEnumDescription());
 ~~~
+# Data Annotations
+One of the strengths of ASP.NET is the ability to add annotations to data types and values.  You can easily annotate an enumeration, but I could not get the associated methods I found in StackOverflow to work.  If you find a way please let me know
+~~~csharp
+    public enum MyEnum
+    {
+        [Display(Name = "First Value")]
+        [Description("This is the First Value")]
+        FirstValue = 2,
+        
+        [Description("This is the Second Value")]
+        [Display(Name = "Second Value")]
+        SecondValue = 4,
+        
+        [Description("This is the Third Value")]
+        [Display(Name = "Third Value")]
+        ThirdValue = 6
+    }
+~~~
