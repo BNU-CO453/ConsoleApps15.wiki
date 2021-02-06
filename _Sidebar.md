@@ -15,10 +15,9 @@
 [App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02:-BMI-Calculator)   
 [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03:-Student-Marks)   
 [App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network)  
-[App05: RPS Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05:-RPS-Game) 
 ## MonoGame Apps
-App06: RPS GUI  
-App07: Foxes & Rabbits
+[App05: RPS Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05:-RPS-Game) 
+App06: Foxes & Rabbits
 ## Marking
 [Agile Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Agile-Marking)   
 [Functionality Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Marking:-Functionality)   
