@@ -1,12 +1,12 @@
 # C# Enumerations - Alternative Values
-By default each enumeration value is an **int**, with the first value being 0, and the second value 1, and so on.  Displaying them as their name is is straight forward.  If however you want to display them as a different value it is more difficult.
+By default each enumeration value is an **int**, with the first value being 0, and the second value 1, and so on.  Displaying them as their name is is straight forward.  If however you want to display them as a different value it is more difficult, although giving them different integer values is easy.
 
 ~~~csharp
     public enum MyEnum
     {
-        FirstValue,
-        SecondValue,
-        ThirdValue
+        FirstValue = 2,
+        SecondValue = 4,
+        ThirdValue = 6
     }
 ~~~
 If you would like to display the values in a more user friendly way e.g. "First Value", then one way is to create an **extension** method.  You cannot add methods and values to the enumeration in the way java can.  Extension methods can be added to classes and enumerations in C# without modifying the orginal class or enumeration.
