@@ -38,6 +38,11 @@ The description or alternative name can then be accessed e.g.
 # Data Annotations
 One of the strengths of ASP.NET is the ability to add annotations to data types and values.  You can easily annotate an enumeration, but I could not get the associated methods I found in StackOverflow to work.  If you find a way please let me know
 ~~~csharp
+using System.ComponentModel;
+using System.ComponentModel.DataAnnotations;
+
+namespace ConsoleAppProject.Helpers
+{    
     public enum MyEnum
     {
         [Display(Name = "First Value")]
@@ -52,4 +57,5 @@ One of the strengths of ASP.NET is the ability to add annotations to data types 
         [Display(Name = "Third Value")]
         ThirdValue = 6
     }
+}
 ~~~
