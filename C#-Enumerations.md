@@ -31,7 +31,7 @@ If you would like to display the values in a more user friendly way e.g. "First 
 ~~~
 The description or alternative name can then be accessed e.g.
 ~~~csharp
-    private MyEnum value = MyEnum.FirstValue;
+    private MyEnum enum= MyEnum.FirstValue;
     ...
-    Console.WriteLine(value.GetEnumDescription());
+    Console.WriteLine(enum.GetEnumDescription());
 ~~~
