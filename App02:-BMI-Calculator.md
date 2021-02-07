@@ -16,6 +16,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
     * BMI = (weight in pounds) x 703 / (height in inches)<sup>2</sup>
 4. Outputs the WHO (World Health Organisation) weight status as illustrated below
 5. Displays a message explaining to BAME groups their extra risks.
+6. A Mobile Phone App version of the calculator
 
 | WHO Weight Status | BMI kg/m<sup>2</sup> |
 | ----- | ------- |
