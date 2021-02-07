@@ -14,7 +14,6 @@ The application should:-
 2. Input miles and convert it to feet.
 3. Input feet and convert it to miles
 4. Input miles and convert it to metres
-5. A Mobile Phone App version of the converter
 This app can use the fact that 1.0 miles contains 1609.34 metres
 ## Features Stage 3
 The Application should:
@@ -22,7 +21,8 @@ The Application should:
 2. Prompt the user to select which unit to convert from (Miles, Feet or Metres)
 3. Prompt the user to select which unit to convert to (Miles, feet or Metres)
 4. Convert the from distance entered into the to distance using the selected units.
-5. Output the distance in the to distance units.
+5. Output the distance in the to distance units.     
+6. A Mobile Phone App version of the converter
 ## Design: UML Activity Diagram
 ### Stage 1
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/AD_MilesToFeet.jpg)
