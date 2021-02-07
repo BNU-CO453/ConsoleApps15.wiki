@@ -14,6 +14,7 @@ The application should:-
 2. Input miles and convert it to feet.
 3. Input feet and convert it to miles
 4. Input miles and convert it to metres
+5. A Mobile Phone App version of the converter
 This app can use the fact that 1.0 miles contains 1609.34 metres
 ## Features Stage 3
 The Application should:
