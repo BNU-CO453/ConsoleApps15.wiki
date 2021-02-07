@@ -6,7 +6,8 @@ The first version of this application will allow a tutor to enter a single mark 
 2. Input a single mark for each of at least 10 students
 3. Display a list of the students together with their mark and their grade
 3. Calculate and display the mean mark, the minimum mark and the maximum mark
-4. Calculate and display a grade profile (the percentage of students obtaining each grade)
+4. Calculate and display a grade profile (the percentage of students obtaining each grade)     
+5. A Mobile phone version of the App which can save and open the student and their marks
 
 | Mark Range | Grade | Classification |
 | :----: | :----: | ---- |
