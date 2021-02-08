@@ -14,5 +14,7 @@ For use at home you can download and install the Community edition of Visual Stu
 Alternatively you can go to [BucksAnywhere](https://bucksanywhere.bucks.ac.uk/login) and use Visual Studio 2019 Enterprise edition.  This does not install the software in the usual way.  It uses Microsoft's [System Centre Configuration Manager (SCCM) ](https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction) which has been available since 2012 and requires the installation of an AppsAnywhere client.
 
 PLEASE DO NOT USE BUCKSANYWHERE AND VISUAL STUDIO 2019 UNTIL THEY HAVE UPDATED IT TO VERSION 16.8.3
+## Moving Visual Studio Windows
+[This video shows you how to move the various Visual Studio Windows into different positions](https://www.youtube.com/watch?v=MqNLwuOTt3E&ab_channel=SHILPASINGHAMETHI)
 
 BucksAnywhere can be used currently with **Visual Paradigm 16.2** which is the current version of VP
