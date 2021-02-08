@@ -16,5 +16,5 @@ Alternatively you can go to [BucksAnywhere](https://bucksanywhere.bucks.ac.uk/lo
 PLEASE DO NOT USE BUCKSANYWHERE AND VISUAL STUDIO 2019 UNTIL THEY HAVE UPDATED IT TO VERSION 16.8.3
 ## Moving Visual Studio Windows
 [This video shows you how to move the various Visual Studio Windows into different positions](https://www.youtube.com/watch?v=MqNLwuOTt3E&ab_channel=SHILPASINGHAMETHI)
-
-BucksAnywhere can be used currently with **Visual Paradigm 16.2** which is the current version of VP
+## BucksAnywhere
+BucksAnywhere can be used currently with **Visual Paradigm 16.2** which is the current version of VP or Visual Studio Enterprise Edition
