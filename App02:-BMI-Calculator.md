@@ -32,12 +32,16 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### UML Class Diagram (10 Marks)
 *The student should add a full class diagram here*
 ## Testing
-### Example Screen Shot (24 Marks)
+### Console Screen Shots (12 Marks)
 *The student should add one or more example screen shot(s) here which shows the application from start to finish
 1. Starting the Application
 2. Inputting values
 3. Outputting results
 4. Displaying a message to BAME groups*
+### Web Screen Shots (12 Marks)
+![Home Page]()
+![BMI Data Input]()
+![BMI Output]()
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
