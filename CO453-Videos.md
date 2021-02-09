@@ -20,7 +20,8 @@ In the lesson students are expected to extend App01 to stage 2 before next weeks
 | [App01 Coding Stage 2 to 3](https://youtu.be/Bf5akHowZyk) | 56 mins | Refactoring the stage 2 version to the final stage 3 version using selection |
 | [Black Box Testing](https://youtu.be/MxE1WsEqNcc) | 16 mins | Completing App01 with Black Box Testing and Starting App02 |    
 | [Web User Interface Part 1](https://youtu.be/2D9sdzCbIhE) | 20 mins | Adding an ASP.NET Core MVC project (part of recorded lesson) |
-| [Web User Interface Part 2](https://youtu.be/M9xlSdSVMBg) | 29 mins | Adding a mobile web app front end to the BMI calculator |
+| [Web User Interface Part 2](https://youtu.be/M9xlSdSVMBg) | 29 mins | Adding a mobile web app front end to App02 BMI Calculator |
+| [Web User Interface Part 3](https://youtu.be/JdoATpUkZAk) | 10 mins | Adding a mobile app front end to App01 Distance Converter |
 ## Week 4 Videos: Completing App01 & App02
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
