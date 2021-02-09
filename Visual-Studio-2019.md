@@ -23,4 +23,4 @@ You can then created an empty Diagrams folder inside your project and right clic
 ## Moving Visual Studio Windows
 [This video shows you how to move the various Visual Studio Windows into different positions](https://www.youtube.com/watch?v=MqNLwuOTt3E&ab_channel=SHILPASINGHAMETHI)
 ## BucksAnywhere
-BucksAnywhere can be used currently with **Visual Paradigm 16.2** which is the current version of VP or Visual Studio Enterprise Edition
+BucksAnywhere can be used currently with **Visual Paradigm 16.2** which is the current version of VP or **Visual Studio Enterprise Edition** which should be 16.8.3 or 16.8.4
