@@ -14,7 +14,7 @@ For use at home you can download and install the Community edition of Visual Stu
 Alternatively you can go to [BucksAnywhere](https://bucksanywhere.bucks.ac.uk/login) and use Visual Studio 2019 Enterprise edition.  This does not install the software in the usual way.  It uses Microsoft's [System Centre Configuration Manager (SCCM) ](https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction) which has been available since 2012 and requires the installation of an AppsAnywhere client.
 ## Class Diagrams in Visual Studio
 You must have selected **Class Designer** in the **Individual Components** tab in Visual Studio Installer.  If you have not, reload Visual Studio Installer and Modify the installation.
-![Class Designer]()
+![Class Designer](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/VS%20Class%20Designer.jpg)
 ## Moving Visual Studio Windows
 [This video shows you how to move the various Visual Studio Windows into different positions](https://www.youtube.com/watch?v=MqNLwuOTt3E&ab_channel=SHILPASINGHAMETHI)
 ## BucksAnywhere
