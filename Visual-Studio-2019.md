@@ -20,6 +20,11 @@ You must have selected **Class Designer** in the **Individual Components** tab i
 You can then created an empty Diagrams folder inside your project and right click on the folder and Add -> New Item -> Class Diagram
 
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/VS%20Class%20Diagram.jpg)
+
+## Visual Paradigm
+This is the best tool available for all sorts of Software Engineering diagrams including UML, Business Analysis, Project Management, Agile & Scrum Development.  It is widely used by major software development firms and will enhance your CV and job prospects.
+
+![Visual Paradigm](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Visual%20Paradigm.jpg)
 ## Moving Visual Studio Windows
 [This video shows you how to move the various Visual Studio Windows into different positions](https://www.youtube.com/watch?v=MqNLwuOTt3E&ab_channel=SHILPASINGHAMETHI)
 ## BucksAnywhere
