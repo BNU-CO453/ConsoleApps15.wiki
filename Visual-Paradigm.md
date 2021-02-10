@@ -1,3 +1,5 @@
+## How to Use Visual Paradigm
+[Short Video on creating class and use case diagrams](https://www.youtube.com/watch?v=_eiKjYQ99ZM&ab_channel=DerekPeacock)
 ## UML Diagrams
 There are many ways of creating class diagrams and other UML diagrams.  I have been using UML software for the past 30 years since it first came out.  Starting with IBM's Rational Rose.  No software can compete with Visual Paradigm.  They have extended this product year after year until no other tool comes close.  I have spent two years pressing the University to purchase this product in place of one they were using which was not as good, and was many times more expensive. 
 
