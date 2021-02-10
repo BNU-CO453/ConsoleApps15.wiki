@@ -9,6 +9,8 @@ The first version of this application will allow a tutor to enter a single mark 
 4. Calculate and display a grade profile (the percentage of students obtaining each grade)     
 5. A Mobile phone version of the App which can save and open the student and their marks
 
+[This is a key tutorial illustrating how to create an SQL Database from C# classes based on Contoso University](https://docs.microsoft.com/en-gb/aspnet/core/data/ef-mvc/intro?view=aspnetcore-5.0)     
+
 | Mark Range | Grade | Classification |
 | :----: | :----: | ---- |
 | 70-100 | A | First Class |
