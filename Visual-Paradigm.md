@@ -20,4 +20,4 @@ PERT Chart, Gantt Charts
 
 Using Visual Paradigm is a useful job skill, and major companies and universities are using this tool, so put it on you CV
 
-![Visual Paradigm]()
+![Visual Paradigm](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Visual%20Paradigm.jpg)
