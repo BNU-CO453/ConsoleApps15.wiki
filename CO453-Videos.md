@@ -34,7 +34,7 @@ In the lesson students are expected to extend App01 to stage 2 before next weeks
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
 | [App03 Student Marks TDD](https://youtu.be/3qBBgyZb-8I) | 24 mins | Test Driven Development starting with App03 |
-| Web User Interface & Database (tba) | ?? mins | ASDP.NET Core MVC & SQL Server Database |
+| [Web User Interface & Database](https://youtu.be/c5IdbdZGIbg) | 30 mins | ASDP.NET Core MVC & SQL Server Database |
 ## Week 7 Videos App04: Social Network
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
