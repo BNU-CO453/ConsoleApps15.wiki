@@ -8,7 +8,7 @@
 [Git and GitHub](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-&-GitHub)    
 [Visual Studio 2019](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Studio-2019)  
 [Coding Guide](https://github.com/BNU-CO453/ConsoleApps15/wiki/Coding-Guide-C%23)       
-[Visual Paradigm](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Paradigm)
+[Visual Paradigm](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Paradigm)      
 [Wiki Documentation](https://github.com/BNU-CO453/ConsoleApps15/wiki/Wiki-Documentation)    
 [Example Home Page](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)   
 ## Console/Web Apps
