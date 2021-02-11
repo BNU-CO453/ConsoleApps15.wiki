@@ -10,7 +10,7 @@ By default each enumeration value is an **int**, with the first value being 0, a
     }
 ~~~
 ## Extending a single enumeration
-If you would like to display the values in a more user friendly way e.g. "First Value", then one way is to create an **extension** method.  You cannot add methods and values to the enumeration in the way java can.  Extension methods can be added to classes and enumerations in C# without modifying the orginal class or enumeration.
+If you would like to display the values in a more user friendly way e.g. "First Value", then one way is to create an **extension** method.  You cannot add methods and values to the enumeration in the way java can.  Extension methods can be added to classes and enumerations in C# without modifying the orginal class or enumeration.  However this way an extension method is needed for each different enumeration.
 ~~~csharp
     public static class ExtensionMethods
     {
