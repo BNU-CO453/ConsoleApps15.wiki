@@ -14,6 +14,7 @@ For use at home you can download and install the Community edition of Visual Stu
 Alternatively you can go to [BucksAnywhere](https://bucksanywhere.bucks.ac.uk/login) and use Visual Studio 2019 Enterprise edition.  This does not install the software in the usual way.  It uses Microsoft's [System Centre Configuration Manager (SCCM) ](https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction) which has been available since 2012 and requires the installation of an AppsAnywhere client.
 ## History of Visual Studio
 [History of Microsoft Development Languages](https://youtu.be/wI3vJDQnBWI)
+![Visual Studio History](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/VS%20History.jpg)
 This is a short video (15 mins) produced in 2020 plotting the history of language development by Microsoft from the early days of BASIC (1975) to C# today (2021).
 ## Visual Studio Code
 Visual Studio Code is a very different product, although the name is similar.  It is a lightweight version of Visual Studio and lacks many of the advanced features.  However it has proved very popular as a multiplatform tools for developing a wide range of languages, and its development over the last 10 years has been interesting.  It could be used for console App development or ASP.NET Core development, but it cannot handle multiple projects as their is no concept of a solution containing projects.  It is fundamentally based on folders containing files with Git built in.
