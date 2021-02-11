@@ -1,4 +1,4 @@
-# C# Enumerations - Alternative Values
+## C# Enumerations - Alternative Values
 By default each enumeration value is an **int**, with the first value being 0, and the second value 1, and so on.  Displaying them as their name is is straight forward.  If however you want to display them as a different value it is more difficult, although giving them different integer values is easy.
 
 ~~~csharp
@@ -9,6 +9,7 @@ By default each enumeration value is an **int**, with the first value being 0, a
         ThirdValue = 6
     }
 ~~~
+## Extending a single enumeration
 If you would like to display the values in a more user friendly way e.g. "First Value", then one way is to create an **extension** method.  You cannot add methods and values to the enumeration in the way java can.  Extension methods can be added to classes and enumerations in C# without modifying the orginal class or enumeration.
 ~~~csharp
     public static class ExtensionMethods
@@ -35,7 +36,7 @@ The description or alternative name can then be accessed e.g.
     ...
     Console.WriteLine(enum.GetEnumDescription());
 ~~~
-# Data Annotations
+## Data Annotations
 One of the strengths of ASP.NET is the ability to add annotations to data types and values.  You can easily annotate an enumeration, but I could not get the associated methods I found in StackOverflow to work.  If you find a way please let me know
 ~~~csharp
 using System.ComponentModel;
