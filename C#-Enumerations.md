@@ -61,7 +61,9 @@ namespace ConsoleAppProject.Helpers
 }
 ~~~
 ## EnumHelper Class
+The following EnumHelper class can be copied and added to your Helpers folder in your Console application or your Web Project.  It can be used as illustrated in the next section (Using EnumHelper).
 ~~~csharp
+using System.ComponentModel;
 using System.ComponentModel.DataAnnotations;
 using System.Reflection;
 
@@ -106,3 +108,14 @@ namespace ConsoleAppProject.Helpers
 }
 ~~~
 ## Using EnumHelper
+To use the EnumHelper you must have the following using list:-
+~~~csharp
+using System.ComponentModel;
+using System.ComponentModel.DataAnnotations;
+using ConsoleAppProject.Helpers;
+~~~
+You can then use the helper to access a name or a description associated with each enumeration value
+~~~csharp
+    var testDescription = EnumHelper<Grades>.GetDescription(grade);
+    var testName = EnumHelper<Grades>.GetName(grade);
+~~~
