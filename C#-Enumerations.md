@@ -119,3 +119,43 @@ You can then use the helper to access a name or a description associated with ea
     var testDescription = EnumHelper<Grades>.GetDescription(grade);
     var testName = EnumHelper<Grades>.GetName(grade);
 ~~~
+string can be used instead of var, if var is used the system will work out what type of data the variables are (like in JavaScript)
+## Alternative Extension Method (Andrei)
+Another way is to add another Extension method to the ExtensionsMethods class
+~~~csharp
+using System;
+using System.Linq;
+using System.Reflection;
+
+namespace ConsoleAppProject.Helpers
+{
+    public static class ExtensionMethods
+    {
+
+        /// <summary>
+        /// Discovered by Andrei Cruceru Where ??
+        /// Much better as it works for any enumeration but needs
+        /// using System.ComponentModel;
+        /// using System.ComponentModel.DataAnnotations;
+        /// When used.
+        /// </summary>
+
+        public static TAttribute GetAttribute<TAttribute>(this Enum enumValue)
+            where TAttribute : Attribute
+        {
+            return enumValue.GetType()
+                .GetMember(enumValue.ToString())
+                .First()
+                .GetCustomAttribute<TAttribute>();
+        }
+
+~~~
+## Using the GetAttribute() extension method
+~~~csharp
+            Console.WriteLine("\nDiscovered by Andrei!\n");
+            var gradeName = grade.GetAttribute<DisplayAttribute>().Name;
+            Console.WriteLine($"Grade Name = {gradeName}");
+
+            var gradeDescription = grade.GetAttribute<DescriptionAttribute>().Description;
+            Console.WriteLine($"Grade Description = {gradeDescription}");
+~~~
