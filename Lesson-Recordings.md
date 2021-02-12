@@ -1,7 +1,8 @@
 Each week the best lesson led by Nick and the best lesson led by Derek will be posted in this page.      
 There are 6 lessons per week, and the lesson posted by each tutor may vary from week to week.
 ## Lesson Recordings Derek
-[Week 01: CO453 Introduction, App01 Stage 2 and ASP.NET Core MVC](https://youtu.be/-HC8ZDydCZw)
+[Week 01: CO453 Introduction, App01 Stage 2 and ASP.NET Core MVC](https://youtu.be/-HC8ZDydCZw)     
+[Week 02: Various topics including App02, VP, Class Diagrams, ASP.NET](https://youtu.be/rWlFHg11rmg)
 ## Lesson Recordings Nick
 [Week 01: CO453 Introduction, App01 Stage 1](https://www.youtube.com/watch?v=wsXe0kKjFCo&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b)  
-  [Week 02: App01 Stage 2 review and structure for Stage 3](https://www.youtube.com/watch?v=LYAq6xKOvF0&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=2)
+[Week 02: App01 Stage 2 review and structure for Stage 3](https://www.youtube.com/watch?v=LYAq6xKOvF0&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=2)
