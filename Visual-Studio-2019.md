@@ -39,8 +39,8 @@ This is the best tool available for all sorts of Software Engineering diagrams i
 ![Visual Paradigm](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Visual%20Paradigm.jpg)
 ## Failed to Launch Debug Adaptor
 ![Debug Adaptor](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Failed%20to%20launch%20debug%20adapter.jpg)
-If this error occurs go to **Debug -> Options** and make sure that JavaScript is not selected as shown below
-![JavaScript Debugging]()
+If this error occurs go to **Debug -> Options** and make sure that JavaScript Debugging is not selected as shown below
+![JavaScript Debugging](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Debug%20Options.jpg)
 ## Moving Visual Studio Windows
 [This video shows you how to move the various Visual Studio Windows into different positions](https://www.youtube.com/watch?v=MqNLwuOTt3E&ab_channel=SHILPASINGHAMETHI)
 ## BucksAnywhere
