@@ -3,7 +3,7 @@ There are 6 lessons per week, and the lesson posted by each tutor may vary from 
 ## Lesson Recordings Derek
 [Week 01: CO453 Introduction, App01 Stage 2 and ASP.NET Core MVC](https://youtu.be/-HC8ZDydCZw)     
 [Week 02: Various topics including App02, VP, Class Diagrams, ASP.NET and Refactoring](https://youtu.be/rWlFHg11rmg)     
-[Week 03: A detailed look at the marking criteria for App01 and App02](https://youtu.be/r43pthhgCOA)
+[Week 03: Debugging App01 & App02 and a look at the marking criteria for App01 and App02](https://youtu.be/r43pthhgCOA)
 ## Lesson Recordings Nick
 [Week 01: CO453 Introduction, App01 Stage 1](https://www.youtube.com/watch?v=wsXe0kKjFCo&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b)  
 [Week 02: App01 Stage 2 review and structure for Stage 3](https://www.youtube.com/watch?v=LYAq6xKOvF0&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=2).  
