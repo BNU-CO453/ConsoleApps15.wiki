@@ -37,6 +37,8 @@ You can then created an empty Diagrams folder inside your project and right clic
 This is the best tool available for all sorts of Software Engineering diagrams including UML, Business Analysis, Project Management, Agile & Scrum Development.  It is widely used by major software development firms and will enhance your CV and job prospects.
 
 ![Visual Paradigm](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Visual%20Paradigm.jpg)
+## Failed to Launch Debug Adaptor
+![Debug Adaptor]()
 ## Moving Visual Studio Windows
 [This video shows you how to move the various Visual Studio Windows into different positions](https://www.youtube.com/watch?v=MqNLwuOTt3E&ab_channel=SHILPASINGHAMETHI)
 ## BucksAnywhere
