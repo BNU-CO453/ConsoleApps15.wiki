@@ -1,3 +1,4 @@
+This page summarises joint work between Derek Peacock and Andrei Cruceru
 ## C# Enumerations - Alternative Values
 By default each enumeration value is an **int**, with the first value being 0, and the second value 1, and so on.  Displaying them as their name is is straight forward.  If however you want to display them as a different value it is more difficult, although giving them different integer values is easy.
 
