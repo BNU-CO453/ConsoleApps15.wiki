@@ -5,7 +5,7 @@
 [Lesson Recordings](https://github.com/BNU-CO453/ConsoleApps15/wiki/Lesson-Recordings)              
 [Developer Survey](https://github.com/BNU-CO453/ConsoleApps15/wiki/Stack-Overflow-Survey-2019-2020)  
 ### CO453 Resources
-[Google Charts](https://github.com/BNU-CO453/ConsoleApps15/wiki/Adding-Google-Charts)
+[Google Charts](https://github.com/BNU-CO453/ConsoleApps15/wiki/Adding-Google-Charts)    
 [Mobile Apps](https://github.com/BNU-CO453/ConsoleApps15/wiki/Mobile-Apps)    
 [Git and GitHub](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-&-GitHub)    
 [Visual Studio 2019](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Studio-2019)  
