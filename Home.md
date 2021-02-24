@@ -1,6 +1,7 @@
 # CO453 Applications Programming - Module Scheme 2021
 [Online or Face-to-Face Survey](https://docs.google.com/forms/d/e/1FAIpQLSeJeFXm8TPDORtyaL3xANvIPb2cV7dpT7E_59GdJBrJY0w9Kg/viewform?usp=sf_link)     
 [Online or Face-to-Face Survey Results](https://docs.google.com/forms/d/1M116IzINs2nsuoI9mN6xT9TIXS3uncZQKgGPMtGLJh0/viewanalytics)      
+
 Before attending your weekly online or face-to-face lesson please watch the appropriate pre-lesson videos [Click on this link to go to the pre-lesson videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/CO453-Videos)   
 <br>
 Complete as much of the coding as possible before attending the class.  The power point presentations may be useful to remind you of the videos contents. 
