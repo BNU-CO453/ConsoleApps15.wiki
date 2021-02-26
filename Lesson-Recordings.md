@@ -4,8 +4,9 @@ There are 6 lessons per week, and the lesson posted by each tutor may vary from 
 [Week 01: CO453 Introduction, App01 Stage 2 and ASP.NET Core MVC](https://youtu.be/-HC8ZDydCZw)     
 [Week 02: Various topics including App02, VP, Class Diagrams, ASP.NET and Refactoring](https://youtu.be/xMnkI6_2vKI)     
 [Week 03: Debugging App01 & App02 and a look at the marking criteria for App01 and App02](https://youtu.be/r43pthhgCOA)
+[Week 04: Refactoring string values in App02 to enumerations](https://www.youtube.com/watch?v=a5cnc7ulNK8&ab_channel=DerekPeacock)
 ## Lesson Recordings Nick
 [Week 01: CO453 Introduction, App01 Stage 1](https://www.youtube.com/watch?v=wsXe0kKjFCo&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b)  
 [Week 02: App01 Stage 2 review and structure for Stage 3](https://www.youtube.com/watch?v=LYAq6xKOvF0&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=2).  
 [Week 03: Unit Testing and Refactoring App01](https://www.youtube.com/watch?v=WLZb2FEPDs4&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=3).  
-  [Week 04: Workshop on App01 and App02 issues](https://www.youtube.com/watch?v=lBm8O3WS5_Y&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=4)
+[Week 04: Workshop on App01 and App02 issues](https://www.youtube.com/watch?v=lBm8O3WS5_Y&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=4)
