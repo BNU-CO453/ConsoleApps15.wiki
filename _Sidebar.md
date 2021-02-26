@@ -19,9 +19,8 @@
 [App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02:-BMI-Calculator)   
 [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03:-Student-Marks)   
 [App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network)  
-## MonoGame Apps
+## MonoGame App
 [App05: RPG Game](https://www.monogame.net/)     
-[App06: Biological Simulation](https://www.monogame.net/)
 ## Marking
 [Agile Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Agile-Marking)   
 [Functionality Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Marking:-Functionality)   
