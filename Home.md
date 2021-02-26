@@ -25,7 +25,7 @@ Lessons are on Thursdays and Fridays (please see [Online Lessons Page](https://g
 | 09 | 19 Apr | 06 |[PPT-06: MonoGame 2D Games]() |  [Start App05: 2D Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05:-RPS-Game)| **End App04** | 
 | 10 | 26 Apr |  | Requirements Workshop | Continue App05 | |
 | 11 | 03 May |  | Requirements Walkthrough | Continue App05 | |
-| 12 | 10 May | 07  | Coding Workshop | Continue App05  |  |
+| 12 | 10 May |  | Coding Workshop | Continue App05  |  |
 | 13 | 17 May |  | Coding Workshop | Continue App05  |   |
 | 14 | 24 May |  | Code Walkthrough  | Continue App05  | **End App05** |
 | 15 | 31 May |  | **FINAL SUBMISSION** |  Final Marking | Module mark  |
