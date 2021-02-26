@@ -18,5 +18,6 @@ The game must contain the following general features
 ## Proposed Software Design (20 Marks)
 *This must be created before coding starts, you tutor should mark it before you start coding*
 ## Actual Software Design (20 Marks)
+*This must be reverse engineered after coding is completed*
 # Game Testing (20 Marks)
 # Evaluation (20 Marks)
