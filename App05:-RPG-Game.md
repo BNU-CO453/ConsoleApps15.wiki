@@ -6,7 +6,7 @@ The app must be developed using Visual Studio, C# and [MonoGame](https://www.mon
 *The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks*
 
 The game must contain the following general features
-1. The player can move an character around the screen to accomplish some objective.
+1. The player can move a character around the screen to accomplish some objective.
 2. Other moving objects/characters will try to stop the player accomplishing their objective.
 2. As the player proceeds their score can be increased by certain acts.
 3. As the player proceeds their health/energy or some other attribute will be decreased by certain acts.
