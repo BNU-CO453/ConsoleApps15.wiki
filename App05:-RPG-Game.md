@@ -14,7 +14,7 @@ The game must contain the following general features
 5. The game setting could contain static fixed objects which the player must move around such as walls, trees, rocks.
 6. Two extra features that extent/improve the general requirements such as animated characters, sound effects, music.
 # Game Use Case Diagram (20 Marks)
-*This must include all the proposed features*
+*This must include all the proposed features, your tutor must mark it before coding starts*
 # Game Class Diagram (40 Marks)
 ## Proposed Software Design (20 Marks)
 *This must be created before coding starts, you tutor should mark it before you start coding*
