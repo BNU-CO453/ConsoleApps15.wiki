@@ -12,6 +12,7 @@ The game must contain the following general features
 3. As the player proceeds their health/energy or some other attribute will be decreased by certain acts.
 4. There should be graphical setting or background for the game.
 5. The game setting could contain static fixed objects which the player must move around such as walls, trees, rocks.
+6. Two extra features that extent/improve the general requirements.
 # Game Use Case Diagram (20 Marks)
 *This must include all the proposed features*
 # Game Class Diagram (40 Marks)
@@ -20,4 +21,9 @@ The game must contain the following general features
 ## Actual Software Design (20 Marks)
 *This must be reverse engineered after coding is completed*
 # Game Testing (20 Marks)
+## Screen Shots (20 Marks)
+*Game start, middle and ending*
+## Game Walkthrough (20 Marks)
+*An example of winning the game*
+*An example of loosing the game*
 # Evaluation (20 Marks)
