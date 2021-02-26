@@ -12,7 +12,7 @@ The game must contain the following general features
 3. As the player proceeds their health/energy or some other attribute will be decreased by certain acts.
 4. There should be graphical setting or background for the game.
 5. The game setting could contain static fixed objects which the player must move around such as walls, trees, rocks.
-6. Two extra features that extent/improve the general requirements.
+6. Two extra features that extent/improve the general requirements such as animated characters, sound effects, music.
 # Game Use Case Diagram (20 Marks)
 *This must include all the proposed features*
 # Game Class Diagram (40 Marks)
