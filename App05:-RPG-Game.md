@@ -20,10 +20,10 @@ The game must contain the following general features
 *This must be created before coding starts, you tutor should mark it before you start coding*
 ## Actual Software Design (20 Marks)
 *This must be reverse engineered after coding is completed*
-# Game Testing (20 Marks)
+# Game Testing (40 Marks)
 ## Screen Shots (20 Marks)
 *Game start, middle and ending*
 ## Game Walkthrough (20 Marks)
-*An example of winning the game*
-*An example of loosing the game*
+*A live demonstration or video of winning the game*
+*An live demonstration or video example of loosing the game*
 # Evaluation (20 Marks)
