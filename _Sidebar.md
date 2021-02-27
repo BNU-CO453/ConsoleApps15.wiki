@@ -3,7 +3,8 @@
 [Pre-Lesson Videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/CO453-Videos)    
 [Online Lessons](https://github.com/BNU-CO453/ConsoleApps15/wiki/Online-Lessons)   
 [Lesson Recordings](https://github.com/BNU-CO453/ConsoleApps15/wiki/Lesson-Recordings)              
-[Developer Survey](https://github.com/BNU-CO453/ConsoleApps15/wiki/Stack-Overflow-Survey-2019-2020)  
+[Developer Survey](https://github.com/BNU-CO453/ConsoleApps15/wiki/Stack-Overflow-Survey-2019-2020)     
+[Student Surveys](https://github.com/BNU-CO453/ConsoleApps15/wiki/Student-Surveys)
 ### CO453 Resources
 [MonoGame](https://github.com/BNU-CO453/ConsoleApps15/wiki/Introduction-to-MonoGame)     
 [Google Charts](https://github.com/BNU-CO453/ConsoleApps15/wiki/Adding-Google-Charts)    
