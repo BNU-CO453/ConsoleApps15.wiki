@@ -4,7 +4,7 @@ We have produced a way of marking CO453 which is web based and has the advantage
 
 When they have been marked there will be tutor’s initial next to each mark and explanatory comments if they are needed to explain why you did not receive the maximum available mark.
 
-Any criteria with zero marks will be highlighted in red, and you may be able to correct the issue and gain extra marks.
+Any criteria with zero marks will be highlighted in red, and you may be able to correct the issue and gain extra marks if the correction is completed in a timely manner and you notify your tutor.
 
 Please got to the web site listed below and register.  YOU MUST REGISTER USING YOUR UNIVERSITY EMAIL ADDRESS.	
 
