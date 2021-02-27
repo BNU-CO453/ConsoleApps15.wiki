@@ -7,9 +7,7 @@ You may work in pairs with one other student on App02 to App05, however it must 
   
 Lessons are on Thursdays and Fridays (please see [Online Lessons Page](https://github.com/BNU-CO453/ConsoleApps15/wiki/Online-Lessons)) the following dates are week beginning dates, the actual date depends on your individual student timetable. For extra help please watch 
 
-[C# .NET Application in 60 Minutes](https://www.youtube.com/watch?v=GcFJjpMFJvI&ab_channel=TraversyMedia) and 
-
-[C# Tutorial YouTube Series](https://www.youtube.com/watch?v=SXmVym6L8dw&list=PLAC325451207E3105&index=1&ab_channel=kudvenkat)
+[C# .NET Application in 60 Minutes](https://www.youtube.com/watch?v=GcFJjpMFJvI&ab_channel=TraversyMedia) and [C# Tutorial YouTube Series](https://www.youtube.com/watch?v=SXmVym6L8dw&list=PLAC325451207E3105&index=1&ab_channel=kudvenkat)
 
 | Week | Week Begin | Video | Subject | App Start | App End |
 | :---: | :---: | ---- | ---- | ---- | ---- |
