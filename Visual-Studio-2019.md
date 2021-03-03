@@ -45,6 +45,9 @@ If this error occurs go to **Debug -> Options** and make sure that JavaScript De
 ![JavaScript Debugging](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Debug%20Options.jpg)
 ## Moving Visual Studio Windows
 [This video shows you how to move the various Visual Studio Windows into different positions](https://www.youtube.com/watch?v=MqNLwuOTt3E&ab_channel=SHILPASINGHAMETHI)
+## Visual Studio Code
+You can use Visual Studio Code instead of Visual Studio as it is much smaller and will run much quicker on low performance computers.  It does require the use of the command prompt though.
+[How to use Visual Studio Code for C# Console Applications](https://docs.microsoft.com/en-us/dotnet/core/tutorials/with-visual-studio-code)
 ## BucksAnywhere
 BucksAnywhere can be used currently with **Visual Paradigm 16.2** which is the current version of VP or **Visual Studio Enterprise Edition** which should be 16.8.3 or 16.8.4      
 [BucksAnywhere Login Page](https://bucksanywhere.bucks.ac.uk/login)
