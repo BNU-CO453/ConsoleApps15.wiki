@@ -20,7 +20,10 @@ Alternatively you can go to [BucksAnywhere](https://bucksanywhere.bucks.ac.uk/lo
 This is a short video (15 mins) produced in 2020 plotting the history of language development by Microsoft from the early days of BASIC (1975) to C# today (2021).
 ## Visual Studio Code
 Visual Studio Code is a very different product, although the name is similar.  It is a lightweight version of Visual Studio and lacks many of the advanced features.  However it has proved very popular as a multiplatform tools for developing a wide range of languages, and its development over the last 10 years has been interesting.  It could be used for console App development or ASP.NET Core development, but it cannot handle multiple projects as their is no concept of a solution containing projects.  It is fundamentally based on folders containing files with Git built in.
-[The Development of Visual Studio Code]()
+[The Development of Visual Studio Code]()    
+
+You can use Visual Studio Code instead of Visual Studio as it is much smaller and will run much quicker on low performance computers.  It does require the use of the command prompt though.
+[How to use Visual Studio Code for C# Console Applications](https://docs.microsoft.com/en-us/dotnet/core/tutorials/with-visual-studio-code)
 ## Class Diagrams in Visual Studio
 You must have selected **Class Designer** in the **Individual Components** tab in Visual Studio Installer.  If you have not, reload Visual Studio Installer and Modify the installation.  
 
@@ -45,9 +48,6 @@ If this error occurs go to **Debug -> Options** and make sure that JavaScript De
 ![JavaScript Debugging](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Debug%20Options.jpg)
 ## Moving Visual Studio Windows
 [This video shows you how to move the various Visual Studio Windows into different positions](https://www.youtube.com/watch?v=MqNLwuOTt3E&ab_channel=SHILPASINGHAMETHI)
-## Visual Studio Code
-You can use Visual Studio Code instead of Visual Studio as it is much smaller and will run much quicker on low performance computers.  It does require the use of the command prompt though.
-[How to use Visual Studio Code for C# Console Applications](https://docs.microsoft.com/en-us/dotnet/core/tutorials/with-visual-studio-code)
 ## BucksAnywhere
 BucksAnywhere can be used currently with **Visual Paradigm 16.2** which is the current version of VP or **Visual Studio Enterprise Edition** which should be 16.8.3 or 16.8.4      
 [BucksAnywhere Login Page](https://bucksanywhere.bucks.ac.uk/login)
