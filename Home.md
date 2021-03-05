@@ -3,7 +3,7 @@ Before attending your weekly online or face-to-face lesson please watch the appr
 [Click on this link to go to the pre-lesson videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/CO453-Videos)   
 <br>
 Complete as much of the coding as possible before attending the class.  The power point presentations may be useful to remind you of the videos contents. 
-You may work in pairs with one other student on App02 to App05, however it must be a different person for each app.<br>
+You may work in pairs with one other student on App02 to App05, however it must be a different person for each app. [Click Here for the Code Marking System](http://www.valerianweb.com/bnucms)<br>
   
 Lessons are on Thursdays and Fridays (please see [Online Lessons Page](https://github.com/BNU-CO453/ConsoleApps15/wiki/Online-Lessons)) the following dates are week beginning dates, the actual date depends on your individual student timetable. For extra help please watch 
 
