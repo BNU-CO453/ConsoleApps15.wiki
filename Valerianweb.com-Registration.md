@@ -6,7 +6,7 @@ Any criteria with zero marks will be highlighted in red, and you may be able to 
 
 Please got to the web site listed below and register.  YOU MUST REGISTER USING YOUR UNIVERSITY EMAIL ADDRESS.                
 
-[http://www.valerianweb.com/bnucms/(http://www.valerianweb.com/bnucms/)
+[http://www.valerianweb.com/bnucms/](http://www.valerianweb.com/bnucms/)
 
 You will not receive an email, but you must confirm your registration by clicking on the link provided.
 
