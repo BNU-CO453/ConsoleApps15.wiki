@@ -29,4 +29,4 @@
 [Functionality Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Marking:-Functionality)   
 [Testing Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Marking:-Testing)  
 [Quality Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Marking:-Quality)   
-[BNU-CMS Registration](https://github.com/BNU-CO453/ConsoleApps15/wiki/Valerianweb.com-Registration) 
+[BNU-CMS Registration](https://github.com/BNU-CO453/ConsoleApps15/wiki/ValerianWeb-Code-Marking-System-Registration) 
