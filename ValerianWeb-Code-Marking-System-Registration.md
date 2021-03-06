@@ -21,7 +21,4 @@ Alternatively, if you do not want your results to be displayed at all please let
 
 If you are happy for others to see your results you need to do nothing, otherwise please email [derek.peacock@bucks.ac.uk](derek.peacock@bucks.ac.uk) if you want to opt out of your results being on display.
 
-We hope this new system will provide you with much more in the way of individual feedback on your development of these applications.  This is similar to a work situation where you would routinely be receiving feedback from other team members  from issues posted on GitHub or from code walkthroughs.
-
-Best wishes
-Derek
+We hope this new system will provide you with much more in the way of individual feedback on your development of these applications.  This is similar to a work situation where you would routinely be receiving feedback from other team members from issues posted on GitHub or from code walkthroughs.
