@@ -1,3 +1,4 @@
+![Valerianweb.com](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/ValerianWeb_bnucms.jpg)
 We have produced a way of marking CO453 which is web based and has the advantage that you will be able to see all your marks for each of the Apps.  There are over 40 criteria for each App, and if they have not been marked then they will be listed in grey with no tutor’s initials next to the mark.
 
 When they have been marked there will be tutor’s initial next to each mark and explanatory comments if they are needed to explain why you did not receive the maximum available mark.
