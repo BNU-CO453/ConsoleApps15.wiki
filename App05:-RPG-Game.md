@@ -2,6 +2,7 @@
 This app will a a simple 2D game similar to PacMan where the player moves a character around the screen eating, picking up or shooting some item, whilst other actors (objects that also move around) hinder or get in the way of the player's character completing their mission.    
 
 The app must be developed using Visual Studio, C# and [MonoGame](https://www.monogame.net/) for any suitable platform such as Mobile Phone, Tablet, Games Console or Desktop using IOS, Android, Windows, Linux, PS4, XBox.
+
 [See for example YouTube Video Series on MonoGame Development](https://www.youtube.com/watch?v=r5dM0_J7KuY&ab_channel=Oyyou)
 # General Requirements (20 Marks)
 *The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks*
