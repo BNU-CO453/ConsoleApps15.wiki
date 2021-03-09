@@ -1,6 +1,6 @@
 # YouTube Video Series
 Please watch the following series on YouTube to learn how to create a simple 2D RPG game using MonoGame and Visual Studio 2019
-1. [Tutorial 001: Drawing a Sprite](https://www.youtube.com/watch?v=r5dM0_J7KuY&ab_channel=Oyyou)
+1. [Tutorial 001 (10mins) : Drawing a Sprite](https://www.youtube.com/watch?v=r5dM0_J7KuY&ab_channel=Oyyou)
 2. [Tutorial 002: Moving a Sprite](https://www.youtube.com/watch?v=UpvtFuOb9Lc&ab_channel=Oyyou)
 3. [Tutorial 003: The Sprite Class](https://www.youtube.com/watch?v=F_q7XFmJhgs&ab_channel=Oyyou)
 4. [Tutorial 004: Input Wrapper Class - Multiplayer](https://www.youtube.com/watch?v=m8gGiqwQc7o&ab_channel=Oyyou)
