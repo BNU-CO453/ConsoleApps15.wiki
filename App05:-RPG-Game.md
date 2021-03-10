@@ -22,7 +22,8 @@ By far the simplest game to go for is one where each sprite is simply a single i
 3. Sprites with one animation for each of 4 directions.
 4. Sprites with unlimited animations.
 5. Firing projectiles or spawning enemies.
-6. Spawning animated enemies.
+6. Spawning animated enemies.     
+
 PLEASE GET A GAME WORKING WITH SIMPLE SPRITES FIRST AND THEN ADD ONE OR MORE OF THESE EXTENSIONS.
 The majority of the marks > 70% are for a simple working game.
 # Game Use Case Diagram (20 Marks)
