@@ -14,7 +14,7 @@ The game must contain the following general features
 2. As the player proceeds their score can be increased by certain acts.
 3. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
 4. There should be graphical setting or background for the game.
-5. The game setting could contain static fixed objects which the player must move around such as walls, trees, rocks.
+5. The game should contain collision detection between the player object and other objects such as fixed objects such as walls, trees, rocks.
 6. Two extra features that extent/improve the general requirements such as animated characters, rotation, movement in all directions, sound effects, music.
 #  Extra Features
 By far the simplest game to go for is one where each sprite is simply a single image, and the player controlling the player sprite can only move in 2 or 4 directions.  The following extra features are ranked in order of difficulty.
