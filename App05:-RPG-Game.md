@@ -11,10 +11,20 @@ The game must contain the following general features
 1. The player can move a character around the screen to accomplish some objective.
 2. Other moving objects/characters will try to stop the player accomplishing their objective.
 2. As the player proceeds their score can be increased by certain acts.
-3. As the player proceeds their health/energy or some other attribute will be decreased by certain acts.
+3. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
 4. There should be graphical setting or background for the game.
 5. The game setting could contain static fixed objects which the player must move around such as walls, trees, rocks.
-6. Two extra features that extent/improve the general requirements such as animated characters, sound effects, music.
+6. Two extra features that extent/improve the general requirements such as animated characters, rotation, movement in all directions, sound effects, music.
+#  Extra Features
+By far the simplest game to go for is one where each sprite is simply a single image, and the player controlling the player sprite can only move in 2 or 4 directions.  The following extra features are ranked in order of difficulty.
+1. Player or other Sprite moves in all directions.
+2. Sprites with a single animation
+3. Sprites with one animation for each of 4 directions.
+4. Sprites with unlimited animations.
+5. Firing projectiles or spawning enemies.
+6. Spawning animated enemies.
+PLEASE GET A GAME WORKING WITH SIMPLE SPRITES FIRST AND THEN ADD ONE OR MORE OF THESE EXTENSIONS.
+The majority of the marks > 70% are for a simple working game.
 # Game Use Case Diagram (20 Marks)
 *This must include all the proposed features, your tutor must mark it before coding starts*
 # Game Class Diagram (40 Marks)
