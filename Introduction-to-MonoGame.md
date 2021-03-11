@@ -13,7 +13,8 @@ Many tutorials keep re-programming the Sprite class, I would have settled on a b
 6. [Tutorial 006: Sprite Shooting Bullets](https://www.youtube.com/watch?v=G7xSWcmnC0c&ab_channel=Oyyou)
 7. [Tutorial 007: Sprite Death & Re-Spawn](https://www.youtube.com/watch?v=M11a9VHewmA&ab_channel=Oyyou)
 8. [Tutorial 008: Sprite Scores](https://www.youtube.com/watch?v=gWKKNS4AjOk&ab_channel=Oyyou)
-9. Tutorial 009: Collision Detection - NOT THE BEST WAY
+9. Tutorial 009: Collision Detection - NOT THE BEST WAY      
+10. [Tutorial 011: Sprite Animation](https://www.youtube.com/watch?v=OLsiWxgONeM&list=PLV27bZtgVIJqoeHrQq6Mt_S1-Fvq_zzGZ&index=11&ab_channel=Oyyou)
 
 # Resources
 The following links can be useful in getting started in [MonoGame](https://www.monogame.net/)
