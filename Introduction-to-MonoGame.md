@@ -24,6 +24,7 @@ The following links can be useful in getting started in [MonoGame](https://www.m
 4. [A* Pathfinder Search Algorithm in C#](https://dotnetcoretutorials.com/2020/07/25/a-search-pathfinding-algorithm-in-c/)
 # Andrei's Resources
 1. [Animated Sprites](https://github.com/andreicruceru95/RPGGame/wiki/Animated-Sprites)
+2. [Adding a Dynamic Camera](https://github.com/andreicruceru95/RPGGame/wiki/Setting-a-2D-camera)
 1. [Open Game Art](https://opengameart.org/)  -2D images, animations and 3D objects. Mostly free.</li>
 2. [Sounds](http://soundimage.org/) -over 2000 tracks and 4000 images </li> 
 3. [Retro sprite creater](https://retro-sprite-creator.nihey.org/character/eyJiYXNlIjoiMjJiOTJhZjUifQ==) -Custom characters</li>
