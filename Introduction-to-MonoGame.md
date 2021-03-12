@@ -23,9 +23,7 @@ The following links can be useful in getting started in [MonoGame](https://www.m
 3. [Udemy Course: MonoGame Introduction to C# Game Programming](https://www.udemy.com/course/monogame/)     
 4. [A* Pathfinder Search Algorithm in C#](https://dotnetcoretutorials.com/2020/07/25/a-search-pathfinding-algorithm-in-c/)
 # Andrei's Resources
-<ol>
-<li> [Open Game Art](https://opengameart.org/)  -2D images, animations and 3D objects. Mostly free.</li>
-<li> [Sounds](http://soundimage.org/) -over 2000 tracks and 4000 images </li> 
-<li> [Retro sprite creater](https://retro-sprite-creator.nihey.org/character/eyJiYXNlIjoiMjJiOTJhZjUifQ==) -Custom characters</li>
-<li> [Craftpix](https://craftpix.net/freebies/page/13/)- 2D and 3D assets, some free, some require purchase </li>
-</ol>
+1. [Open Game Art](https://opengameart.org/)  -2D images, animations and 3D objects. Mostly free.</li>
+2. [Sounds](http://soundimage.org/) -over 2000 tracks and 4000 images </li> 
+3. [Retro sprite creater](https://retro-sprite-creator.nihey.org/character/eyJiYXNlIjoiMjJiOTJhZjUifQ==) -Custom characters</li>
+4. [Craftpix](https://craftpix.net/freebies/page/13/)- 2D and 3D assets, some free, some require purchase </li>
