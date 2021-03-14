@@ -6,7 +6,7 @@ The app must be developed using Visual Studio, C# and [MonoGame](https://www.mon
 [Please watch the following YouTube Video Series over the Easter Break](https://github.com/BNU-CO453/ConsoleApps15/wiki/Introduction-to-MonoGame) and come back from Easter with a selected game outline.
 
 # General Requirements (16 Marks) 
-*The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks*
+*The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
 
 The game must contain the following general features
 1. The player can move a character around the screen to accomplish some objective.
@@ -28,10 +28,10 @@ By far the simplest game to go for is one where each sprite is simply a single i
 PLEASE GET A GAME WORKING WITH SIMPLE SPRITES FIRST AND THEN ADD ONE OR MORE OF THESE EXTENSIONS.
 The majority of the marks > 70% are for a simple working game.
 # Game Use Case Diagram (16 Marks)
-*This must include all the proposed features, your tutor must mark it in week before coding starts*
+*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
 # Game Class Diagram (40 Marks)
 ## Initial Software Design (20 Marks)
-*This must be created before coding starts, you tutor should mark it before you start coding*
+*This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 ## Final Software Design (20 Marks)
 *This must be reverse engineered after coding is completed*
 # Game Testing (40 Marks)
