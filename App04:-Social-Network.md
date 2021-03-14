@@ -7,7 +7,7 @@ Please read the BlueJ book for a deeper understanding of the concepts covered.
 ## Web Only Version
 If you wish to create a Web version of this app using ASP.NET Core then YOU MUST READ [Tutorial: Implement inheritance - ASP.NET MVC with EF Core](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/inheritance?view=aspnetcore-5.0).  You can if you wish create a web only version (NO CONSOLE APP) which would also count as your extension of the requirements worth around 15% of the marks.  The **Post**, **PhotoPost** and  **MessagePost** classes would form the Model, the controller and view would form the NetworkApp.
 
-You must add any images to an images folder inside of the wwwroot folder.  There is no need to add code for users to upload image files.
+You must add any images to an **images** folder (the hmtl naming convention folder names start with lower case letters) inside of the wwwroot folder.  There is no need to add code for users to upload image files.  Although that is an extension that would be needed for a full featured application.
 ## Features
 The user can:-
 1. Add a message Post to the list of posts.
