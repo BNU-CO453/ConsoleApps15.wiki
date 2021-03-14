@@ -28,11 +28,11 @@ By far the simplest game to go for is one where each sprite is simply a single i
 PLEASE GET A GAME WORKING WITH SIMPLE SPRITES FIRST AND THEN ADD ONE OR MORE OF THESE EXTENSIONS.
 The majority of the marks > 70% are for a simple working game.
 # Game Use Case Diagram (16 Marks)
-*This must include all the proposed features, your tutor must mark it before coding starts*
+*This must include all the proposed features, your tutor must mark it in week before coding starts*
 # Game Class Diagram (40 Marks)
-## Proposed Software Design (20 Marks)
+## Initial Software Design (20 Marks)
 *This must be created before coding starts, you tutor should mark it before you start coding*
-## Actual Software Design (20 Marks)
+## Final Software Design (20 Marks)
 *This must be reverse engineered after coding is completed*
 # Game Testing (40 Marks)
 ## Screen Shots (16 Marks)
