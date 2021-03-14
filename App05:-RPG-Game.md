@@ -35,9 +35,10 @@ The majority of the marks > 70% are for a simple working game.
 ## Actual Software Design (20 Marks)
 *This must be reverse engineered after coding is completed*
 # Game Testing (40 Marks)
-## Screen Shots (20 Marks)
-*Game start, middle and ending*
-## Game Walkthrough (20 Marks)
+## Screen Shots (16 Marks)
+*At least 4 screen shots Game start, middle and ending (win and lose)*
+## Game Walkthrough (46 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
 # Evaluation (20 Marks)
+
