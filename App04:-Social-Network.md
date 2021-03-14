@@ -19,14 +19,14 @@ The user can:-
 7. Add comments to a particular post.
 8. Like and unlike a particular post.
 ## Design
-### UML: Use Case Diagram
+### UML: Use Case Diagram (10 marks)
 *to be inserted by the student*
-### UML: Class Diagram
+### UML: Class Diagram (10 marks)
 *to be inserted by the student*
-## Testing
-### Screen Shots of Each Feature
+## Testing (18 marks)
+*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
 ### Black Box Testing
-*to be inserted by the student*
+*NONE*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
