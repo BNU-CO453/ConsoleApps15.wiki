@@ -5,7 +5,7 @@ This application is the first version of a system that will allow users to post 
 [There is a video to guide you through the code refactoring.](https://youtu.be/5zQTaEsYHoE)     
 Please read the BlueJ book for a deeper understanding of the concepts covered.
 
-If you wish to create a Web version of this app using ASP.NET Core then you must read [Tutorial: Implement inheritance - ASP.NET MVC with EF Core](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/inheritance?view=aspnetcore-5.0)
+If you wish to create a Web version of this app using ASP.NET Core then YOU MUST READ [Tutorial: Implement inheritance - ASP.NET MVC with EF Core](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/inheritance?view=aspnetcore-5.0).  You can if you wish create a web only version which would also count as your extension of the requirements worth around 15% of the marks.
 ## Features
 The user can:-
 1. Add a message Post to the list of posts.
