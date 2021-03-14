@@ -19,9 +19,9 @@ The user can:-
 7. Add comments to a particular post.
 8. Like and unlike a particular post.
 ## Design
-### UML: Use Case Diagram (10 marks)
+### UML: Use Case Diagram (16 marks)
 *to be inserted by the student*
-### UML: Class Diagram (10 marks)
+### UML: Class Diagram (14 marks)
 *to be inserted by the student*
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
