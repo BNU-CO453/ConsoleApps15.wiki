@@ -41,6 +41,8 @@ In the lesson students are expected to extend App01 to stage 2 before next weeks
 | [App04 Social Network ](https://youtu.be/5zQTaEsYHoE) | 33 mins |  Refactoring using inheritance |
 | [App04 Supplementary](https://youtu.be/6ZPIR6-L8C8) | 6 mins |  How find a Post (to be viewed in week 7) |
 ## Week 8 Videos App04: ASP.NET Web Version
+| Video | Time | Topics Covered |
+| ---- | :----: | ---- |
 | [App04: Web Version](https://youtu.be/FfzFPZVCY8E) | 30 mins | Adding and displaying Message and Photo Posts |     
 | [App04: Web Version](https://youtu.be/rkky8CRIyfA) | 26 mins | Filtering, Searching, Liking and Commenting |
 ## Week 9 Videos App05: MonoGame RPG
