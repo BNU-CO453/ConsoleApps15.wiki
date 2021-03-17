@@ -43,7 +43,7 @@ In the lesson students are expected to extend App01 to stage 2 before next weeks
 ## Week 8 Videos App04: ASP.NET Web Version
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
-| [App04: Web Version](https://youtu.be/FfzFPZVCY8E) | 30 mins | Adding and displaying Message and Photo Posts |     
+| [App04: Web Version](https://youtu.be/FfzFPZVCY8E) | 33 mins | Adding and displaying Message and Photo Posts |     
 | [App04: Web Version](https://youtu.be/rkky8CRIyfA) | 26 mins | Filtering, Searching, Liking and Commenting |
 ## Week 9 Videos App05: MonoGame RPG
 | Video | Time | Topics Covered |
