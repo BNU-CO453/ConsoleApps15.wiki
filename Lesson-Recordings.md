@@ -6,7 +6,7 @@ There are 6 lessons per week, and the lesson posted by each tutor may vary from 
 [Week 03: Debugging App01 & App02 and a look at the marking criteria for App01 and App02](https://youtu.be/r43pthhgCOA)     
 [Week 04: Refactoring string values in App02 to enumerations](https://www.youtube.com/watch?v=a5cnc7ulNK8&ab_channel=DerekPeacock)     
 [Week 05: Debugging App03, Marking App01/02](https://youtu.be/4BvgRi5qPrw)       
-[Week 06: Restructuring App03, Examples Games for App05](https://youtu.be/d6MZOB6TzV4)
+[Week 06: Restructuring App03, Examples Games for App05](https://youtu.be/d6MZOB6TzV4)     
 [Week 07: App03 ASP.NET Web Views and using Codecademy to learn C#](https://youtu.be/ypEcbt5fJm0)
 ## Lesson Recordings Nick
 [Week 01: CO453 Introduction, App01 Stage 1](https://www.youtube.com/watch?v=wsXe0kKjFCo&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b)  
