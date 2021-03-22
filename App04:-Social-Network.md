@@ -25,7 +25,8 @@ The user can:-
 ### UML: Use Case Diagram (16 marks)
 *to be inserted by the student*
 ### UML: Class Diagram (14 marks)
-*to be inserted by the student*
+*to be replaced by the student*
+![Class Diagram]()
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
 ### Black Box Testing
