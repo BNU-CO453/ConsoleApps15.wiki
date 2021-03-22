@@ -16,6 +16,7 @@ The game must contain the following general features
 4. There should be graphical setting or background for the game.
 5. The game should contain collision detection between the player object and other objects such as fixed objects such as walls, trees, rocks.
 6. Two extra features that extent/improve the general requirements such as animated characters, rotation, movement in all directions, sound effects, music.
+
 #  Extra Features
 By far the simplest game to go for is one where each sprite is simply a single image, and the player controlling the player sprite can only move in 2 or 4 directions.  The following extra features are ranked in order of difficulty.
 1. Player or other Sprite moves in all directions.
@@ -24,7 +25,7 @@ By far the simplest game to go for is one where each sprite is simply a single i
 4. Sprites with unlimited animations.
 5. Firing projectiles or spawning enemies.
 6. Spawning animated enemies.     
-
+![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
 PLEASE GET A GAME WORKING WITH SIMPLE SPRITES FIRST AND THEN ADD ONE OR MORE OF THESE EXTENSIONS.
 The majority of the marks > 70% are for a simple working game.
 # Game Use Case Diagram (16 Marks)
