@@ -10,6 +10,7 @@ The first version of this application will allow a tutor to enter a single mark 
 5. A Mobile phone version of the App which can save, open and edit the student and their marks
 
 [This is a key tutorial illustrating how to create an SQL Database from C# classes based on Contoso University](https://docs.microsoft.com/en-gb/aspnet/core/data/ef-mvc/intro?view=aspnetcore-5.0)     
+![Google Pie Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Pie%20Chart.jpg)
 
 | Mark Range | Grade | Classification |
 | :----: | :----: | ---- |
