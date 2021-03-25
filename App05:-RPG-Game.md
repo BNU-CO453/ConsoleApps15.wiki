@@ -3,7 +3,8 @@ This app will a create a simple 2D game similar to PacMan where the player moves
 
 The app must be developed using Visual Studio, C# and [MonoGame](https://www.monogame.net/) for any suitable platform such as Mobile Phone, Tablet, Games Console or Desktop using IOS, Android, Windows, Linux, PS4, XBox.
 
-[Please watch the following YouTube Video Series over the Easter Break](https://github.com/BNU-CO453/ConsoleApps15/wiki/Introduction-to-MonoGame) and come back from Easter with a selected game outline.       
+[Please watch the following YouTube Video Series over the Easter Break](https://github.com/BNU-CO453/ConsoleApps15/wiki/Introduction-to-MonoGame)     
+Come back from Easter with a selected game outline.   You can start the game with a new MonogGame project (see the videos for week ??) or take a copy of this App05 MonoGame Template by clicking on the Template Button]()    
 ![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
 # General Requirements (16 Marks) 
 *The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
