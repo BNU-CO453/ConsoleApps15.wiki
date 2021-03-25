@@ -50,7 +50,7 @@ In the lesson students are expected to extend App01 to stage 2 before next weeks
 | ---- | :----: | ---- |
 | [App05 RPG Game Part 1](https://youtu.be/bh-3KnQ0UkA) | 18 mins | Setting up and starting a MonoGame |
 | [App05 RGP Game Part 2](https://youtu.be/2RyzLPgOoDs) | 15 mins | Adding a Sprite and PlayerSprite |
-| [Lesson on Using the App05 MonoGame Template]() | 16 mins | A guide to using the template as a starting point |
+| [Lesson on Using the App05 MonoGame Template](https://youtu.be/I7pJJCzaEOg) | 16 mins | A guide to using the template as a starting point |
 | [Lesson on MonoGame: Adding Assets](https://youtu.be/P-m7mScuYTg) | 54 mins | Adding fonts, sound effects and music |
 ## Last Years RPS Game
 | Video | Time | Topics Covered |
