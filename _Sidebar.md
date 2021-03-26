@@ -16,7 +16,6 @@
 [Visual Paradigm](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Paradigm)      
 [Wiki Documentation](https://github.com/BNU-CO453/ConsoleApps15/wiki/Wiki-Documentation)    
 [Example Home Page](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)    
-[]
 ## Console/Web Apps
 [App01: Distance Converter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01:-Distance-Converter)   
 [App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02:-BMI-Calculator)   
