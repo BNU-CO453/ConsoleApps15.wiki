@@ -1,4 +1,5 @@
-# CO453 Applications Programming - Module Scheme 2021
+# CO453 Applications Programming
+## Module Scheme 2021
 Before attending your weekly online or face-to-face lesson please watch the appropriate pre-lesson videos     
 [Click on this link to go to the pre-lesson videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/CO453-Videos)   
 <br>
