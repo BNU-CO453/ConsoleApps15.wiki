@@ -13,7 +13,7 @@ Many tutorials keep re-programming the Sprite class, I would have settled on a b
 [Tutorial 006: Sprite Shooting Bullets](https://www.youtube.com/watch?v=G7xSWcmnC0c&ab_channel=Oyyou)    
 [Tutorial 007: Sprite Death & Re-Spawn](https://www.youtube.com/watch?v=M11a9VHewmA&ab_channel=Oyyou)    
 [Tutorial 008: Sprite Scores](https://www.youtube.com/watch?v=gWKKNS4AjOk&ab_channel=Oyyou)    
-Tutorial 009: Collision Detection - NOT THE BEST WAY    
+Tutorial 009: Collision Detection - NOT THE BEST WAY (use Rectangle.Intersects(OtherRectangle)    
 [Tutorial 010: The Pong Game]()         
 [Tutorial 011: Sprite Animation](https://www.youtube.com/watch?v=OLsiWxgONeM&list=PLV27bZtgVIJqoeHrQq6Mt_S1-Fvq_zzGZ&index=11&ab_channel=Oyyou)    
 [Tutorial 012: Interface Buttons](https://www.youtube.com/watch?v=lcrgj26G5Hg&list=PLV27bZtgVIJqoeHrQq6Mt_S1-Fvq_zzGZ&index=12&ab_channel=Oyyou)     
