@@ -5,18 +5,18 @@ If you do not need to have two different sprites controlled by different keys, y
 
 Many tutorials keep re-programming the Sprite class, I would have settled on a basic sprite and developed it as needed.
 
-1. [Tutorial 001 (10 mins) : Drawing a Sprite](https://www.youtube.com/watch?v=r5dM0_J7KuY&ab_channel=Oyyou)
-2. [Tutorial 002 (7 mins) : Moving a Sprite](https://www.youtube.com/watch?v=UpvtFuOb9Lc&ab_channel=Oyyou)
-3. [Tutorial 003: The Sprite Class](https://www.youtube.com/watch?v=F_q7XFmJhgs&ab_channel=Oyyou)
-4. [Tutorial 004: Input Wrapper Class - Multiplayer](https://www.youtube.com/watch?v=m8gGiqwQc7o&ab_channel=Oyyou)
-5. [Tutorial 005: Rotating Sprites](https://www.youtube.com/watch?v=MMO70m4R2eE&ab_channel=Oyyou)
-6. [Tutorial 006: Sprite Shooting Bullets](https://www.youtube.com/watch?v=G7xSWcmnC0c&ab_channel=Oyyou)
-7. [Tutorial 007: Sprite Death & Re-Spawn](https://www.youtube.com/watch?v=M11a9VHewmA&ab_channel=Oyyou)
-8. [Tutorial 008: Sprite Scores](https://www.youtube.com/watch?v=gWKKNS4AjOk&ab_channel=Oyyou)
-9. Tutorial 009: Collision Detection - NOT THE BEST WAY 
-10. [Tutorial 010: The Pong Game]()         
-11. [Tutorial 011: Sprite Animation](https://www.youtube.com/watch?v=OLsiWxgONeM&list=PLV27bZtgVIJqoeHrQq6Mt_S1-Fvq_zzGZ&index=11&ab_channel=Oyyou)
-12. [Tutorial 012: Interface Buttons](https://www.youtube.com/watch?v=lcrgj26G5Hg&list=PLV27bZtgVIJqoeHrQq6Mt_S1-Fvq_zzGZ&index=12&ab_channel=Oyyou) 
+[Tutorial 001 (10 mins) : Drawing a Sprite](https://www.youtube.com/watch?v=r5dM0_J7KuY&ab_channel=Oyyou)
+[Tutorial 002 (7 mins) : Moving a Sprite](https://www.youtube.com/watch?v=UpvtFuOb9Lc&ab_channel=Oyyou)
+[Tutorial 003: The Sprite Class](https://www.youtube.com/watch?v=F_q7XFmJhgs&ab_channel=Oyyou)
+[Tutorial 004: Input Wrapper Class - Multiplayer](https://www.youtube.com/watch?v=m8gGiqwQc7o&ab_channel=Oyyou)
+[Tutorial 005: Rotating Sprites](https://www.youtube.com/watch?v=MMO70m4R2eE&ab_channel=Oyyou)
+[Tutorial 006: Sprite Shooting Bullets](https://www.youtube.com/watch?v=G7xSWcmnC0c&ab_channel=Oyyou)
+[Tutorial 007: Sprite Death & Re-Spawn](https://www.youtube.com/watch?v=M11a9VHewmA&ab_channel=Oyyou)
+[Tutorial 008: Sprite Scores](https://www.youtube.com/watch?v=gWKKNS4AjOk&ab_channel=Oyyou)
+Tutorial 009: Collision Detection - NOT THE BEST WAY 
+[Tutorial 010: The Pong Game]()         
+[Tutorial 011: Sprite Animation](https://www.youtube.com/watch?v=OLsiWxgONeM&list=PLV27bZtgVIJqoeHrQq6Mt_S1-Fvq_zzGZ&index=11&ab_channel=Oyyou)
+[Tutorial 012: Interface Buttons](https://www.youtube.com/watch?v=lcrgj26G5Hg&list=PLV27bZtgVIJqoeHrQq6Mt_S1-Fvq_zzGZ&index=12&ab_channel=Oyyou) 
 # Resources
 The following links can be useful in getting started in [MonoGame](https://www.monogame.net/)
 1. [MonoGame Getting Started Documentation](https://docs.monogame.net/articles/getting_started/0_getting_started.html)
