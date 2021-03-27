@@ -16,7 +16,7 @@ Many tutorials keep re-programming the Sprite class, I would have settled on a b
 9. Tutorial 009: Collision Detection - NOT THE BEST WAY 
 10. [Tutorial 010: The Pong Game]()         
 11. [Tutorial 011: Sprite Animation](https://www.youtube.com/watch?v=OLsiWxgONeM&list=PLV27bZtgVIJqoeHrQq6Mt_S1-Fvq_zzGZ&index=11&ab_channel=Oyyou)
-12. [Tutorial 012: Interface Buttons] (https://www.youtube.com/watch?v=lcrgj26G5Hg&list=PLV27bZtgVIJqoeHrQq6Mt_S1-Fvq_zzGZ&index=12&ab_channel=Oyyou) 
+12. [Tutorial 012: Interface Buttons](https://www.youtube.com/watch?v=lcrgj26G5Hg&list=PLV27bZtgVIJqoeHrQq6Mt_S1-Fvq_zzGZ&index=12&ab_channel=Oyyou) 
 # Resources
 The following links can be useful in getting started in [MonoGame](https://www.monogame.net/)
 1. [MonoGame Getting Started Documentation](https://docs.monogame.net/articles/getting_started/0_getting_started.html)
