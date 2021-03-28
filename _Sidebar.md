@@ -1,5 +1,6 @@
 ### CO453 Module Index
 [Module Scheme](https://github.com/BNU-CO453/ConsoleApps15/wiki)   
+[Jan Module Scheme](https://github.com/BNU-CO453/ConsoleApps15/wiki/Jan-Module-Scheme)
 [Pre-Lesson Videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/CO453-Videos)    
 [Online Lessons](https://github.com/BNU-CO453/ConsoleApps15/wiki/Online-Lessons)   
 [Lesson Recordings](https://github.com/BNU-CO453/ConsoleApps15/wiki/Lesson-Recordings)              
