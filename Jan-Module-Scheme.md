@@ -6,12 +6,8 @@
 | 04 | 06 May | 04 |[PPT-04: Test Driven Development](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-04%20Test%20Driven%20Development.pdf) |  [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03:-Student-Marks)  | **End App01**, **End App02** | 
 | 05 | 13 May |  |  Workshop |Continue App03 | |
 | 06 | 20 May | 05 | [PPT-05: Inheritance & Polymorphism](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-05%20Using%20Inheritance.pdf)  | [Start App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network) | **End App03**  |
-| 08 | 03 Jun |  |  Workshop |Continue App04 | 
-| **3** | **Weeks** |  | **EASTER VACATION** | **EASTER VACATION** | |
-| 09 | 10 Jun | 06 |[PPT-06: MonoGame 2D Games]() |  [Start App05: 2D Game](https://www.monogame.net/)| **End App04** | 
-| 10 | 17 Jun |  | Requirements Workshop | Continue App05 | |
-| 11 | 24 Jun |  | Requirements Walkthrough | Continue App05 | |
-| 12 | 10 May |  | Coding Workshop | Continue App05  |  |
-| 13 | 17 May |  | Game/Code Walkthrough | Continue App05  |   |
-| 14 | 24 May |  | Game/Code Walkthrough  | Continue App05  | **End App05** |
-| 15 | 31 May |  | **FINAL SUBMISSION** |  Final Marking | Module mark  |
+| 07 | 27 May |  |  Workshop | Continue App04 | 
+| 08 | 03 Jun | 06 |[PPT-06: MonoGame 2D Games]() |  [Start App05: 2D Game](https://www.monogame.net/)| **End App04** | 
+| 09 | 10 Jun |  | Requirements Walkthrough  | Continue App05 | |
+| 10 | 17 Jun |  | Workshop | Continue App05  |   |
+| 11 | 24 Jun |  | Game/Code Walkthrough  |   | **End App05** |
