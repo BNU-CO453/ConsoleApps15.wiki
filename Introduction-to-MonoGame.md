@@ -1,9 +1,7 @@
 # YouTube Video Series
-Please watch the following series on YouTube to learn how to create a simple 2D RPG game using MonoGame and Visual Studio 2019.   
+Please watch the following series on YouTube to learn how to create a simple 2D RPG game using MonoGame and Visual Studio 2019. No marks will be lost for a game that simply contains a fixed single image sprite.   
 
-If you do not need to have two different sprites controlled by different keys, you do not need the Input Wrapper class, and you do not need your game to include rotating or animated sprites.  No marks will be lost of a game that simply contains a fixed single image sprite.    
-
-Many tutorials keep re-programming the Sprite class, I would have settled on a basic sprite and developed it as needed.
+In many tutorials he keep re-programming the Sprite class, I would have settled on a base sprite with a single image and developed it as needed using inheritance.
 
 [Tutorial 001 (10 mins) : Drawing a Sprite](https://www.youtube.com/watch?v=r5dM0_J7KuY&ab_channel=Oyyou)    
 [Tutorial 002 (7 mins) : Moving a Sprite](https://www.youtube.com/watch?v=UpvtFuOb9Lc&ab_channel=Oyyou)    
@@ -21,6 +19,7 @@ Tutorial 009: Collision Detection - NOT THE BEST WAY (use Rectangle.Intersects(O
 The following links can be useful in getting started in [MonoGame](https://www.monogame.net/)
 1. [MonoGame Getting Started Documentation](https://docs.monogame.net/articles/getting_started/0_getting_started.html)
 2. [Microsoft XnaFramework API](https://docs.monogame.net/api/Microsoft.Xna.Framework.html)
+2. [Is MonoGame Right for You? An indepth guide to MonoGame](https://www.gamesindustry.biz/articles/2020-01-16-what-is-the-best-game-engine-is-monogame-the-right-game-engine-for-you)
 3. [Udemy Course: MonoGame Introduction to C# Game Programming](https://www.udemy.com/course/monogame/)     
 4. [A* Pathfinder Search Algorithm in C#](https://dotnetcoretutorials.com/2020/07/25/a-search-pathfinding-algorithm-in-c/)
 5. [90 Top-Down 2D Game Assets](https://graphicriver.net/top-down-and-2d-graphics-in-game-assets)
