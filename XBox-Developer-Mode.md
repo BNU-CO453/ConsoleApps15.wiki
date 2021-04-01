@@ -6,8 +6,9 @@ You can [Register as a Microsoft App Developer](https://developer.microsoft.com/
 # Step 2: Dev Mode Activation of your XBox
 
 You need to download and **Dev Mode Activation** App on your XBox from the Microsoft store.
-[XBox One Developer Mode Activation](https://docs.microsoft.com/en-us/windows/uwp/xbox-apps/devkit-activation)    
-[Putting Xbox into Dev Mode](https://www.howtogeek.com/703443/how-to-put-your-xbox-series-x-or-s-into-developer-mode/)    
+See [XBox One Developer Mode Activation](https://docs.microsoft.com/en-us/windows/uwp/xbox-apps/devkit-activation) and 
+[Putting Xbox into Dev Mode](https://www.howtogeek.com/703443/how-to-put-your-xbox-series-x-or-s-into-developer-mode/)   
+ 
 Launch the Dev Mode Activation App and note down the Activation code which you need to enter in your Microsoft Developer Account.    
 
 # Step 3: Create a new MonoGame Windows Universal Application (CoreApp)
