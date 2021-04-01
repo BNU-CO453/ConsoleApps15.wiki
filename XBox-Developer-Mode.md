@@ -1,8 +1,8 @@
-# Microsoft App Developer
+# Step 1: Microsoft App Developer
 You can Register as a [Microsoft App Developer for $14 as an individual developer](https://developer.microsoft.com/en-us/store/register/).  See the example below.  This is the first step in developing Apps for your Xbox.
+
 ![MS Dev Account](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/MS_Developer.jpg)
-# Deploying MonoGame on XBox
-## Step 1: 
+# Step 2: Deploying MonoGame on XBox
 [XBox One Developer Mode Activation](https://docs.microsoft.com/en-us/windows/uwp/xbox-apps/devkit-activation)      
 [Putting Xbox into Dev Mode](https://www.howtogeek.com/703443/how-to-put-your-xbox-series-x-or-s-into-developer-mode/)    
 [How to Deploy MonoGame to Xbox](https://www.youtube.com/watch?v=ej4A5Zq30-c&ab_channel=SomethingRandom)
