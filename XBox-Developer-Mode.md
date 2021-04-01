@@ -14,7 +14,8 @@ Launch the Dev Mode Activation App and note down the Activation code which you n
 # Step 3: Create a new MonoGame Windows Universal Application (CoreApp)
 
 MonoGame has to use DirectX for graphics support if you are deploying your game on Windows or XBox.  You can copy all the code from your Cross-Platform Desktop Application (OpenGL), it should all work except for sound effects using MP3/OGG.    
-Your XBox and PC need to be wired in to the same network using ethernet cables to your router.  In Visual studio you can run on the **Local Machine** or switch to the **Remote Machine** (XBox)    
+Your XBox and PC need to be wired in to the same network using ethernet cables to your router.  In Visual studio you can run on the **Local Machine** or switch to the **Remote Machine** (XBox)  
+  
 [How to Deploy MonoGame to Xbox](https://www.youtube.com/watch?v=ej4A5Zq30-c&ab_channel=SomethingRandom)
 
 ## If Dev Mode Activation fails 
