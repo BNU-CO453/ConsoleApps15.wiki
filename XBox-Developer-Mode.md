@@ -6,5 +6,5 @@
 ## If Dev Mode Activation fails 
 Activate dev mode through the hidden developer settings menu rather than the dev mode activation app. To access the hidden menu go to Settings > System > Console Info > Press LB RB LT RT > Developer Settings > Developer Mode
 ## Sound Effects Only Work on XBox with Wav Files
-## Final Deployment
+## Final Deployment 4K UHD Resolution (65 inch OLED Screen)
 ![Derek's Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/coin%20chase.jpg)
