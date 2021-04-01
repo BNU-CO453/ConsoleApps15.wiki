@@ -1,5 +1,5 @@
 # Step 1: Microsoft App Developer
-You can Register as a [Microsoft App Developer for $14 as an individual developer](https://developer.microsoft.com/en-us/store/register/).  See the example below.  This is the first step in developing Apps for your Xbox.
+You can [Register as a Microsoft App Developer](https://developer.microsoft.com/en-us/store/register/) for $14 as an individual developer.  See the example below.  This is the first step in developing Apps for your Xbox.
 
 ![MS Dev Account](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/MS_Developer.jpg)
 # Step 2: Deploying MonoGame on XBox
