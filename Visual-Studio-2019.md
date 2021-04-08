@@ -9,8 +9,9 @@ As of version 16.8.3 Visual Studio is now the default experience and there is a 
 ## Download Visual Studio 2019
 For use at home you can download and install the Community edition of Visual Studio 2019 for free
 
-[Downloading Visual Studio for Windows and Mac](https://visualstudio.microsoft.com/downloads/)     
-If you are going to be working on a Mac then you will need to use MySQL or follow the video below to install Docker in order to access Microsoft SQL Server in a Linux virtual environment.  This is only need for App03 and App04 both of which create a database
+[Downloading Visual Studio for Windows and Mac](https://visualstudio.microsoft.com/downloads/)   
+  
+If you are going to be working on a Mac then you will need to use SQlite, MySQL or follow the video below to install Docker in order to access Microsoft SQL Server in a Linux virtual environment.  This is only need for App03 and App04 both of which create a database
 
 [How to use Microsoft SQL Server in Docker on a Mac](https://www.youtube.com/watch?v=qSbdjQOcd6Q&ab_channel=CompleteCloudGuru)
 
