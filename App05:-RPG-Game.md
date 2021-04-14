@@ -8,6 +8,8 @@ The app must be developed using Visual Studio, C# and [MonoGame](https://www.mon
 Come back from Easter with a selected game outline.   You can start the game from scratch with a new MonogGame project (see the videos for week 9) or take a copy of this 
 
 [ App05 MonoGame Template created by Derek and Andrei by clicking on the **Use this Template** Button](https://github.com/BNU-CO453/App05MonoGame) 
+or    
+[ App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)
    
 ![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
 # General Requirements (16 Marks) 
