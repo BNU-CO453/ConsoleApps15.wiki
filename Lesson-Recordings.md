@@ -9,6 +9,8 @@ There are 6 lessons per week, and the lesson posted by each tutor may vary from 
 [Week 06: Restructuring App03, Examples Games for App05](https://youtu.be/d6MZOB6TzV4)     
 [Week 07: App03 ASP.NET Web Views and using Codecademy to learn C#](https://youtu.be/ypEcbt5fJm0)     
 [Week 08: App04 Web Version adding comments, and App05 Template](https://youtu.be/ddwhLLjZo6w)
+## Lesson Recordings Derek January Starters
+[Week 01: App01 Distance Converter Stage 1 => 2](https://youtu.be/C7HX7RrD69c)
 ## Lesson Recordings Nick
 [Week 01: CO453 Introduction, App01 Stage 1](https://www.youtube.com/watch?v=wsXe0kKjFCo&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b)  
 [Week 02: App01 Stage 2 review and structure for Stage 3](https://www.youtube.com/watch?v=LYAq6xKOvF0&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=2).  
