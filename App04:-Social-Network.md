@@ -16,7 +16,7 @@ The user can:-
 1. Add a message Post to the list of posts.
 2. Add a photo or image Post to the list of posts.
 3. Display all the posts with their comments and likes
-4. Display all the posts for a date/time period
+4. Display all the posts for a date/time period (will have to be minutes in the console app)
 5. Display all the posts of a particular author
 6. Remove a particular post.
 7. Add comments to a particular post.
