@@ -11,7 +11,8 @@ There are 6 lessons per week, and the lesson posted by each tutor may vary from 
 [Week 08: App04 Web Version adding comments, and App05 Template](https://youtu.be/ddwhLLjZo6w)       
 [Week 09: App04 Completion, App05 Requirements](https://youtu.be/DEbjtULdBRo)
 ## Lesson Recordings Derek January Starters
-[Week 01: App01 Distance Converter Stage 1 => 2](https://youtu.be/C7HX7RrD69c)
+[Week 01: App01 Distance Converter Stage 1 => 2](https://youtu.be/C7HX7RrD69c)       
+[Week 02: App01, Console Helper and App02](https://youtu.be/NQ4y_w1PiJU)
 ## Lesson Recordings Nick
 [Week 01: CO453 Introduction, App01 Stage 1](https://www.youtube.com/watch?v=wsXe0kKjFCo&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b)  
 [Week 02: App01 Stage 2 review and structure for Stage 3](https://www.youtube.com/watch?v=LYAq6xKOvF0&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=2).  
