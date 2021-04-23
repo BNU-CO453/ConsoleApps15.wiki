@@ -8,7 +8,7 @@
 | 05 | 13 May | 2 |  Workshop |Continue App03 | |
 | 06 | 20 May |   | [PPT-05: Inheritance & Polymorphism](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-05%20Using%20Inheritance.pdf)  | [Start App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network) | **End App03**  |
 | 07 | 27 May | 2  |  Workshop | Continue App04 | 
-| 08 | 03 Jun | 2  |PPT-06: MonoGame 2D Games | Start App05: 2D Game | **End App04** | 
+| 08 | 03 Jun | 2  | MonoGame 2D Games | Start App05: 2D Game | **End App04** | 
 | 09 | 10 Jun | 4 | Requirements Walkthrough  | Continue App05 | |
 | 10 | 17 Jun |  | Workshop | Continue App05  |   |
 | 11 | 24 Jun |  | Game/Code Walkthrough  |   | **End App05** |
