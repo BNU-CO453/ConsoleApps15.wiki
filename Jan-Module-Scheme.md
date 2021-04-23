@@ -1,4 +1,4 @@
-[Pre Lesson Videos]()
+[Pre Lesson Videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/CO453-Videos)
 | Week | Week Begin | Videos | Subject | App Start | App End |
 | :---: | :---: | :----: | ---- | ---- | ---- |
 | 01 | 15 Apr | 4 | <a href="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-01%20ComputerPrograms.pdf" target="_blank">PPT-01: C# Input, Output & Arithmetic<a/><br>| [App01:DistanceConverter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01:-Distance-Converter) | |
