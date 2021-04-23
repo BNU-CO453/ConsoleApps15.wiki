@@ -9,7 +9,7 @@ Lessons are on Thursdays and Fridays (please see [Online Lessons Page](https://g
 
 [C# .NET Application in 60 Minutes](https://www.youtube.com/watch?v=GcFJjpMFJvI&ab_channel=TraversyMedia) and [C# Tutorial YouTube Series](https://www.youtube.com/watch?v=SXmVym6L8dw&list=PLAC325451207E3105&index=1&ab_channel=kudvenkat)
 
-| Week | Week Begin | Video | Subject | App Start | App End |
+| Week | Week Begin | Videos | Subject | App Start | App End |
 | :---: | :---: | ---- | ---- | ---- | ---- |
 | 01 | 01 Feb | 01 | <a href="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-01%20ComputerPrograms.pdf" target="_blank">PPT-01: C# Input, Output & Arithmetic<a/><br>| [App01:DistanceConverter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01:-Distance-Converter) | |
 | 02 | 08 Feb | 02 | [PPT-02: Refactoring & Selection](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-02%20Refactoring%20Selection.pdf) | App01 | |
