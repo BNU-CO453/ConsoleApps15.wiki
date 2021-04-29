@@ -22,4 +22,5 @@ There are 6 lessons per week, and the lesson posted by each tutor may vary from 
 [Week 06: Workshop on App03](https://www.youtube.com/watch?v=U4F9LjtumtY&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=7).  
 [Week 07: Marking and feedback on App03](https://www.youtube.com/watch?v=cCby6aSvOsI&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=8).  
 [Week 08: Recap on UML, Inheritance and Workshop on App04](https://www.youtube.com/watch?v=redSAN6galM&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=8).  
-  [Week 09: Marking App04, Revision on Inheritance, and App05 Introduction](https://www.youtube.com/watch?v=ANDEXVrlZiE&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=9).      
+  [Week 09: Marking App04, Revision on Inheritance, and App05 Introduction](https://www.youtube.com/watch?v=ANDEXVrlZiE&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=9).  
+  [Week 10: Review of App05 Requirements and Design Documentation](https://www.youtube.com/watch?v=N5H4S_TgqaY&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=11).      
