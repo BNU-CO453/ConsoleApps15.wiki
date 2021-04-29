@@ -9,7 +9,8 @@ There are 6 lessons per week, and the lesson posted by each tutor may vary from 
 [Week 06: Restructuring App03, Examples Games for App05](https://youtu.be/d6MZOB6TzV4)     
 [Week 07: App03 ASP.NET Web Views and using Codecademy to learn C#](https://youtu.be/ypEcbt5fJm0)     
 [Week 08: App04 Web Version adding comments, and App05 Template](https://youtu.be/ddwhLLjZo6w)       
-[Week 09: App04 Completion, App05 Requirements](https://youtu.be/DEbjtULdBRo)
+[Week 09: App04 Completion, App05 Requirements](https://youtu.be/DEbjtULdBRo)       
+[Week 10: App05 FAILED TO RECORD]()
 ## Lesson Recordings Derek January Starters
 [Week 01: App01 Distance Converter Stage 1 => 2](https://youtu.be/C7HX7RrD69c)       
 [Week 02: App01, Console Helper and App02](https://youtu.be/NQ4y_w1PiJU)     
