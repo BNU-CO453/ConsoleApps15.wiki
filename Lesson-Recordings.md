@@ -11,7 +11,8 @@ There are 6 lessons per week, and the lesson posted by each tutor may vary from 
 [Week 08: App04 Web Version adding comments, and App05 Template](https://youtu.be/ddwhLLjZo6w)       
 [Week 09: App04 Completion, App05 Requirements](https://youtu.be/DEbjtULdBRo)       
 [Week 10: App05 Fri Asteroids, Projectiles and MonoGame](https://youtu.be/GCl_G6iD63M)      
-[Week 11: App05 Thu Spawning Sprites, Marking App05](https://youtu.be/-RVsq03uSI4)
+[Week 11: App05 Thu Spawning Sprites, Marking App05](https://youtu.be/-RVsq03uSI4)     
+[Week 11: App05 Thu Winning the game](https://youtu.be/gfARqI5wZkE)
 ## Lesson Recordings Derek January Starters
 [Week 01: App01 Distance Converter Stage 1 => 2](https://youtu.be/C7HX7RrD69c)       
 [Week 02: App01, Console Helper and App02](https://youtu.be/NQ4y_w1PiJU)     
