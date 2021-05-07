@@ -22,14 +22,18 @@ The application should:
 6. Display who the winner is at the end of a game.
 7. Ask the player at the end of a game if they want to play again.
 8. Restart the game if required.
+## Advanced Features
+1. High Score Table
+2. 2 Human Player Version       
+As this is a simpler game than App05, students can get 80% by implementing the main features, and a further 20% for adding one advanced feature.
 ## Design
 ### UML: Use Case Diagram (28 Marks)
 *to be inserted by the student*
 ### UML: Class Diagram (28 Marks)
 *to be inserted by the student*
 ## Testing
-### Example Screen Shots of each feature
-### Black Box Testing
+### Example Screen Shots
+### Game Walkthrough (20 Marks)
 *to be inserted by the student*
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
