@@ -1,7 +1,8 @@
-# App05: Rock-Paper-Scissors Game
+# App06: Rock-Paper-Scissors Game
 ## Description
+If you are unable for any reason to be able to compile and run MonoGame projects, this is an alternative using Windows Forms.    
 Rock paper scissors is a hand game usually played between two people, in which each player simultaneously forms one of three shapes with an outstretched hand. These shapes are "rock", "paper", and "scissors".
-This application will be a console version where the user plays against the computer.
+This application will be a Windows Desktop version where the user plays against the computer.
 
 ![RSP Image](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05_RPS.jpg)
 ## Features
@@ -9,7 +10,7 @@ The application should:
 1. Display a suitable application heading
 2. Allow the player to enter their name and how many rounds make up one game
 3. Let the player select between Rock, Paper and Scissors
-4. Randomly select between Rock, Paper and Scissors
+4. Randomly selects between Rock, Paper and Scissors
 5. Update the game score at the end of each round.
 6. Display who the winner is at the end of a game.
 7. Ask the player at the end of a game if they want to play again.
