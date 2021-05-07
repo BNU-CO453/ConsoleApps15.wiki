@@ -2,7 +2,7 @@
 ## Description
 If you are unable for any reason to be able to compile and run MonoGame projects, this is an alternative application.    
 This application can be:-
-1. Windows Forma Desktop Application.
+1. Windows Forms Desktop Application.
 2. ASP.NET Web Forms Applications.
 3. ASP.NET Web Application (MVC, Razor or Blazor)
 4. Xamarin Forms Application.      
