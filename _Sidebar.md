@@ -26,7 +26,7 @@
 ## MonoGame App
 [App05: RPG Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05:-RPG-Game)   
 ## Alternative App05
-[App06: R-P-S Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05:-RPS-Game)  
+[App06: R-P-S Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05:-R-P-S-Game)  
 ## Marking
 [Agile Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Agile-Marking)   
 [Functionality Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Marking:-Functionality)   
