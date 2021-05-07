@@ -38,7 +38,7 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
-# Evaluation (20 Marks)
+## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
 2. Improvement, Extension or limitation
