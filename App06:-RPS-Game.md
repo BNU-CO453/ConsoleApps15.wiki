@@ -12,6 +12,7 @@ This application can be:-
 Rock paper scissors is a hand game usually played between two people, in which each player simultaneously forms one of three shapes with an outstretched hand. These shapes are "rock", "paper", and "scissors".
 
 ![RSP Image](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/App06/RPS_GUI.jpg)
+[C# Graphical User Interface Tutorial](http://csharp.net-informations.com/gui/gui_tutorial.htm)
 ## Features
 The application should:
 1. Display a suitable application heading
