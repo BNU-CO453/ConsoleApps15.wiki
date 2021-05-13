@@ -15,7 +15,8 @@ There are 6 lessons per week, and the lesson posted by each tutor may vary from 
 ## Lesson Recordings Derek January Starters
 [Week 01: App01 Distance Converter Stage 1 => 2](https://youtu.be/C7HX7RrD69c)       
 [Week 02: App01, Console Helper and App02](https://youtu.be/NQ4y_w1PiJU)     
-[Week 03: App02 BMI Calculator](https://youtu.be/Z9R5oB3zOV4)
+[Week 03: App02 BMI Calculator](https://youtu.be/Z9R5oB3zOV4)      
+[Week 05: App03 Completion & Marking](https://youtu.be/0uDbrCAXm6k)     
 ## Lesson Recordings Nick
 [Week 01: CO453 Introduction, App01 Stage 1](https://www.youtube.com/watch?v=wsXe0kKjFCo&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b)  
 [Week 02: App01 Stage 2 review and structure for Stage 3](https://www.youtube.com/watch?v=LYAq6xKOvF0&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=2).  
@@ -25,7 +26,7 @@ There are 6 lessons per week, and the lesson posted by each tutor may vary from 
 [Week 06: Workshop on App03](https://www.youtube.com/watch?v=U4F9LjtumtY&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=7).  
 [Week 07: Marking and feedback on App03](https://www.youtube.com/watch?v=cCby6aSvOsI&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=8).  
 [Week 08: Recap on UML, Inheritance and Workshop on App04](https://www.youtube.com/watch?v=redSAN6galM&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=8).  
-  [Week 09: Marking App04, Revision on Inheritance, and App05 Introduction](https://www.youtube.com/watch?v=ANDEXVrlZiE&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=9).  
-  [Week 10: Review of App05 Requirements and Design Documentation](https://www.youtube.com/watch?v=N5H4S_TgqaY&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=11).  
-  [Week 11: App05 Workshop - Collisions and Animation](https://www.youtube.com/watch?v=wvwnbD1Ig4c&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=12).  
-  [Week 12: Marking App05 + Workshop](https://www.youtube.com/watch?v=Cd3SSp4sito&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=13).        
+[Week 09: Marking App04, Revision on Inheritance, and App05 Introduction](https://www.youtube.com/watch?v=ANDEXVrlZiE&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=9).  
+[Week 10: Review of App05 Requirements and Design Documentation](https://www.youtube.com/watch?v=N5H4S_TgqaY&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=11).  
+[Week 11: App05 Workshop - Collisions and Animation](https://www.youtube.com/watch?v=wvwnbD1Ig4c&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=12).  
+[Week 12: Marking App05 + Workshop](https://www.youtube.com/watch?v=Cd3SSp4sito&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=13).        
