@@ -1,6 +1,6 @@
 [What is the best game engine: is MonoGame right for you?](https://www.gamesindustry.biz/articles/2020-01-16-what-is-the-best-game-engine-is-monogame-the-right-game-engine-for-you)
 # Pre-Lesson Videos
-
+There are four pre-lesson videos you can watch, 2 of which are examples of starting from scratch, and the others are using the available template which contains a variety of sprites, some single image, and some contain animations.
 # YouTube Video Series
 You can watch the following series on YouTube to learn how to create a simple 2D RPG game using MonoGame and Visual Studio 2019. However in many of the videos the presenter is re-programming the Sprite class, I would have settled on a base sprite with a single image and developed it as needed using inheritance.
 
