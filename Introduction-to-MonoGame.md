@@ -1,7 +1,8 @@
-# YouTube Video Series
-Please watch the following series on YouTube to learn how to create a simple 2D RPG game using MonoGame and Visual Studio 2019. No marks will be lost for a game that simply contains a fixed single image sprite.   
+[What is the best game engine: is MonoGame right for you?](https://www.gamesindustry.biz/articles/2020-01-16-what-is-the-best-game-engine-is-monogame-the-right-game-engine-for-you)
+# Pre-Lesson Videos
 
-In many tutorials he keep re-programming the Sprite class, I would have settled on a base sprite with a single image and developed it as needed using inheritance.
+# YouTube Video Series
+You can watch the following series on YouTube to learn how to create a simple 2D RPG game using MonoGame and Visual Studio 2019. However in many of the videos the presenter is re-programming the Sprite class, I would have settled on a base sprite with a single image and developed it as needed using inheritance.
 
 [Tutorial 001 (10 mins) : Drawing a Sprite](https://www.youtube.com/watch?v=r5dM0_J7KuY&ab_channel=Oyyou)    
 [Tutorial 002 (7 mins) : Moving a Sprite](https://www.youtube.com/watch?v=UpvtFuOb9Lc&ab_channel=Oyyou)    
