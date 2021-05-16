@@ -1,5 +1,6 @@
 # App06: Rock-Paper-Scissors Game
 ## Description
+[RPS Game Pre-Lesson Video](https://www.youtube.com/watch?v=PK9niCjEwIc&ab_channel=DerekPeacock)     
 If you are unable for any reason to be able to compile and run MonoGame projects, this is an alternative application.    
 This application can be:-
 1. Console Application (C#/Java)
