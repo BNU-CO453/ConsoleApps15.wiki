@@ -28,7 +28,8 @@ The application should:
 8. Restart the game if required.
 ## Advanced Features
 1. High Score Table
-2. 2 Human Player Version       
+2. Two Human Player Version 
+      
 As this is a simpler game than App05, students can get 80% by implementing the main features, and a further 20% for adding one advanced feature.
 ## Game Use Case Diagram (20 Marks)
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
