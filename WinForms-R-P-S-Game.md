@@ -8,3 +8,6 @@ In Windows Forms a PictureBox can be used to display an image as it has an image
 ## Using BitMaps
 You then need to add a BitMap for each image you want to use in the GameForm
 ![Adding Image Resources](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/App06/images/BitmapResources.jpg)
+## Event Handlers
+By double clicking on each of the radio buttons that selects Rock, Paper or Scissors you can generate an event handler which can be renamed DisplayRock for example.  To avoid unnecessary code duplication a DisplayImage() method is also added.
+![Event Handlers](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/App06/images/EventHandlers.jpg)
