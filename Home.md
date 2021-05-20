@@ -1,4 +1,6 @@
 # CO453 Applications Programming
+[Applications Programming Survey](https://docs.google.com/forms/d/e/1FAIpQLSc7UIzatS8TiOzvDPpsXzYaMzqDleo5mFQRTRcu2TvXEJGK2Q/viewform)       
+[CO453 Module Review Survey](https://docs.google.com/forms/d/e/1FAIpQLSeM02Tq1ACEd7uA7sQtvOEH7ckCXH4j65BfdSjiXbvta9mGEw/viewform)
 ## Module Scheme 2021
 [Click on this link to go to the pre-lesson videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/CO453-Videos)   
 <br>
