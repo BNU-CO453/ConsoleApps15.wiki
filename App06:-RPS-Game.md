@@ -1,7 +1,8 @@
 # App06: Rock-Paper-Scissors Game     
 ## Description
 [RPS Game Pre-Lesson Video: Explaining the Game Logic (Console Version)](https://www.youtube.com/watch?v=PK9niCjEwIc&ab_channel=DerekPeacock)    
-[Help on a Windows Forms version of the RPS Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/WinForms-R-P-S-Game)
+[Help on a Windows Forms version of the RPS Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/WinForms-R-P-S-Game)      
+[Haroon's RPS Game in Windows Forms](https://youtu.be/r95zK4-208Y)
   
 If you are unable for any reason to be able to compile and run MonoGame projects, this is an alternative application.    
 This application can be:-
