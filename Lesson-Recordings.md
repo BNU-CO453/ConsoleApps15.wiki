@@ -11,7 +11,8 @@ There are 6 lessons per week, and the lesson posted by each tutor may vary from 
 [Week 08: App04 Web Version adding comments, and App05 Template](https://youtu.be/ddwhLLjZo6w)       
 [Week 09: App04 Completion, App05 Requirements](https://youtu.be/DEbjtULdBRo)       
 [Week 10: App05 Fri Asteroids, Projectiles and MonoGame](https://youtu.be/GCl_G6iD63M)      
-[Week 11: App05 Thu Spawning Sprites, Marking App05](https://youtu.be/-RVsq03uSI4)     
+[Week 11: App05 Thu Spawning Sprites, Marking App05](https://youtu.be/-RVsq03uSI4)  
+  [Week 14: App05 Walkthroughs with Nick and Derek](https://www.youtube.com/watch?v=tqfVBDGh6aU&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=15)     
 ## Lesson Recordings Derek January Starters
 [Week 01: App01 Distance Converter Stage 1 => 2](https://youtu.be/C7HX7RrD69c)       
 [Week 02: App01, Console Helper and App02](https://youtu.be/NQ4y_w1PiJU)     
@@ -30,4 +31,5 @@ There are 6 lessons per week, and the lesson posted by each tutor may vary from 
 [Week 10: Review of App05 Requirements and Design Documentation](https://www.youtube.com/watch?v=N5H4S_TgqaY&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=11).  
 [Week 11: App05 Workshop - Collisions and Animation](https://www.youtube.com/watch?v=wvwnbD1Ig4c&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=12).  
 [Week 12: Marking App05 + Workshop](https://www.youtube.com/watch?v=Cd3SSp4sito&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=13).    
-  [Week 13: Marking App05 + Workshop](https://www.youtube.com/watch?v=4BppPrgUTj4&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=14).          
+  [Week 13: Marking App05 + Workshop](https://www.youtube.com/watch?v=4BppPrgUTj4&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=14).  
+  [Week 14: App05 Walkthroughs with Nick and Derek](https://www.youtube.com/watch?v=tqfVBDGh6aU&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=15)                
