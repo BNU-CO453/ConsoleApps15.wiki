@@ -5,7 +5,7 @@ There are 6 lessons per week, and the lesson posted by each tutor may vary from 
 [Week 02: App01, Console Helper and App02](https://youtu.be/NQ4y_w1PiJU)     
 [Week 03: App02 BMI Calculator](https://youtu.be/Z9R5oB3zOV4)      
 [Week 05: App03 Completion & Marking](https://youtu.be/0uDbrCAXm6k)     
-[Week 08: App05 MonoGame Template Breifing](https://youtu.be/6zLJuJqDlNw)
+[Week 08: App05 MonoGame Template Briefing](https://youtu.be/6zLJuJqDlNw)
 ## Lesson Recordings Derek
 [Week 01: CO453 Introduction, App01 Stage 2 and ASP.NET Core MVC](https://youtu.be/-HC8ZDydCZw)     
 [Week 02: Various topics including App02, VP, Class Diagrams, ASP.NET and Refactoring](https://youtu.be/xMnkI6_2vKI)     
