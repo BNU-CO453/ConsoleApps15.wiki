@@ -25,6 +25,6 @@ It can also show graphically the similarity between students
 5. Students denying plagiarism when presented with the evidence will be reported for academic misconduct.
 6. Student reported will have the evidence independently reviewed, and there is a right of appeal 
 
-Please see the Academic Misconduct Policy for full details, which can be found on the main university website.  
+Please see the [Academic Misconduct Policy](https://www.bucks.ac.uk/sites/default/files/2021-03/academic_misconduct_policy.pdf) for full details.
 
 
