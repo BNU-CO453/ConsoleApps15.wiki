@@ -8,8 +8,8 @@ We are trusting students to act with integrity, and not try to claim somebody el
 # Academic Misconduct
 We will consider any of the following as academic misconduct in order of severity:-
 1. Copying the whole of another public repository and claiming it as your own.
-2. Copying the whole of a **class** without clearly identifying the source (name of student for example) in the class comments.
-3. Copying the whole of a **method** without clearly identifying the source (name of student for example) in the method comments.
+2. Copying the whole of a **class** without clearly identifying the source (e.g. name of student) in the class comments.
+3. Copying the whole of a **method** without clearly identifying the source (e.g. name of student) in the method comments.
 
 # Detecting Plagiarism
 We will be using [Codequiry]() to detect plagiarism.  Codequiry can detect plagiarism by comparing students work that has been uploaded.  It can also search all GitHub public repositories (all 25,459,463,648 repositories).  In a trial, it found all our current student repositories.     
@@ -23,6 +23,8 @@ It can also show graphically the similarity between students
 3. Any student with evidence of the other forms of code plagiarism will be informed by email and presented with the evidence.
 4. Students admitting to other forms of plagiarism will be asked to complete an alternative application.
 5. Students denying plagiarism when presented with the evidence will be reported for academic misconduct.
-6. Student reported will have the evidence independently reviewed, and there is a right of appeal (please see the policy for details)  
+6. Student reported will have the evidence independently reviewed, and there is a right of appeal 
+
+Please see the Academic Misconduct Policy for full details, which can be found on the main university website.  
 
 
