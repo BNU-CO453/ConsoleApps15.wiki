@@ -1,0 +1,27 @@
+# Ethical Standards
+The university expects students to work with academic honesty and to present work that is their own and to properly acknowledge all sources.
+
+[Academic Misconduct on University Website](https://www.bucks.ac.uk/current-students/registry-helpdesk-and-academic-advice/academic-misconduct)
+# Code Plagiarism
+We are trusting students to act with integrity, and not try to claim somebody else's code as their own.  We chose to require students to submit their work using **public** GitHub repositories.  We are happy with the idea that when you get stuck coding a part of your application, you might look at another students work to get ideas on how to code that section.  You may also work in pairs for some of the applications.  We want students to help each other, and learn from each other.
+
+# Academic Misconduct
+We will consider any of the following as academic misconduct in order of severity:-
+1. Copying the whole of another public repository and claiming it as your own.
+2. Copying the whole of a **class** without clearly identifying the source (name of student for example) in the class comments.
+3. Copying the whole of a **method** without clearly identifying the source (name of student for example) in the method comments.
+
+# Detecting Plagiarism
+We will be using [Codequiry]() to detect plagiarism.  Codequiry can detect plagiarism by comparing students work that has been uploaded.  It can also search all GitHub public repositories (all 25,459,463,648 repositories).  In a trial, it found all our current student repositories.     
+![Codequiry Web Check]()     
+It can also show graphically the similarity between students
+![Codequiry Group Similarity]()
+# CO453 Procedure
+1. Any student with less that 50% unique content will be examined for Code Plagiarism as defined above.
+2. Any student believed to have copied an entire repository will be reported for academic misconduct.
+3. Any student with evidence of the other forms of code plagiarism will be informed by email and presented with the evidence.
+4. Students admitting to other forms of plagiarism will be asked to complete an alternative application.
+5. Students denying plagiarism when presented with the evidence will be reported for academic misconduct.
+6. Student reported will have the evidence independently reviewed, and there is a right of appeal (please see the policy for details)  
+
+
