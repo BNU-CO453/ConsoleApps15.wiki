@@ -13,7 +13,7 @@ We will consider any of the following as academic misconduct in order of severit
 
 # Detecting Plagiarism
 We will be using [Codequiry]() to detect plagiarism.  Codequiry can detect plagiarism by comparing students work that has been uploaded.  It can also search all GitHub public repositories (all 25,459,463,648 repositories).  In a trial, it found all our current student repositories.     
-![Codequiry Web Check]()     
+![Codequiry Web Check](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Codequiry_Web.jpg)     
 It can also show graphically the similarity between students
 ![Codequiry Group Similarity]()
 # CO453 Procedure
