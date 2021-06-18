@@ -11,8 +11,8 @@ If you have worked together with another student on part of the code, please dec
 # Academic Misconduct
 We will consider any of the following as academic misconduct in order of severity:-
 1. Copying the whole of another public repository and claiming it as your own.
-2. Copying the whole of a **class** without clearly identifying the source (e.g. name of student) in the class comments.
-3. Copying the whole of a **method** without clearly identifying the source (e.g. name of student) in the method comments.
+2. Copying the whole of a **required class**, unless it is a library class.
+3. Copying the whole of a **method** without clearly identifying the source (e.g. name of student) in the method comments. 
 
 # Detecting Plagiarism
 We will be using [Codequiry]() to detect plagiarism.  Codequiry can detect plagiarism by comparing students work that has been uploaded.  It can also search all GitHub public repositories (all 25,459,463,648 repositories).  In a trial, it found all our current student repositories.     
