@@ -23,7 +23,7 @@ It can also show graphically the similarity between students
 # CO453 Procedure
 1. Any student with less that 50% unique content will be examined for Code Plagiarism as defined above.
 2. Any student believed to have copied an entire repository will be reported for academic misconduct.
-3. Any student with evidence of the other forms of code plagiarism will be informed by email and presented with the evidence.
+3. Any student believed to have code plagiarism will be presented with the evidence and offered a chance to dispute the evidence.
 4. Students admitting to other forms of plagiarism will be asked to complete an alternative application.
 5. Students denying plagiarism when presented with the evidence will be reported for academic misconduct.
 6. Students reported will have the evidence independently reviewed, and there is a right of appeal.
