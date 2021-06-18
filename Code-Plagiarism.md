@@ -25,7 +25,8 @@ It can also show graphically the similarity between students
 3. Any student with evidence of the other forms of code plagiarism will be informed by email and presented with the evidence.
 4. Students admitting to other forms of plagiarism will be asked to complete an alternative application.
 5. Students denying plagiarism when presented with the evidence will be reported for academic misconduct.
-6. Student reported will have the evidence independently reviewed, and there is a right of appeal 
+6. Students reported will have the evidence independently reviewed, and there is a right of appeal.
+7. Any student with evidence for a second incident of plagiarism will be reported. 
 
 Please see the [Academic Misconduct Policy](https://www.bucks.ac.uk/sites/default/files/2021-03/academic_misconduct_policy.pdf) for full details.
 
