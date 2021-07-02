@@ -9,7 +9,9 @@ This web page shows you how to connect directly to your mobile phone if you woul
 You can connect your phone by using a USB cable or by using your wifi network if the phone and the pc are connected to the same wifi network. 
 
 You may need to download and install platform tools which include the ADP (Android ) if you get a "adp is not recognised..." message
+
 [How to fix ADP not recognised message](https://technastic.com/adb-not-recognized-found-error/)     
 [Platform-tools Download](https://technastic.com/android-sdk-platform-tools-download/#Android_SDK_Tools_Windows)
 
 ## Setting up IOS Phone for Development
+[Installation IOS for Xamarin ](https://docs.microsoft.com/en-us/xamarin/ios/get-started/installation/)
