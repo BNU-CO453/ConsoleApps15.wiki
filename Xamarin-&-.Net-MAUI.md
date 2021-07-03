@@ -1,5 +1,8 @@
+# .Net MAUI (Multi-platform App User Interface)
+[.NET MAUI](https://github.com/dotnet/maui)
 # Xamarin Forms for Beginners
-[Youtube Video: Build Android and IOS Apps in C#](https://www.youtube.com/watch?v=zvp7wvbyceo&t=1326s&ab_channel=JamesMontemagno)
+[Youtube Video: Build Android and IOS Apps in C#](https://www.youtube.com/watch?v=zvp7wvbyceo&t=1326s&ab_channel=JamesMontemagno)     
+[Xamarin Documentation](https://docs.microsoft.com/en-gb/xamarin/)
 ## Setting Up Android Phone for Development
 
 [Setup Android Device for Development Link](https://docs.microsoft.com/en-us/xamarin/android/get-started/installation/set-up-device-for-development)      
