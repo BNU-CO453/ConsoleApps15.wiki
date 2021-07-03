@@ -8,7 +8,7 @@
 [Student Surveys](https://github.com/BNU-CO453/ConsoleApps15/wiki/Student-Surveys)
 ### CO453 Resources
 [MAUI & Xamarin](https://github.com/BNU-CO453/ConsoleApps15/wiki/Xamarin-Forms)      
-[Xamarin Forms2](https://github.com/BNU-CO453/ConsoleApps15/wiki/Xamarin-Forms2)
+[Xamarin Forms2](https://github.com/BNU-CO453/ConsoleApps15/wiki/Xamarin-Forms2)       
 [Winforms RPS](https://github.com/BNU-CO453/ConsoleApps15/wiki/WinForms-R-P-S-Game)     
 [MonoGame Development](https://github.com/BNU-CO453/ConsoleApps15/wiki/Introduction-to-MonoGame)    
 [Xbox Developer](https://github.com/BNU-CO453/ConsoleApps15/wiki/XBox-Developer-Mode)          
