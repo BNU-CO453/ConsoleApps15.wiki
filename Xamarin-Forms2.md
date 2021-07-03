@@ -3,7 +3,7 @@ This is a development based on Xamarin Forms which uses Xaml.  It will enable na
 
 [.NET MAUI Open Source](https://github.com/dotnet/maui)     
 [YouTube Video: Introduction to .NET MAUI](https://www.youtube.com/watch?v=fPEdgXeqhE4&ab_channel=dotNET)    
-.NET MAUI is based on Xamarin Forms which has been available for since 2014
+.NET MAUI is based on Xamarin Forms which has been available for since 2014     
 [Xamarin Forms](https://dotnet.microsoft.com/apps/xamarin/xamarin-forms)
 # Xamarin Forms UI
 [Installing Xamarin Forms in Visual Studio](https://docs.microsoft.com/en-gb/xamarin/get-started/installation/?pivots=windows)    
