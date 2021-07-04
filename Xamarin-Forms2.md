@@ -16,11 +16,11 @@ With Android devices you can set up the phone for development using USB or Wifi.
 to be installed on your computer first.  The phone also needs to be first connected for development via USB.
 You can then tell the adb to listen to port 5555
 
-adb tcpip 5555
+> adb tcpip 5555
 
-and then connect to mobile phone by using the mobile phones IP address:-
+and then connect to mobile phone by using your mobile phone's IP address e.g.:-
 
-adb connect 192.168.1.110:5555
+> adb connect 192.168.1.110:5555
 
 
 
