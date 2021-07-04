@@ -9,6 +9,7 @@ This is a development based on Xamarin Forms which uses Xaml.  It will enable na
 [Installing Xamarin Forms in Visual Studio](https://docs.microsoft.com/en-gb/xamarin/get-started/installation/?pivots=windows)    
 [Your First Xamarin App](https://docs.microsoft.com/en-gb/xamarin/get-started/first-app/?pivots=windows)    
 [User Interface Controls](https://docs.microsoft.com/en-gb/xamarin/xamarin-forms/user-interface/controls/pages)    
+[Book: Creating Mobile Apps with Xamarin Forms](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/creating-mobile-apps-xamarin-forms/)
 # Setup Devices for Development
 [Getting Started with Android](https://docs.microsoft.com/en-us/xamarin/android/get-started/installation/set-up-device-for-development)      
 With Android devices you can set up the phone for development using USB or Wifi.  To use wifi connection Android has a tool called adb 
