@@ -12,7 +12,8 @@ This is a development based on Xamarin Forms which uses Xaml.  It will enable na
 # Setup Devices for Development
 [Getting Started with Android](https://docs.microsoft.com/en-us/xamarin/android/get-started/installation/set-up-device-for-development)      
 With Android devices you can set up the phone for development using USB or Wifi.  To use wifi connection Android has a tool called adb 
-(Android Device Bridge) which is part of [Android Platform-Tools](https://developer.android.com/studio/releases/platform-tools) which has to be installed on your computer first.  The phone also needs to be connected via USB.
+(Android Device Bridge) part of [Android Platform-Tools](https://developer.android.com/studio/releases/platform-tools) which has 
+to be installed on your computer first.  The phone also needs to be first connected for development via USB.
 You can then tell the adb to listen to port 5555
 
 adb tcpip 5555
