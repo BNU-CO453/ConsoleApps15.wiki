@@ -14,7 +14,7 @@
 [Xbox Developer](https://github.com/BNU-CO453/ConsoleApps15/wiki/XBox-Developer-Mode)          
 [Google Charts](https://github.com/BNU-CO453/ConsoleApps15/wiki/Adding-Google-Charts)    
 [Mobile Apps](https://github.com/BNU-CO453/ConsoleApps15/wiki/Mobile-Apps)    
-[Git and GitHub](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-&-GitHub)    
+[Git and GitHub](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-and-GitHub)    
 [Visual Studio 2019](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Studio-2019)  
 [Coding Guide](https://github.com/BNU-CO453/ConsoleApps15/wiki/Coding-Guide-C%23)       
 [C# Enumerations](https://github.com/BNU-CO453/ConsoleApps15/wiki/C%23-Enumerations)     
