@@ -22,8 +22,8 @@
 [Wiki Documentation](https://github.com/BNU-CO453/ConsoleApps15/wiki/Wiki-Documentation)    
 [Example Home Page](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)    
 ## Console/Web Apps
-[App01: Distance Converter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01:-Distance-Converter)   
-[App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02:-BMI-Calculator)   
+[App01: Distance Converter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01-Distance-Converter)   
+[App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02-BMI-Calculator)   
 [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03:-Student-Marks)   
 [App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network)  
 ## MonoGame App
