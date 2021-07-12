@@ -22,14 +22,14 @@
 [Wiki Documentation](https://github.com/BNU-CO453/ConsoleApps15/wiki/Wiki-Documentation)    
 [Example Home Page](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)    
 ## Console/Web Apps
-[App01: Distance Converter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01-Distance-Converter)   
-[App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02-BMI-Calculator)   
-[App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03:-Student-Marks)   
-[App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network)  
+[App01 Distance Converter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01-Distance-Converter)   
+[App02 BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02-BMI-Calculator)   
+[App03 Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03-Student-Marks)   
+[App04 Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04-Social-Network)  
 ## MonoGame App
-[App05: RPG Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05:-RPG-Game)   
+[App05 RPG Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05-RPG-Game)   
 ## Alternative App05
-[App06: R-P-S Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App06:-RPS-Game)  
+[App06 R-P-S Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App06-RPS-Game)  
 ## Marking
 [Agile Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Agile-Marking)   
 [Functionality Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Marking:-Functionality)   
