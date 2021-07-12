@@ -16,7 +16,7 @@
 [Mobile Apps](https://github.com/BNU-CO453/ConsoleApps15/wiki/Mobile-Apps)    
 [Git and GitHub](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-and-GitHub)    
 [Visual Studio 2019](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Studio-2019)  
-[Coding Guide](https://github.com/BNU-CO453/ConsoleApps15/wiki/Coding-Guide-C%23)       
+[Coding Guide](https://github.com/BNU-CO453/ConsoleApps15/wiki/Coding-Guide-CS)       
 [C# Enumerations](https://github.com/BNU-CO453/ConsoleApps15/wiki/C%23-Enumerations)     
 [Visual Paradigm](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Paradigm)      
 [Wiki Documentation](https://github.com/BNU-CO453/ConsoleApps15/wiki/Wiki-Documentation)    
