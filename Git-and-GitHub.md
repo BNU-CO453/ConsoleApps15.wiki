@@ -1,4 +1,6 @@
 # How to Use Git and GitHub
+## GitHub with Visual Studio (and VS Code)
+[GitHub and Visual Studio](https://www.youtube.com/watch?v=taErKWYefnA&ab_channel=tutorialsEU)
 ## Git and GitHub for Poets (10 minute videos)
 The following 4 short videos (10 mins each) explain the basic concepts of creating branches and pull requests, which is something you may want to do as part of a team.    
 
