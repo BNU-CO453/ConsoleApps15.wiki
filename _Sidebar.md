@@ -31,9 +31,9 @@
 ## Alternative App05
 [App06 R-P-S Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App06-RPS-Game)  
 ## Marking
+[Plagiarism](https://github.com/BNU-CO453/ConsoleApps15/wiki/Code-Plagiarism)     
 [Agile Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Agile-Marking)   
 [Functionality Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Marking-Functionality)   
 [Testing Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Marking-Testing)  
 [Quality Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Marking-Quality)   
 [BNU-CMS Registration](https://github.com/BNU-CO453/ConsoleApps15/wiki/ValerianWeb-Code-Marking-System-Registration)    
-[New Page](https://github.com/BNU-CO453/ConsoleApps15/wiki/Code-Plagiarism)
