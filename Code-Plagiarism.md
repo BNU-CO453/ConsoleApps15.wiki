@@ -2,6 +2,9 @@
 The university expects students to work with academic honesty and to present work that is their own and to properly acknowledge all sources.
 
 [Academic Misconduct on University Website](https://www.bucks.ac.uk/current-students/registry-helpdesk-and-academic-advice/academic-misconduct)
+
+[Academic Integrity](https://www.bucks.ac.uk/current-students/registry-helpdesk-and-academic-advice/academic-integrity-and-misconduct)
+
 # Code Plagiarism
 We are trusting students to act with integrity, and not try to claim somebody else's code as their own.  We chose to require students to submit their work using **public** GitHub repositories.  We are happy with the idea that when you get stuck coding a part of your application, you might want to get help from another student to get ideas on how to code that section.  You may also work in pairs for some of the applications.  We want students to help each other, and learn from each other.      
 
