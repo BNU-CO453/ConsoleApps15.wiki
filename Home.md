@@ -1,15 +1,21 @@
-# January Starters CO453 Module Scheme
-[Pre Lesson Videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/CO453-Videos)
+# CO453 Applications Programming 2022
+[C# .NET Application in 60 Minutes](https://www.youtube.com/watch?v=GcFJjpMFJvI&ab_channel=TraversyMedia) and [C# Tutorial YouTube Series](https://www.youtube.com/watch?v=SXmVym6L8dw&list=PLAC325451207E3105&index=1&ab_channel=kudvenkat)
+
 | Week | Week Begin | Videos | Subject | App Start | App End |
-| :---: | :---: | :----: | ---- | ---- | ---- |
-| 01 | 15 Apr | 4 | <a href="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-01%20ComputerPrograms.pdf" target="_blank">PPT-01: C# Input, Output & Arithmetic<a/><br>| [App01:DistanceConverter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01:-Distance-Converter) | |
-| 02 | 22 Apr | 2 | [PPT-02: Refactoring & Selection](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-02%20Refactoring%20Selection.pdf) |  | |
-| 03 | 29 Apr | 3 |  [PPT-03: Repetition & Arrays](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-03%20RepetitionTesting.pdf) | [App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02:-BMI-Calculator) | |
-| 04 | 06 May | 5 |[PPT-04: Test Driven Development](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-04%20Test%20Driven%20Development.pdf) |  [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03:-Student-Marks)  | **End App01**, **End App02** | 
-| 05 | 13 May | 2 |  Workshop |Continue App03 | |
-| 06 | 20 May |   | [PPT-05: Inheritance & Polymorphism](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-05%20Using%20Inheritance.pdf)  | [Start App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network) | **End App03**  |
-| 07 | 27 May | 2  |  Workshop | Continue App04 | 
-| 08 | 03 Jun | 2  | MonoGame 2D Games | Start App05: 2D Game | **End App04** | 
-| 09 | 10 Jun | 4 | Requirements Walkthrough  | Continue App05 | |
-| 10 | 17 Jun |  | Workshop | Continue App05  |   |
-| 11 | 24 Jun |  | Game/Code Walkthrough  |   | **End App05** |
+| :---: | :---: | ---- | ---- | ---- | ---- |
+| 01 | 07 Feb | 01 | <a href="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-01%20ComputerPrograms.pdf" target="_blank">PPT-01: C# Input, Output & Arithmetic<a/><br>| [App01:DistanceConverter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01:-Distance-Converter) | |
+| 02 | 14 Feb | 02 | [PPT-02: Refactoring & Selection](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-02%20Refactoring%20Selection.pdf) | App01 | |
+| 03 | 21 Feb | MVC | Workshop (ASP.NET Core MVC) | [App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02:-BMI-Calculator), App01 | |
+| 04 | 28 Feb | 03 | [PPT-03: Repetition & Arrays](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-03%20RepetitionTesting.pdf) | App01, App02| | 
+| 05 | 07 Mar | 04 | [PPT-04: Test Driven Development](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-04%20Test%20Driven%20Development.pdf) | [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03:-Student-Marks)   | **End App01**, **End App02** |
+| 06 | 14 Mar |  |  Workshop |Continue App03 | |
+| 07 | 21 Mar | 05 | [PPT-05: Inheritance & Polymorphism](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Docs/PPT-05%20Using%20Inheritance.pdf)  | [Start App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04:-Social-Network) | **End App03**  |
+| 08 | 28 Mar |  |  Workshop |Continue App04 | 
+| 09 | 04 Apr | 06 | MonoGame 2D Games |  Start App05: 2D Game | **End App04** | 
+| **2** | **Weeks** |  | **EASTER VACATION** | **EASTER VACATION** | |
+| 10 | 25 Apr |  | Requirements Workshop | Continue App05 | |
+| 11 | 02 May |  | Requirements Walkthrough | Continue App05 | |
+| 12 | 09 May |  | Coding Workshop | Continue App05  |  |
+| 13 | 16 May |  | Game/Code Walkthrough | Continue App05  |   |
+| 14 | 23 May |  | Game/Code Walkthrough  | Continue App05  | **End App05** |
+| 15 | 30 May |  | **FINAL SUBMISSION** |  Final Marking | Module mark  |
