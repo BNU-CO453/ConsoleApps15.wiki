@@ -1,3 +1,3 @@
 ---
-| Bucks New University | Nicholas Day & Derek Peacock | CO453 Applications Programming 2020-2021 |
+| Bucks New University | Nicholas Day & Derek Peacock | CO453 Applications Programming 2021-2022 |
 | :--- | :---: | ---: |
