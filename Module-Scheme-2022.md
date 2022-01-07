@@ -13,9 +13,9 @@
 | 08 | 28 Mar |  |  Workshop |Continue App04 | 
 | 09 | 04 Apr | 06 | MonoGame 2D Games |  Start App05: 2D Game | **End App04** | 
 | **2** | **Weeks** |  | **EASTER VACATION** | **EASTER VACATION** | |
-| 10 | 11 Apr |  | Requirements Workshop | Continue App05 | |
-| 11 | 18 May |  | Requirements Walkthrough | Continue App05 | |
-| 12 | 25 May |  | Coding Workshop | Continue App05  |  |
-| 13 | 02 May |  | Game/Code Walkthrough | Continue App05  |   |
-| 14 | 09 May |  | Game/Code Walkthrough  | Continue App05  | **End App05** |
-| 15 | 16 May |  | **FINAL SUBMISSION** |  Final Marking | Module mark  |
+| 10 | 25 Apr |  | Requirements Workshop | Continue App05 | |
+| 11 | 02 May |  | Requirements Walkthrough | Continue App05 | |
+| 12 | 09 May |  | Coding Workshop | Continue App05  |  |
+| 13 | 16 May |  | Game/Code Walkthrough | Continue App05  |   |
+| 14 | 23 May |  | Game/Code Walkthrough  | Continue App05  | **End App05** |
+| 15 | 30 May |  | **FINAL SUBMISSION** |  Final Marking | Module mark  |
