@@ -1,5 +1,5 @@
 ### CO453 Module Index
-[Module Scheme 2022](https://github.com/BNU-CO453/ConsoleApps15/wiki/Module-Scheme-2022)    
+[Module Scheme 2022](https://github.com/BNU-CO453/ConsoleApps15/wiki/Home)    
 [Module Scheme 2021](https://github.com/BNU-CO453/ConsoleApps15/wiki/Module-Scheme-2021)   
 [Jan Module Scheme](https://github.com/BNU-CO453/ConsoleApps15/wiki/Jan-Module-Scheme)     
 [Pre-Lesson Videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/CO453-Videos)    
