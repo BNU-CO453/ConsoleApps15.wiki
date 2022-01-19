@@ -5,24 +5,23 @@ This App allows the user to convert distances measured in one unit of distance i
 The application should:-
 1. Output a heading with the name of the application and the name of the programmer.
 2. Input any valid distance measured in miles
-3. Convert that distance into feet
-4. Output the equivalent distance in feet
+3. Output an error message for an invalid distance entered
+4. Convert that distance into feet
+5. Output the equivalent distance in feet
 The input and output should accept numbers that include the decimal point, and this app can use the fact that 1.0 miles is exactly 5280 feet.
 ## Features Stage 2
-The application should:-
-1. Output a heading with the name of the application and the name of the programmer.
-2. Input miles and convert it to feet.
-3. Input feet and convert it to miles
-4. Input miles and convert it to metres
+The application should:-      
+6. Input a distance in feet and convert it to miles     
+7. Input a distance in miles and convert it to metres     
+
 This app can use the fact that 1.0 miles contains 1609.34 metres
 ## Features Stage 3
 The Application should:
-1. Output a heading with the name of the application and the name of the programmer.
-2. Prompt the user to select which unit to convert from (Miles, Feet or Metres)
-3. Prompt the user to select which unit to convert to (Miles, feet or Metres)
-4. Convert the from distance entered into the to distance using the selected units.
-5. Output the distance in the to distance units.     
-6. A Mobile Phone App version of the converter
+8. Prompt the user to select which unit to convert from (Miles, Feet or Metres)
+9. Prompt the user to select which unit to convert to (Miles, feet or Metres)
+10. Convert the from distance entered into the to distance using the selected units.
+11. Output the distance in the to distance units.     
+12. A Mobile Phone App version of the converter
 ## Design: UML Activity Diagram
 ### Stage 1
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/AD_MilesToFeet.jpg)
