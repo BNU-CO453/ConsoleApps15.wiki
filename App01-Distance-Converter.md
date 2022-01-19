@@ -28,8 +28,9 @@ The Application should:
 
 ### Outstanding Features (>=85%)
 Only of the the following features is required to achieve an outstanding application
+
 12. A Mobile Phone App version of the distance converter or
-13. A console version that matches online web based distance converters ([Unit Converters](https://www.unitconverters.net/))
+13. A console version that matches online web based distance converters ([See Unit Converters](https://www.unitconverters.net/))
 
 ## UML Design
 ### Activity Diagram 
