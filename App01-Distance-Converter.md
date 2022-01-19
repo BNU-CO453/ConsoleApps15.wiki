@@ -40,40 +40,49 @@ Only of the the following features is required to achieve an outstanding applica
 ### Class Diagram (10 Marks)
 *The student should add a Class diagram of their completed App01 here*
 
-## Testing: Screen Shots (16 Marks)
 ## Required Screen Shots
+### Screen Shot 1 
+One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
+
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
-## Unit Testing (24 Marks)
+### Screen Shot 2 
+Entering an invalid distance. 
+This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
+and the system display a sensible error message and prompts the user again.
+### Screen Shot 3
+Entering an invalid choice of distance unit.
+If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+### Screen Shot 4
+Screen shots showing that the outstanding features are working
+
+## Feature Testing
+### Unit Testing
+For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
+
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 
 *This screen shot needs replacing by the students own unit testing*
 ## Web App Screen Shots (16 Marks)
 *A screen shot of the Web App version of the distance converter should be placed here*
-## Testing: Black Box (30 Marks)
-## Valid Data
+### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 03 | Feet to Miles | feet = 5280 | 1.0 |  | |
-| 04 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
+| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
 
-## Invalid Data
+### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
-## Evaluation (20 Marks)
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+
+## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
 2. Improvement, Extension or limitation
