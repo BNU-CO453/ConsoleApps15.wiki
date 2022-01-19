@@ -9,7 +9,8 @@ The application should:-
 4. Convert that distance into feet
 5. Output the equivalent distance in feet
 
-The input and output should accept numbers that include the decimal point, and this app can use the fact that 1.0 miles is exactly 5280 feet.
+The input and output should accept numbers that include the decimal point.     
+This app can use the fact that 1.0 miles is exactly 5280 feet.
 
 ## Features Stage 2
 The application should:-      
