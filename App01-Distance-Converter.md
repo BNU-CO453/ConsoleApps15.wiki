@@ -34,10 +34,10 @@ Only of the the following features is required to achieve an outstanding applica
 ([See Unit Converters](https://www.unitconverters.net/))
 
 ## UML Design
-### Activity Diagram 
+### Activity Diagram (40% of Design)
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
-### Class Diagram (10 Marks)
+### Class Diagram (60% of Design)
 *The student should add a Class diagram of their completed App01 here*
 
 ## Required Screen Shots
@@ -57,15 +57,14 @@ If choices of distance units are 1 to 3 then entering 4 should lead to an error 
 Screen shots showing that the outstanding features are working
 
 ## Feature Testing
-### Unit Testing
+### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 
 *This screen shot needs replacing by the students own unit testing*
-## Web App Screen Shots (16 Marks)
-*A screen shot of the Web App version of the distance converter should be placed here*
-### Valid Black Box
+
+### Valid Black Box (30% of Testing)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
@@ -75,7 +74,7 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
 | 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
 
-### Invalid Black Box
+### Invalid Black Box (20% of Testing)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
