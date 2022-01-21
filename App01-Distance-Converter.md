@@ -15,10 +15,12 @@ The application should:-
 7. Input a distance in miles and convert it to metres     
 
 The input and output should accept numbers that include the decimal point.     
-This app can use the fact that 1.0 miles is exactly 5280 feet.
-This app can use the fact that 1.0 miles contains 1609.34 metres
+This app can use the fact that 1.0 miles is exactly 5280 feet.      
+This app can use the fact that 1.0 miles contains 1609.34 metres     
 
 ### Advanced Features (75%)
+To develop these advanced features the whole application needs to be refactored and needs to make use of a static library class in order to avoid a serious amount of code duplication.
+
 The Application should:
 
 8. Prompt the user to select which unit to convert from (Miles, Feet or Metres)
@@ -34,10 +36,10 @@ Only of the the following features is required to achieve an outstanding applica
 ([See Unit Converters](https://www.unitconverters.net/))
 
 ## UML Design
-### Activity Diagram (40% of Design)
+### Activity Diagram
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
-### Class Diagram (60% of Design)
+### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
 
 ## Required Screen Shots
@@ -64,7 +66,7 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 *This screen shot needs replacing by the students own unit testing*
 
-### Valid Black Box (30% of Testing)
+### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
@@ -74,7 +76,7 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
 | 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
 
-### Invalid Black Box (20% of Testing)
+### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
