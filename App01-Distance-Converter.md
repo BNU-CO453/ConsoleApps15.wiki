@@ -29,7 +29,7 @@ The Application should:
 11. Output the distance in the to distance units.     
 
 ### Outstanding Features (>=85%)
-Only of the the following features is required to achieve an outstanding application
+Only one of the the following features is required to achieve an outstanding application
 
 12. A Mobile Phone App version of the distance converter or
 13. A console version that offers a choice of at least 6 different units of length 
