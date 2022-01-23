@@ -1,4 +1,4 @@
-# Short Guide to Visual Studio 2019
+# Short Guide to Visual Studio 2022
 ![VS 2019 16.8.3](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/VisualStudio168.jpg)
 ## New Git Experience in Visual Studio 
 As of version 16.8.3 Visual Studio is now the default experience and there is a Git menu in the main menu bar.
@@ -7,7 +7,7 @@ As of version 16.8.3 Visual Studio is now the default experience and there is a 
 
 [More details can be found in this Microsoft Documentation](https://docs.microsoft.com/en-us/visualstudio/ide/git-with-visual-studio?view=vs-2019)
 ## Download Visual Studio 2019
-For use at home you can download and install the Community edition of Visual Studio 2019 for free
+For use at home you can download and install the Community edition of Visual Studio 2022 for free
 
 [Downloading Visual Studio for Windows and Mac](https://visualstudio.microsoft.com/downloads/)   
   
