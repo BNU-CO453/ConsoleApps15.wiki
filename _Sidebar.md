@@ -6,7 +6,7 @@
 [Developer Survey](https://github.com/BNU-CO453/ConsoleApps15/wiki/Stack-Overflow-Survey-2019-2020)     
 [Student Surveys 2021](https://github.com/BNU-CO453/ConsoleApps15/wiki/Student-Surveys)
 ### CO453 Resources
-[Visual Studio 2019](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Studio-2019)  
+[Visual Studio 2022](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Studio-2022)  
 [Visual Studio Code](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Studio-Code)    
 [Example Home Page](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)    
 [Wiki Documentation](https://github.com/BNU-CO453/ConsoleApps15/wiki/Wiki-Documentation)    
