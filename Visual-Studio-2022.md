@@ -1,12 +1,8 @@
 # Short Guide to Visual Studio 2022
-![VS 2019 16.8.3](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/VisualStudio168.jpg)
-## New Git Experience in Visual Studio 
-As of version 16.8.3 Visual Studio is now the default experience and there is a Git menu in the main menu bar.
+![VS 2022 17.01](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/VS%202022.png)
 
-[This is summarised in this 5 minute video](https://youtu.be/UHrAg3iKoe0)    
-
-[More details can be found in this Microsoft Documentation](https://docs.microsoft.com/en-us/visualstudio/ide/git-with-visual-studio?view=vs-2019)
 ## Download Visual Studio 2022
+
 For use at home you can download and install the Community edition of Visual Studio 2022 for free
 
 [Downloading Visual Studio for Windows and Mac](https://visualstudio.microsoft.com/downloads/)   
@@ -16,6 +12,15 @@ If you are going to be working on a Mac then you will need to use SQlite, MySQL 
 [How to use Microsoft SQL Server in Docker on a Mac](https://www.youtube.com/watch?v=qSbdjQOcd6Q&ab_channel=CompleteCloudGuru)
 
 Alternatively you can go to [BucksAnywhere](https://bucksanywhere.bucks.ac.uk/login) and use Visual Studio 2019 Enterprise edition.  This does not install the software in the usual way.  It uses Microsoft's [System Centre Configuration Manager (SCCM) ](https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction) which has been available since 2012 and requires the installation of an AppsAnywhere client.
+
+## New Git Experience in Visual Studio 
+
+As of version 16.8.3 Visual Studio is now the default experience and there is a Git menu in the main menu bar.
+
+[This is summarised in this 5 minute video](https://youtu.be/UHrAg3iKoe0)    
+
+[More details can be found in this Microsoft Documentation](https://docs.microsoft.com/en-us/visualstudio/ide/git-with-visual-studio?view=vs-2019)
+
 ## History of Visual Studio
 
 [History of Microsoft Development Languages](https://youtu.be/wI3vJDQnBWI)
