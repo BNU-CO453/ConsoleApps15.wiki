@@ -6,10 +6,11 @@
 [Developer Survey](https://github.com/BNU-CO453/ConsoleApps15/wiki/Stack-Overflow-Survey-2019-2020)     
 [Student Surveys 2021](https://github.com/BNU-CO453/ConsoleApps15/wiki/Student-Surveys)
 ### CO453 Resources
+[Visual Studio 2019](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Studio-2019)  
+[Visual Studio Code](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Studio-Code)    
 [Example Home Page](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)    
 [Wiki Documentation](https://github.com/BNU-CO453/ConsoleApps15/wiki/Wiki-Documentation)    
 [Git and GitHub](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-and-GitHub)    
-[Visual Studio 2019](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Studio-2019)  
 [Coding Guide](https://github.com/BNU-CO453/ConsoleApps15/wiki/Coding-Guide-CS)       
 [Visual Paradigm](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Paradigm)      
 [C# Enumerations](https://github.com/BNU-CO453/ConsoleApps15/wiki/CS-Enumerations)     
