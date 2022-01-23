@@ -1,5 +1,5 @@
 # Short Guide to Visual Studio 2022
-![VS 2022 17.01](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/VS%202022.png)
+![VS 2022 17.01](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/2022-01-23_20-39-07.png)
 
 ## Download Visual Studio 2022
 
