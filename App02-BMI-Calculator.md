@@ -27,7 +27,12 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Advanced Features (75%)
 5. Displays a message explaining to BAME groups their extra risks.
-6. Allows users a choice of imperial units (weight in stones and pounds, height in feet and inches) or metric units (weight in Kilograms, height in metres)
+6. Allows users a choice of imperial units or metric units 
+
+**Imperial Units:** weight in stones and pounds, height in feet and inches    
+**Metric Units:** weight in Kilograms, height in metres
+
+![Imperial BMI Units](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20Classification%20Imperial.png)
 
 ## Outstanding Features (85%)
 7. A Mobile Phone App version of the calculator or
