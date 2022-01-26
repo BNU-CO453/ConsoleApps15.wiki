@@ -15,7 +15,6 @@ The first version of this application will allow a tutor to enter a single mark 
 [Adding Student Marks in a Web Page](https://www.youtube.com/watch?v=c5IdbdZGIbg&ab_channel=DerekPeacock)     
 
 [Adding a Google Chart to the Web Version](https://github.com/BNU-CO453/ConsoleApps15/wiki/Adding-Google-Charts)
-![Google Pie Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Pie%20Chart.jpg)
 
 | Mark Range | Grade | Classification |
 | :----: | :----: | ---- |
