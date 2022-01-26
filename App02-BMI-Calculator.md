@@ -26,8 +26,9 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Obese Class III | >= 40.0 |
 
 ## Advanced Features (75%)
-5. Displays a message explaining to BAME groups their extra risks.
 6. Allows users a choice of imperial units or metric units 
+7. Add code to your project so that the use can choose between App01 and App02
+8. Displays a message explaining to BAME groups their extra risks.
 
 **Imperial Units:** weight in stones and pounds, height in feet and inches    
 **Metric Units:** weight in Kilograms, height in metres
@@ -35,8 +36,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![Imperial BMI Units](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20Classification%20Imperial.png)
 
 ## Outstanding Features (85%)
-7. A Mobile Phone App version of the calculator or
-8. Adding adjustments for BAME, and Children
+9. A Mobile Phone App version of the calculator or
+10. Adding adjustments for BAME, and Children
 
 ## Design
 ### UML Activity Diagram
