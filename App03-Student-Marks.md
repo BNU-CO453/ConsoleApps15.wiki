@@ -29,8 +29,11 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Class Diagram 
 *to be inserted by the student*
 ## Testing
-### Example Screen Shots
-*Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
+
+### Console Screen Shot
+*Screen shots to be inserted by the student, should include examples of each of the features with a unique list of student names*
+![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+
 ### Results of Unit Testing (44 Marks)
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
