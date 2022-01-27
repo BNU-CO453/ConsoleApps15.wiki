@@ -35,9 +35,9 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
 
-### Results of Unit Testing (44 Marks)
+### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
-## Evaluation (20 Marks)
+## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
 2. Improvement, Extension or limitation
