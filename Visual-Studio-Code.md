@@ -1,9 +1,15 @@
 # Using Visual Studio Code
 Visual Studio is a very large application (up to 200 GB) that requires 16GB of RAM to run comfortably. It is also difficult to install, with the installation taking several hours.
 
+You may need to install the .NET SDK 6.0 and .NET SDK 3.1 for console applications.
+
+You may need to install Git to use Git iniside VS-Code
+
 Visual Studio Code on the other hand is a much smaller application and can be used as an alternative.
 
-[This Video shows you how to create a new console project using Visual Studio Code](https://www.youtube.com/watch?v=a6WPeTG1QEk&ab_channel=Jayanam)
+[This Video shows you how to create a new console project using Visual Studio Code](https://www.youtube.com/watch?v=a6WPeTG1QEk&ab_channel=Jayanam)     
+
+[This video contains a lot more detail](https://www.youtube.com/watch?v=r5dtl9Uq9V0&ab_channel=IAmTimCorey)
 
 [This Video show you how to clone and use the starting repository for CO453 in Visual Studio Code]()
 
