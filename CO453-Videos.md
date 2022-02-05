@@ -1,5 +1,5 @@
 # General Videos
-1. [Git & GitHub Videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-&-GitHub)
+1. [Git & GitHub Videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-and-GitHub)
 2. [Creating Wiki Documentation](https://youtu.be/ivXhbH1eZus)
 2. [Introduction to Visual Paradigm](https://youtu.be/_eiKjYQ99ZM)
 3. [Visual Studio 2019](https://youtu.be/4iV0PMCs5RU)
