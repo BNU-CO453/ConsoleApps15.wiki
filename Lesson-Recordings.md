@@ -1,11 +1,15 @@
 Each week the best lesson led by Nick and the best lesson led by Derek will be posted in this page.      
-There are 6 lessons per week, and the lesson posted by each tutor may vary from week to week.
+There are 4 lessons per week, and the lesson posted by each tutor may vary from week to week.
+## 2022 Online Session on using Visual Studio Code
+[Helping 2 students in using Visual Studio Code](https://youtu.be/n1tP4WqX70Q)
+
 ## 2021 Lesson Recordings Derek January Starters
 [Week 01: App01 Distance Converter Stage 1 => 2](https://youtu.be/C7HX7RrD69c)       
 [Week 02: App01, Console Helper and App02](https://youtu.be/NQ4y_w1PiJU)     
 [Week 03: App02 BMI Calculator](https://youtu.be/Z9R5oB3zOV4)      
 [Week 05: App03 Completion & Marking](https://youtu.be/0uDbrCAXm6k)     
 [Week 08: App05 MonoGame Template Briefing](https://youtu.be/6zLJuJqDlNw)
+
 ## 2021 Lesson Recordings Derek
 [Week 01: CO453 Introduction, App01 Stage 2 and ASP.NET Core MVC](https://youtu.be/-HC8ZDydCZw)     
 [Week 02: Various topics including App02, VP, Class Diagrams, ASP.NET and Refactoring](https://youtu.be/xMnkI6_2vKI)     
@@ -19,6 +23,7 @@ There are 6 lessons per week, and the lesson posted by each tutor may vary from 
 [Week 10: App05 Fri Asteroids, Projectiles and MonoGame](https://youtu.be/GCl_G6iD63M)      
 [Week 11: App05 Thu Spawning Sprites, Marking App05](https://youtu.be/-RVsq03uSI4)  
 [Week 14: App05 Walkthroughs with Nick and Derek](https://www.youtube.com/watch?v=tqfVBDGh6aU&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=15)     
+
 ## 2021 Lesson Recordings Nick
 [Week 01: CO453 Introduction, App01 Stage 1](https://www.youtube.com/watch?v=wsXe0kKjFCo&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b)  
 [Week 02: App01 Stage 2 review and structure for Stage 3](https://www.youtube.com/watch?v=LYAq6xKOvF0&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=2).  
@@ -32,5 +37,5 @@ There are 6 lessons per week, and the lesson posted by each tutor may vary from 
 [Week 10: Review of App05 Requirements and Design Documentation](https://www.youtube.com/watch?v=N5H4S_TgqaY&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=11).  
 [Week 11: App05 Workshop - Collisions and Animation](https://www.youtube.com/watch?v=wvwnbD1Ig4c&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=12).  
 [Week 12: Marking App05 + Workshop](https://www.youtube.com/watch?v=Cd3SSp4sito&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=13).    
-  [Week 13: Marking App05 + Workshop](https://www.youtube.com/watch?v=4BppPrgUTj4&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=14).  
-  [Week 14: App05 Walkthroughs with Nick and Derek](https://www.youtube.com/watch?v=tqfVBDGh6aU&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=15)                
+[Week 13: Marking App05 + Workshop](https://www.youtube.com/watch?v=4BppPrgUTj4&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=14).  
+[Week 14: App05 Walkthroughs with Nick and Derek](https://www.youtube.com/watch?v=tqfVBDGh6aU&list=PL9HfA4ZKbzikUiwZ5Q2Ox5Hrv-ejd205b&index=15)                
