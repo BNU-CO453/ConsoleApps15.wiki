@@ -8,11 +8,10 @@ The application should:-
 
 1. Output a heading with the name of the application and the name of the programmer.
 2. Input any valid distance measured in miles
-3. Output an error message for an invalid distance entered
-4. Convert that distance into feet
-5. Output the equivalent distance in feet
-6. Input a distance in feet and convert it to miles     
-7. Input a distance in miles and convert it to metres     
+3. Convert that distance into feet
+4. Output the equivalent distance in feet
+5. Input a distance in feet and convert it to miles     
+6. Input a distance in miles and convert it to metres     
 
 The input and output should accept numbers that include the decimal point.     
 This app can use the fact that 1.0 miles is exactly 5280 feet.      
@@ -23,6 +22,7 @@ To develop these advanced features the whole application needs to be refactored 
 
 The Application should:
 
+7. Output an error message for an invalid distance entered
 8. Prompt the user to select which unit to convert from (Miles, Feet or Metres)
 9. Prompt the user to select which unit to convert to (Miles, feet or Metres)
 10. Convert the from distance entered into the to distance using the selected units.
