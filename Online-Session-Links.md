@@ -1,4 +1,4 @@
-# CO453 Online Lessons
+# CO453 Online Session Links
 All lessons are currently face-to-face, but if you cannot get into the University then you can join online.
 
 ## Regular Lessons Monday
