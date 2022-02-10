@@ -1,8 +1,10 @@
 Each week the best lesson led by Nick and the best lesson led by Derek will be posted in this page.      
 There are 4 lessons per week, and the lesson posted by each tutor may vary from week to week.
 
+## 2022 Lesson Recordings
+[Derek: An Introduction to the Module](https://youtu.be/Y-8kvJO7fBo)      
+
 ## 2022 Online Session on using Visual Studio Code
-[An Introduction to the Module](https://youtu.be/Y-8kvJO7fBo)      
 [Helping 2 students in using Visual Studio Code](https://youtu.be/n1tP4WqX70Q)
 
 ## 2021 Lesson Recordings Derek January Starters
