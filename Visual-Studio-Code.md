@@ -3,7 +3,7 @@ Visual Studio is a very large application (up to 200 GB) that requires 16GB of R
 
 You may need to install the .NET SDK 6.0 and .NET SDK 3.1 for console applications.
 
-You may need to install Git to use Git iniside VS-Code
+You may need to install Git to use Git inside VS-Code
 
 Visual Studio Code on the other hand is a much smaller application and can be used as an alternative.
 
@@ -15,3 +15,4 @@ Visual Studio Code on the other hand is a much smaller application and can be us
 
 [This Video show you how to clone and use the starting repository for CO453 in Visual Studio Code]()
 
+[Get Started with VS Code using C# and .NET Core on MacOS﻿](https://youtu.be/LXxjCNfd5b4)
