@@ -4,7 +4,7 @@ There are 4 lessons per week, and the lesson posted by each tutor may vary from 
 ## 2022 Lesson Recordings
 [Derek: An Introduction to the Module](https://youtu.be/Y-8kvJO7fBo)      
 
-## 2022 Online Session on using Visual Studio Code
+## 2022 Online Sessions
 [Helping 2 students in using Visual Studio Code](https://youtu.be/n1tP4WqX70Q)
 
 ## 2021 Lesson Recordings Derek January Starters
