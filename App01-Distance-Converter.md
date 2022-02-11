@@ -22,11 +22,12 @@ To develop these advanced features the whole application needs to be refactored 
 
 The Application should:
 
-7. Output an error message for an invalid distance entered
-8. Prompt the user to select which unit to convert from (Miles, Feet or Metres)
-9. Prompt the user to select which unit to convert to (Miles, feet or Metres)
-10. Convert the from distance entered into the to distance using the selected units.
-11. Output the distance in the to distance units.     
+ 7. Prompt the user to select which unit to convert from (Miles, Feet or Metres)
+ 8. Prompt the user to select which unit to convert to (Miles, feet or Metres)
+ 9. Convert the from distance entered into the to distance using the selected units.
+10. Output the distance in the to distance units.     
+11. Output an error message when an invalid distance is entered
+12. Output an error message when an invalid unit choice is entered
 
 ### Outstanding Features (>=85%)
 Only one of the the following features is required to achieve an outstanding application
