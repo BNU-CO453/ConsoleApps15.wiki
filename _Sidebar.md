@@ -14,7 +14,7 @@
 [Coding Guide](https://github.com/BNU-CO453/ConsoleApps15/wiki/Coding-Guide-CS)       
 [Visual Paradigm](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Paradigm)      
 [C# Enumerations](https://github.com/BNU-CO453/ConsoleApps15/wiki/CS-Enumerations)     
-[MAUI & Xamarin](https://github.com/BNU-CO453/ConsoleApps15/wiki/Xamarin-Forms)      
+[MAUI & Xamarin](https://github.com/BNU-CO453/ConsoleApps15/wiki/Xamarin-&-.Net-MAUI)      
 [Xamarin Forms2](https://github.com/BNU-CO453/ConsoleApps15/wiki/Xamarin-Forms2)       
 [Winforms RPS](https://github.com/BNU-CO453/ConsoleApps15/wiki/WinForms-R-P-S-Game)     
 [MonoGame Development](https://github.com/BNU-CO453/ConsoleApps15/wiki/Introduction-to-MonoGame)    
