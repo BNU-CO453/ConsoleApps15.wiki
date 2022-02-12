@@ -13,6 +13,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 2. Prompts the use to enter their weight and height.
 3. Calculates and displays their BMI value.
     * BMI = (weight in kg) / (height in metres)<sup>2</sup>
+
+## Advanced Features (75%)
+6. Allows users a choice of imperial units or metric units 
+3. Calculates and displays their BMI value in imperial or metric.
+    * BMI = (weight in kg) / (height in metres)<sup>2</sup>
     * BMI = (weight in pounds) x 703 / (height in inches)<sup>2</sup>
 4. Outputs the WHO (World Health Organisation) weight status as illustrated below
 
@@ -24,9 +29,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Obese Class I | 30.0 - 34.9 |
 | Obese Class II | 35.0 - 39.9 |
 | Obese Class III | >= 40.0 |
-
-## Advanced Features (75%)
-6. Allows users a choice of imperial units or metric units 
 7. Add code to your project so that the use can choose between App01 and App02
 8. Displays a message explaining to BAME groups their extra risks.
 
