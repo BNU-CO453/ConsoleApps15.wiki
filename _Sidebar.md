@@ -1,10 +1,21 @@
-### CO453 Module Index
+## CO453 Module Index
 [Module Scheme 2022](https://github.com/BNU-CO453/ConsoleApps15/wiki/Home)    
 [Pre-Lesson Videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/CO453-Videos)    
 [Online Sessions 2022](https://github.com/BNU-CO453/ConsoleApps15/wiki/Online-Session-Links)   
 [Lesson Recordings 2022](https://github.com/BNU-CO453/ConsoleApps15/wiki/Lesson-Recordings)              
 [Developer Survey](https://github.com/BNU-CO453/ConsoleApps15/wiki/Stack-Overflow-Survey-2019-2020)     
 [Student Surveys 2021](https://github.com/BNU-CO453/ConsoleApps15/wiki/Student-Surveys)
+
+## Console/Web Apps
+[App01 Distance Converter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01-Distance-Converter)   
+[App02 BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02-BMI-Calculator)   
+[App03 Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03-Student-Marks)   
+[App04 Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04-Social-Network)  
+## MonoGame App
+[App05 RPG Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05-RPG-Game)   
+## Alternative App05
+[App06 R-P-S Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App06-RPS-Game)  
+
 ### CO453 Resources
 [Visual Studio 2022](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Studio-2022)  
 [Visual Studio Code](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Studio-Code)    
@@ -21,15 +32,7 @@
 [Xbox Developer](https://github.com/BNU-CO453/ConsoleApps15/wiki/XBox-Developer-Mode)          
 [Google Charts](https://github.com/BNU-CO453/ConsoleApps15/wiki/Adding-Google-Charts)    
 [Mobile Apps](https://github.com/BNU-CO453/ConsoleApps15/wiki/Mobile-Apps)    
-## Console/Web Apps
-[App01 Distance Converter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01-Distance-Converter)   
-[App02 BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02-BMI-Calculator)   
-[App03 Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/App03-Student-Marks)   
-[App04 Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04-Social-Network)  
-## MonoGame App
-[App05 RPG Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05-RPG-Game)   
-## Alternative App05
-[App06 R-P-S Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App06-RPS-Game)  
+
 ## Marking
 [Plagiarism](https://github.com/BNU-CO453/ConsoleApps15/wiki/Code-Plagiarism)     
 [Agile Marking](https://github.com/BNU-CO453/ConsoleApps15/wiki/Agile-Marking)   
