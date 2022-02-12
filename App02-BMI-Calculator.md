@@ -15,11 +15,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
     * BMI = (weight in kg) / (height in metres)<sup>2</sup>
 
 ## Advanced Features (75%)
-6. Allows users a choice of imperial units or metric units 
-3. Calculates and displays their BMI value in imperial or metric.
+4. Allows users a choice of imperial units or metric units 
+5. Calculates and displays their BMI value in imperial or metric.
     * BMI = (weight in kg) / (height in metres)<sup>2</sup>
     * BMI = (weight in pounds) x 703 / (height in inches)<sup>2</sup>
-4. Outputs the WHO (World Health Organisation) weight status as illustrated below
+6. Outputs the WHO (World Health Organisation) weight status as illustrated below
 
 | WHO Weight Status | BMI kg/m<sup>2</sup> |
 | ----- | ------- |
