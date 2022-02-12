@@ -15,7 +15,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
     * BMI = (weight in kg) / (height in metres)<sup>2</sup>
 
 ## Advanced Features (75%)
-4. Allows users a choice of imperial units or metric units 
+4. Allows users a choice of imperial units or metric units        
 **Imperial Units:** weight in stones and pounds, height in feet and inches    
 **Metric Units:** weight in Kilograms, height in metres
 5. Calculates and displays their BMI value in imperial or metric.
