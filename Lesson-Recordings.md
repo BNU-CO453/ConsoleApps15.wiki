@@ -2,8 +2,8 @@ Each week the best lesson led by Nick and the best lesson led by Derek will be p
 There are 4 lessons per week, and the lesson posted by each tutor may vary from week to week.
 
 ## 2022 Lesson Recordings
-[Week 3 Derek: Final Refactoring](https://youtu.be/xOiEPUe76-o)
-[Creating class diagrams using Visual Studio.  Online Visual Paradigm](https://youtu.be/1r1fivqKk_Q)    
+[Week 3 Derek: Final Refactoring](https://youtu.be/xOiEPUe76-o)     
+[Week 3 Derek: Creating class diagrams using Visual Studio](https://youtu.be/1r1fivqKk_Q)    
 
 [Week 2 Derek: Refactoring demonstration using JetBrains Rider and Visual Studio](https://youtu.be/M6DFb0NU26M)     
 
