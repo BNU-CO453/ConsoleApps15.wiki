@@ -29,9 +29,8 @@ The application should:
 6. Display who the winner is at the end of a game.
 7. Ask the player at the end of a game if they want to play again.
 8. Restart the game if required.
-## Advanced Features
-1. High Score Table
-2. Two Human Player Version 
+9. High Score Table
+10. Two Human Player Version 
       
 As this is a simpler game than App05, students can get 80% by implementing the main features, and a further 20% for adding one advanced feature.
 ## Game Use Case Diagram (20 Marks)
