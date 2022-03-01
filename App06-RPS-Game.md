@@ -17,13 +17,15 @@ Rock paper scissors is a hand game usually played between two people, in which e
 
 ![RSP Image](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/App06/RPS_GUI.jpg)
 [C# Graphical User Interface Tutorial](http://csharp.net-informations.com/gui/gui_tutorial.htm)
-## Features
+## Basic Features
 The application should:
 1. Display a suitable application heading
 2. Allow the player to enter their name and how many rounds make up one game
 3. Let the player select between Rock, Paper and Scissors
 4. Randomly selects between Rock, Paper and Scissors
 5. Update the game score at the end of each round.
+
+## Advanced Features
 6. Display who the winner is at the end of a game.
 7. Ask the player at the end of a game if they want to play again.
 8. Restart the game if required.
