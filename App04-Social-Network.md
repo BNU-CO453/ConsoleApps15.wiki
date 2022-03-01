@@ -16,14 +16,16 @@ The user can:-
 1. Add a message Post to the list of posts.
 2. Add a photo or image Post to the list of posts.
 3. Display all the posts with their comments and likes
+4. Use inheritance for all posts
 ## Advanced Features
-4. Display all the posts for a date/time period (will have to be minutes in the console app)
 5. Display all the posts of a particular author
 6. Remove a particular post.
 7. Add comments to a particular post.
 8. Like and unlike a particular post.
+9. Display all the posts for a date/time period (will have to be minutes in the console app)
 ## Outstanding Feature
-9. Web Version or Web Front End
+10. Web Version or Web Front End
+11. Save posts in a database
 ## Design
 ### UML: Use Case Diagram (16 marks)
 *to be inserted by the student*
