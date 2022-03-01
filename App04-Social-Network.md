@@ -23,7 +23,7 @@ The user can:-
 7. Add comments to a particular post.
 8. Like and unlike a particular post.
 9. Display all the posts for a date/time period (will have to be minutes in the console app)
-## Outstanding Feature
+## Outstanding Features
 10. Web Version or Web Front End
 11. Save posts in a database
 ## Design
