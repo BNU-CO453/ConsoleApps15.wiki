@@ -4,8 +4,8 @@ There are 4 lessons per week, and the lesson posted by each tutor may vary from 
 ## 2022 Lesson Recordings
 [Week 4 Derek: Using ASP.NET Core Web App with Razor Pages](https://youtu.be/q4M73Xn69J4)
 
-[Week 3 Nick: Unit Testing](https://youtu.be/kuNGq9IHJ0s)
-[Week 3 Derek: Final Refactoring](https://youtu.be/xOiEPUe76-o)     
+[Week 3 Nick: Unit Testing](https://youtu.be/kuNGq9IHJ0s).  
+  [Week 3 Derek: Final Refactoring](https://youtu.be/xOiEPUe76-o)     
 [Week 3 Derek: Creating class diagrams using Visual Studio](https://youtu.be/1r1fivqKk_Q)    
 
 [Week 2 Derek: Refactoring demonstration using JetBrains Rider and Visual Studio](https://youtu.be/M6DFb0NU26M)     
