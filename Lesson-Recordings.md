@@ -3,6 +3,7 @@ There are 4 lessons per week, and the lesson posted by each tutor may vary from 
 
 ## 2022 Lesson Recordings
 
+[Week 5 Derek: Assessment & Marking Procedures](https://youtu.be/znPqJVSCbXI)     
 [Week 5 Derek: Starting App03 and Test Driven Development](https://youtu.be/CWJLo54Ve50)
 
 [Week 4 Derek: Using ASP.NET Core Web App with Razor Pages](https://youtu.be/q4M73Xn69J4)
