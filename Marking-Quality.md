@@ -2,7 +2,7 @@
 ## Importance of Quality
 The quality of any code written in the real world is crucial to being able to reduce the number of bugs and to ensure that the software is going to be easy to extend and adapt in the future.  It is quite common where managers make deadlines too tight and code quality suffers, that the application becomes so fragile that it has to be completely re-written after a few years of modifications.
 ## Common Quality Issues
-We have identified 34 common code quality issues (see xxx), and your tutor will record any issues found, awarding 1 issue mark for less serious issues and 2 issue marks for serious issues.  If for example there are 5 methods without a block comment (2 issue marks) that would be 8 marks against out of 34 giving the student 76% for code quality.  The maximum mark for any one issue will be limited to 8 marks.
+We have identified 34 common code quality issues (see xxx), and your tutor will record any issues found.  Your mark for Code Quality starts at 100% and is reduced by 5% for each issue found. .  If for example there are 5 methods without a block comment your mark will be reduced by 20% which is the maximum penalty for any one issue.
 ## Commenting Issues
 ![Naming](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Commenting.jpg)
 
