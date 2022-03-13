@@ -11,7 +11,7 @@ Each application has a code (App01) and a name (**Distance Converter** started i
 All the elements of each of the features is then marked if there is evidence that code has been written for that feature and the feature
 has been tested. 
 
-![Functionality Marks](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Testing%20Functionality%20App01.jpg)
+![Functionality Marks](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Features%20Tested.png)
 
 ## Maximum Mark
 The maximum mark for each feature varies depending on its level of difficulty, it is possible that the feature is only partially working in which case the student would be awarded a reduced mark.
