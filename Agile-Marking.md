@@ -33,8 +33,8 @@ The mark for Testing is the most important in line with the Agile Principles.  T
 As an example the student only got 76% of the features to work, completed only half their documentation, but did not comment their code or define constants, the overall mark could be 62%.
 
 | Criteria | Mark | Weighting |
-|-------|-------|-------|
-| Testing | 76%  |  35% |
+|-------|:-------:|:-------:|
+| Feature Testing | 76%  |  35% |
 | Documentation | 49% | 30% |
 | Code Quality | 60% | 35% |
 | FINAL MARK | 62% | 100% |
@@ -43,9 +43,9 @@ Students must raise any issues over marking with their tutor during the weekly l
 
 ## Marking Deadlines
 ### Improving your Work
-Your tutor (in the role of Project Lead, or Manager) will assess your work (mark it) and give you feedback within 2 weeks of the deadline for that App.  You will then have one further week from the day you get feedback to make any additions or corrections to you work in order to improve your marks.    
+Your tutor (in the role of Project Lead, or Manager) can view your work in class and provide feedback.  If this is before the deadline then you can make improvements before submitting your work to be marked.  Once submitted your your work will be marked and you will be given feedback within 2 weeks of the deadline for that App.
 
-If you commit/submit work after the App deadline, you will still get feedback on that work and providing it is not more than 2 weeks late, you will get full marks for that work.  However after tutor feedback any further work committed within one week of the feedback will only receive half marks.
 ### Late Work
-Any work committed/submitted later than mentioned above will only receive half marks, with no opportunity for improvement.  All work must be submitted before 2 weeks after the end of the Module.
+If you commit/submit work after the App deadline, you will still get feedback on that work and a mark, providing it is not more than 2 weeks late. The mark for that App will however be capped at 40% in line with university policy on late work.  
+
 
