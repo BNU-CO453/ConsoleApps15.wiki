@@ -1,17 +1,20 @@
 # Marking Functionality
-The list of required features for each application will be given to the students as a list of user requirements, see for example     
+The list of required features that need testing for each application are specified as a list of user requirements, see for example     
 
-[App01 Distance Converter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01:-Distance-Converter).    
+[App01 Distance Converter](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Features%20Tested.png).    
+
+This is the same list that are defined in the App01 Distance Converter wiki page.
 
 ## Due Week
-Each application has a code (App01) and a name (**Distance Converter** started in week 1).  This application will be due in and marked in a particular week (week 4) and has a list of required features. As all features have to be tested, there will be an overlap between the list for functionality and list of tests of that functionality.
+Each application has a code (App01) and a name (**Distance Converter** started in week 1).  This application will be due in and marked in a particular week (week 5) and has a list of required features that should be tested to demonstrate that they work. Prove of testing should be included in the documentation wiki page.
 
-All the elements of each of the features is then marked if there is evidence that code has been written for that feature. 
+All the elements of each of the features is then marked if there is evidence that code has been written for that feature and the feature
+has been tested. 
 
 ![Functionality Marks](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Testing%20Functionality%20App01.jpg)
 
 ## Maximum Mark
-The maximum mark for each feature is 2, it is possible that the feature is only partially working in which case the student would be awarded just 1 mark.
+The maximum mark for each feature varies depending on its level of difficulty, it is possible that the feature is only partially working in which case the student would be awarded a reduced mark.
 
 The maximum mark for each feature will depend on how difficult or large the feature is.  So in some apps there are very small features that may be just one line of code, and they would only have a maximum mark of 2, whereas larger features may have a larger maximum mark.
 
