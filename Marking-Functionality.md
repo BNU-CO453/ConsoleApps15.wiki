@@ -21,6 +21,11 @@ The maximum mark for each feature will depend on how difficult or large the feat
 The basic features should be coded first, and represent the minimum requirements for a pass mark of around 40%
 providing marks for documentation and code quality are at least worth 40%
 ## Advanced Features
-
+Advanced features list all the additional requirements, and if they are completed and working together with
+good documentation and code quality they are sufficient to obtain a first class grade (marks > 70%)
+## Outstanding Features
+In order to get a mark above 80% which is regarded as outstanding in the universities criteria assessment grid, the student
+most add some enhancement to the basic and advanced features.  For each app there will be suggested additional features
+that can be completed for an outstanding mark, but students are encouraged to find their own way of creating outstanding features.
 
 
