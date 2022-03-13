@@ -24,17 +24,20 @@ If you cannot complete the weeks assignments in the scheduled week for an accept
 # App Marking
 ## Marking Criteria
 For each of the Apps students will be awarded by their tutor marks for each of the following developmental areas
-1. **Functionality:** which of the features work?
-2. **Testing:** how well have the features been tested?
-3. **Coding:** The quality of the code written.
-4. **Documentation:** requirements, analysis, design, testing and evaluation
+1. **Testing:** which of the features have been tested and work?
+2. **Coding:** The quality of the code written.
+3. **Documentation:** of requirements, analysis, design, testing and evaluation
 
-![Marks Summary](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Marking4.jpg)
+The mark for Testing is the most important in line with the Agile Principles.  The software deliver functionality and must work!  If only half of the features for the the app have been code and work, then the maximum mark for that week will be limited to 50%.  
 
-The mark for functionality is the most important in line with the Agile Principles.  The software must work!  If only half of the features for that week work, then the maximum mark for that week will be limited to 50%.  
-In App01 the testing will be worth 60% and the Code quality worth 40% as there is very little coding.
+As an example the student only got 76% of the features to work, completed only half their documentation, but did not comment their code or define constants, the overall mark could be 62%.
 
-As an example the student only got 50% of the features to work, made a couple of quality mistakes, and did well in testing.  The overall mark could be 43%.
+| Criteria | Mark | Weighting |
+|-------|-------|-------|
+| Testing | 76%  |  35% |
+| Documentation | 49% | 30% |
+| Code Quality | 60% | 35% |
+| FINAL MARK | 62% | 100% |
 
 Students must raise any issues over marking with their tutor during the weekly lessons.  Tutors can make mistakes, but usually the tutor will be able to explain why your marks are not as high as you would like.
 
