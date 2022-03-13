@@ -81,13 +81,4 @@ We also do not want **WET Solutions** where WET stands for:-
 * We enjoy typing
 * Waste everyone's time
 * Write everything twice
-
-## Quality Marking
-
-If you have 34 or more points for issues then the mark will be zero, if you have no issues the mark is 100%.  Issues can be corrected up to the final deadline for the module.  Your tutor will point out any issues they see when you show your code.
-
-![Final mark](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Quality-2.jpg)
-
-You can request your tutor to mark your work in a lesson or by email, then your tutor will record that your code quality has been reviewed, and if you make any changes you must inform your tutor to adjust the mark.  
-
-As you are just starting to program and will not understand all these issues, they will be phased in gradually.  
+ 
