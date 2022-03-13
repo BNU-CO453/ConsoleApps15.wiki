@@ -1,4 +1,4 @@
-# Marking Functionality
+# Marking Feature Testing
 The list of required features that need testing for each application are specified as a list of user requirements, see for example     
 
 [App01 Distance Converter](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Features%20Tested.png).    
