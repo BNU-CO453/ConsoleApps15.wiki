@@ -17,4 +17,4 @@ Microsoft have produced tutorials to guide people developing web applications wi
 [Getting Started with ASP.NET Core MVC](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-6.0&tabs=visual-studio)     
 [Getting Started with ASP.NET Core Razor Pages](https://docs.microsoft.com/en-us/aspnet/core/tutorials/razor-pages/razor-pages-start?view=aspnetcore-6.0&tabs=visual-studio)      
 
-![Getting Started Tutorial]()
+![Getting Started Tutorial](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/ASPNet%20Core%20Tutorials.png)
