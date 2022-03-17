@@ -18,7 +18,7 @@
 
 ### CO453 Resources
 [Visual Studio 2022](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Studio-2022)    
-[Visual Studio on MaxOS](https://github.com/BNU-CO453/ConsoleApps15/wiki/Mac-Visual-Studio)     
+[Visual Studio on MacOS](https://github.com/BNU-CO453/ConsoleApps15/wiki/Mac-Visual-Studio)     
 [Visual Studio Code](https://github.com/BNU-CO453/ConsoleApps15/wiki/Visual-Studio-Code)    
 [Example Home Page](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)    
 [Wiki Documentation](https://github.com/BNU-CO453/ConsoleApps15/wiki/Wiki-Documentation)    
