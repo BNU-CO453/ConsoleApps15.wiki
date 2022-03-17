@@ -1,5 +1,5 @@
 # Visual Studio on Mac OS
-Visual Studio can be installed on the Mac, but there are a large number of differences.  this page lists some YouTube videos that have been found to be helpful.
+Visual Studio can be installed on the Mac, but there are a large number of differences.  this page lists some YouTube videos that have been found to be helpful.  This first video uses a Blazor project instead of Razor Pages or MVC, but it works in a similar way to the other two.  Only the first half of the video is worth watching, up to the point where you have your CRUD pages to edit, delete and create Movies.
 
 [Working with ASP.NET Core on MacOS](https://www.youtube.com/watch?v=4ktm5PTfgFs&ab_channel=MicrosoftVisualStudio)
 
