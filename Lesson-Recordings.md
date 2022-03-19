@@ -2,6 +2,7 @@ Each week the best lesson led by Nick and the best lesson led by Derek will be p
 There are 4 lessons per week, and the lesson posted by each tutor may vary from week to week.
 
 ## 2022 Lesson Recordings
+[Week 6 Derek: Creating a Student Database with Razor Pages 5.0](https://youtu.be/_t49Hv4ZVc8)      
 [Week 6 Derek: Debugging an example of App03 Student Grades](https://youtu.be/vNPCORitXCI)
 
 [Week 5 Derek: Assessment & Marking Procedures](https://youtu.be/znPqJVSCbXI)     
