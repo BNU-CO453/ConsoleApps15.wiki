@@ -22,10 +22,9 @@ The user can:-
 6. Remove a particular post.
 7. Add comments to a particular post.
 8. Like and unlike a particular post.
-9. Display all the posts for a date/time period (will have to be minutes in the console app)
 ## Outstanding Features
-10. Web Version or Web Front End
-11. Save posts in a database
+9. Web Version or Web Front End
+10. Save posts in a database
 ## Design
 ### UML: Use Case Diagram (16 marks)
 *to be inserted by the student*
