@@ -12,24 +12,26 @@ or
 [ App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)
    
 ![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
-# Basic General Requirements
-*The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
+# General Game Requirements
+*The student must remove these general features and replace them with a specific game summary and list of proposed specific game features to gain the marks.  The deadline is Week 11*
 
 The game must contain the following basic general features
+## Basic Features
 1. The player can move a character around the screen to accomplish some objective.
 2. Other moving objects/characters will try to stop the player accomplishing their objective.
-2. As the player proceeds their score can be increased by certain acts.
-3. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
-4. There should be graphical setting or background for the game.
+3. As the player proceeds their score can be increased by certain acts.
+4. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
+5. There should be graphical setting or background for the game.
 
-# General Advanced Features
-5. The game contains fixed objects such as walls, trees, rocks.
-6. The game should contain collision detection between the player object and other objects
-7. Some of the moving characters are animated.
-8. The game contains projectiles
-9. The game can spawn enemies
-10. The game contains sound effects
-11. The game contains music
+## Advanced Features
+6. The game contains fixed objects such as walls, trees, rocks.
+7. The game should contain collision detection between the player object and other objects
+8. Some of the moving characters are animated.
+9. The game contains projectiles
+10. The game can spawn enemies
+## Outstanding Features
+11. The game contains sound effects
+12. The game contains music
 
 # Game Use Case Diagram (20 Marks)
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
