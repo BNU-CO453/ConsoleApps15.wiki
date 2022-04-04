@@ -2,7 +2,8 @@ Each week the best lesson led by Nick and the best lesson led by Derek will be p
 There are 4 lessons per week, and the lesson posted by each tutor may vary from week to week.
 
 ## 2022 Lesson Recordings
-[Week 9 Derek: Starting App05 with MonoGame](https://youtu.be/XZVYqj3cVZo)
+[Week 9 Derek: Morning, Starting App05 with MonoGame](https://youtu.be/zLd9EOwiUwM)     
+[Week 9 Derek: Afternoon, Starting App05 with MonoGame](https://youtu.be/XZVYqj3cVZo)
 
 [Week 7 Derek: Starting App04 by Adding Inheritance](https://youtu.be/VzQsB_DYMRw)      
 
