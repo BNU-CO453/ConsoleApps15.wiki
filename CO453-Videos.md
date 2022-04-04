@@ -55,4 +55,4 @@ In the lesson students are expected to extend App01 to stage 2 before next weeks
 ## Last Years RPS Game
 | Video | Time | Topics Covered |
 | ---- | :----: | ---- |
-| [App05 RPS Game ](https://youtu.be/PK9niCjEwIc) | 39 mins |  MVC Design Pattern |
+| [App06 Rock-Paper-Scissors Game ](https://youtu.be/PK9niCjEwIc) | 39 mins |  Console Game |
