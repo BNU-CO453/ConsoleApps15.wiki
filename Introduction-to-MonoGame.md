@@ -18,7 +18,8 @@ Tutorial 009: Collision Detection - NOT THE BEST WAY (use Rectangle.Intersects(O
 [Tutorial 012: Interface Buttons](https://www.youtube.com/watch?v=lcrgj26G5Hg&list=PLV27bZtgVIJqoeHrQq6Mt_S1-Fvq_zzGZ&index=12&ab_channel=Oyyou)     
 # Resources
 The following links can be useful in getting started in [MonoGame](https://www.monogame.net/)
-1. [MonoGame Getting Started Documentation](https://docs.monogame.net/articles/getting_started/0_getting_started.html)
+1. [MonoGame Getting Started Documentation](https://docs.monogame.net/articles/getting_started/0_getting_started.html)     
+1. [Getting Started with MonoGame Using the Command Line](https://www.youtube.com/watch?v=MOcZriFLt7c&ab_channel=TheDarksideofMonoGame)    
 2. [Microsoft XnaFramework API](https://docs.monogame.net/api/Microsoft.Xna.Framework.html)
 2. [Is MonoGame Right for You? An indepth guide to MonoGame](https://www.gamesindustry.biz/articles/2020-01-16-what-is-the-best-game-engine-is-monogame-the-right-game-engine-for-you)
 3. [Udemy Course: MonoGame Introduction to C# Game Programming](https://www.udemy.com/course/monogame/)     
