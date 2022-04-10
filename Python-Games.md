@@ -2,6 +2,7 @@
 
 ## Installing Python and PyGames
 [Installing Python and PyGame on Windows](https://www.youtube.com/watch?v=EKjALzLLgVs&ab_channel=ProgrammingKnowledge2)     
+[Installing Python and PyGame on Mac OS](https://www.youtube.com/watch?v=6ajXAqsJ24w&ab_channel=superbanana908)
 
 Once installed, I had no difficulty in staring my first Python game using Visual Studio Code with the Python for VS Code extension installed.
 
