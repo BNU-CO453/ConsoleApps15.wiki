@@ -1,5 +1,18 @@
 # Developing Games Using Python
+
 ## Installing Python and PyGames
+
 ## PyGame Tutorial Series
+I have only just started this series, but the seem ok, in that they are relatively short, and the topics covered
+fit in well with the game requirements for App05.  So if you want to learn Python have a go!
+
 [Tutorial 1: Basic Movement and KeyPress](https://www.youtube.com/watch?v=i6xMBig-pP4&list=PLzMcBGfZo4-lp3jAExUCewBfMx3UZFkh5&index=1&ab_channel=TechWithTim)     
 [Tutorial 2: Jumping and Boundaries](https://www.youtube.com/watch?v=2-DNswzCkqk&list=PLzMcBGfZo4-lp3jAExUCewBfMx3UZFkh5&index=2&ab_channel=TechWithTim)     
+[Tutorial 3: Character Animation & Sprites]()    
+[Tutorial 4: Optimisation and OOPs]()    
+[Tutorial 5: Projectiles]()    
+[Tutorial 6: Enemies]()    
+[Tutorial 7: Collision and Hit Boxes]()    
+[Tutorial 8: Scoring & Health Bars]()    
+[Tutorial 9: Sound Effects & Music]()     
+[Tutorial 10: Finishing Touches & Next Steps]()
