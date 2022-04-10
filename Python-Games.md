@@ -1,6 +1,7 @@
 # Developing Games Using Python
 
 ## Installing Python and PyGames
+[Installing Python and PyGame on Windows](https://www.youtube.com/watch?v=EKjALzLLgVs&ab_channel=ProgrammingKnowledge2)
 
 ## PyGame Tutorial Series
 I have only just started this series, but the seem ok, in that they are relatively short, and the topics covered
