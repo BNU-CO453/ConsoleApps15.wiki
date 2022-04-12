@@ -30,5 +30,6 @@ fit in well with the game requirements for App05.  So if you want to learn Pytho
 
 [Python Best Practices – Every Python Developer Must Know](https://data-flair.training/blogs/python-best-practices/)
 
-The following website is full of tips on using Python in the best way      
+The following website is full of tips on using Python in the best way   
+   
 [Python Best Practices Tips and Tricks](https://medium.com/pythonland/30-python-best-practices-tips-and-tricks-19172564f9c)
