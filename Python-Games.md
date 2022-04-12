@@ -23,8 +23,9 @@ fit in well with the game requirements for App05.  So if you want to learn Pytho
 
 ## Python Best Practices
 
-Naming conventions in Python are very different to Java and C#.  Most variables and methods are in lowercase
-with an underbar__used to separate multiple words in a name.  Also variables in the module are not available insode
-any added functions if they have not been declared as global
+1. Naming conventions in Python are very different to Java and C#.  
+2. Most variables and methods are in lowercase with an underbar__used to separate multiple words in a name.  
+3. Variables in the module are not available inside any added functions if they have not been declared as global
+4. Indentation is mandatory (in methods, loops and if statements for example)
 
 [Python Best Practices – Every Python Developer Must Know](https://data-flair.training/blogs/python-best-practices/)
