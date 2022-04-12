@@ -20,3 +20,9 @@ fit in well with the game requirements for App05.  So if you want to learn Pytho
 [Tutorial 8: Scoring & Health Bars]()    
 [Tutorial 9: Sound Effects & Music]()     
 [Tutorial 10: Finishing Touches & Next Steps]()
+
+## Python Best Practices
+Naming conventions in Python are very different to Java and C#.  Most variables and methods are in lowercase
+with an underbar__used to separate multiple words in a name.  Also variables in the module are not available insode
+any added functions if they have not been declared as global
+[Python Best Practices – Every Python Developer Must Know](https://data-flair.training/blogs/python-best-practices/)
