@@ -7,7 +7,10 @@ You may need to install Git to use Git inside VS-Code
 
 Visual Studio Code on the other hand is a much smaller application and can be used as an alternative.
 
-[This Video shows you how to create a new console project using Visual Studio Code](https://www.youtube.com/watch?v=a6WPeTG1QEk&ab_channel=Jayanam)     
+## Useful Videos
+[Setting Up Visual Studio Code 2022](https://www.youtube.com/watch?v=fJEbVCrEMSE&t=397s&ab_channel=codeSTACKr)    
+
+[Create a new console project using Visual Studio Code](https://www.youtube.com/watch?v=a6WPeTG1QEk&ab_channel=Jayanam)     
 
 [This video contains a lot more detail](https://www.youtube.com/watch?v=r5dtl9Uq9V0&ab_channel=IAmTimCorey)
 
