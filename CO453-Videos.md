@@ -2,7 +2,7 @@
 1. [Git & GitHub Videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/Git-and-GitHub)
 2. [Creating Wiki Documentation](https://youtu.be/ivXhbH1eZus)
 2. [Introduction to Visual Paradigm](https://youtu.be/_eiKjYQ99ZM)
-3. [Visual Studio 2019](https://youtu.be/4iV0PMCs5RU)
+3. [Visual Studio (Use VS 2022, but this lecture is based on VS2019](https://youtu.be/4iV0PMCs5RU)
 # Pre-Lesson Videos
 ## Week 1 Videos: App01 Distance Converter Stage 1
 Ideally student should come to the lesson in week one have started App01 and have completed to Stage 1 before the lesson starts.    
