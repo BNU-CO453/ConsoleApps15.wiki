@@ -14,3 +14,5 @@ Visual Studio Code on the other hand is a much smaller application and can be us
 4. [How to run the program from the user interface](https://www.youtube.com/watch?v=mZ9nCLJg4hQ&ab_channel=Advellerd)
 5. [How to Clone and use the starting repository for CO453 in Visual Studio Code]()
 6. [Get Started with VS Code using C# and .NET Core on MacOS﻿](https://youtu.be/LXxjCNfd5b4)
+7. [Visual Studio Code for C# Developers | .NET Conf 2022](https://www.youtube.com/watch?v=fuBi4d7k1-M&ab_channel=dotnet)
+8. [How to Run C# in VSCode (Compile, Debug, and Create a Project)](https://www.youtube.com/watch?v=DAsyjpqhDp4&ab_channel=TravisMedia)
