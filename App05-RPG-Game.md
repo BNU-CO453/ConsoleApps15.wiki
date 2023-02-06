@@ -33,27 +33,34 @@ The game must be based on an Object-Oriented approach using at least three class
 8. Some of the moving characters are animated.
 9. The game contains projectiles
 10. The game can spawn enemies
-## Outstanding Features
-11. The game contains sound effects
-12. The game contains music
 
-# Game Use Case Diagram (20 Marks)
+## Outstanding Features
+11. The game contains sound effects and music
+12. The game demonstrates outstanding game play
+
+# Game Analysis & Design
+## Game Use Case Diagram 
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
-# Use Case Descriptions (20 Marks)
+
+## Use Case Descriptions 
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
-# Game Class Diagram (10 marks)
+
+## Game Class Diagram 
 *Game Class and Controllers: This must be reverse engineered after coding is completed*
-# Game Class Diagram (10 marks)
+
+## Game Class Diagram 
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
+
 # Game Testing
 ## Example Finished Game
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
-## Screen Shots (16 Marks)
-*At least 4 screen shots Game start, middle and ending (win and lose)*
-## Game Walkthrough (46 Marks awarded in Testing)
+
+## Screen Shots
+*At least 4 screen shots Game start, middle and end
 *A live demonstration or video of winning the game*
-*An live demonstration or video example of loosing the game*
-# Evaluation (20 Marks)
+*A live demonstration or video example of loosing the game*
+
+# Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
 2. Improvement, Extension or limitation
