@@ -7,10 +7,9 @@ If you are working on a Mac with IOS please watch the first 7 minutes of [Gettin
 
 [Please watch the following YouTube Video Series over the Easter Break](https://github.com/BNU-CO453/ConsoleApps15/wiki/Introduction-to-MonoGame)     
 
-Take a copy if this wiki page and come back from Easter with a selected game outline including a general description of the game and a list of specific features that match the original user requirements.   You can start the game from scratch with a new MonogGame project (see the videos for week 9) or take a copy of this 
-[ App05 MonoGame Template created by Derek and Andrei by clicking on the **Use this Template** Button](https://github.com/BNU-CO453/App05MonoGame) 
-or    
-[ App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)      
+Take a copy if this wiki page and come back from Easter with a selected game outline including a general description of the game and a list of specific features that match the original user requirements.   You can start the game from scratch with a new MonogGame project (see the videos for week 9) or take a copy of this       
+[App05 MonoGame Template created by Derek and Andrei by clicking on the **Use this Template** Button](https://github.com/BNU-CO453/App05MonoGame) or     
+[App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)      
 [Blank MonoGame using OpenGL for Mac and Windows](https://github.com/BNU-CO453/MonoGameOpenGL.git)
    
 ![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
