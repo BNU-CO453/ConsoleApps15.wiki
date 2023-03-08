@@ -9,6 +9,13 @@
 The following article is a good guide to the main elements of best practice in writing code.  The recommended indentation used for CO452 and CO453 is style 2.  
   
 [Top 15+ Best Practices for Writing Super Readable Code](https://code.tutsplus.com/tutorials/top-15-best-practices-for-writing-super-readable-code--net-8118)
+
+Robert C. Martin has written a series regarded as an expert in thus field and has written
+* Clean Code 2009
+* The Clean Coder 2011
+* Clean Architecture 2018
+* Software Craftmanship 2015
+
 ## Naming Conventions
 1. [Capitalisation Conventions](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions)
 2. [General Naming Conventions](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/general-naming-conventions)
