@@ -10,7 +10,7 @@ The following article is a good guide to the main elements of best practice in w
   
 [Top 15+ Best Practices for Writing Super Readable Code](https://code.tutsplus.com/tutorials/top-15-best-practices-for-writing-super-readable-code--net-8118)
 
-Robert C. Martin has written a series regarded as an expert in this field and has written
+Robert C. Martin has written a series of books regarded as an expert in this field and has written
 * Clean Code 2009
 * The Clean Coder 2011
 * Clean Architecture 2018
