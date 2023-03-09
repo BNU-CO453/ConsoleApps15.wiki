@@ -26,3 +26,7 @@ This video demonstrates the safer way of merging changes from different collabor
 * Add an **issue** whenever you spot something you think is wrong, or something that can be done better
 * Team members only **push up** those commits once they compile and they have been tested.
 * Alternatively create a new **branch**, push and create a **pull request**.
+
+# Creating a Github Profile
+[Create an Awsome GitHub Profile Page](https://www.google.com/search?q=how+to+create+a+good+github+profile&rlz=1C1ONGR_enGB1017GB1017&oq=how+to+geate+a+great+github+&aqs=chrome.1.69i57j0i22i30l2j0i390l3.17931j0j4&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:88486c1c,vid:9c5xweuO2DA)    
+[My GitHub Profile Page]()
