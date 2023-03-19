@@ -12,6 +12,8 @@ You can if you wish create a web only version (NO CONSOLE APP) which would also 
 
 You must add any images to an **images** folder (the hmtl naming convention folder names start with lower case letters) inside of the wwwroot folder.  There is no need to add code for users to upload image files.  Although that is an extension that would be needed for a full featured application.
 ## Basic Features
+The application must be re-factored to use inheritance in order to avoid unecessary code duplication.
+
 The user can:-
 1. Add a message Post to the list of posts.
 2. Add a photo or image Post to the list of posts.
