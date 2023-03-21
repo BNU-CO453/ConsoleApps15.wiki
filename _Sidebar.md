@@ -1,7 +1,6 @@
 ## CO453 Module Index
 [Module Scheme 2022](https://github.com/BNU-CO453/ConsoleApps15/wiki/Home)    
 [Pre-Lesson Videos](https://github.com/BNU-CO453/ConsoleApps15/wiki/CO453-Videos)    
-[Online Sessions 2022](https://github.com/BNU-CO453/ConsoleApps15/wiki/Online-Session-Links)   
 [Lesson Recordings 2022](https://github.com/BNU-CO453/ConsoleApps15/wiki/Lesson-Recordings)              
 [BlackBoard Submission](https://github.com/BNU-CO453/ConsoleApps15/wiki/BlackBoard)     
 [Developer Survey](https://github.com/BNU-CO453/ConsoleApps15/wiki/Stack-Overflow-Survey-2019-2020)     
