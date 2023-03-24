@@ -10,6 +10,8 @@ If you wish to create a Web version of this app using ASP.NET Core then YOU MUST
 
 You can if you wish create a web only version (NO CONSOLE APP) which would also count as your extension of the requirements worth around 15% of the marks.  The **Post**, **PhotoPost** and  **MessagePost** classes would form the **Model**, the **Controllers** and **Views** would form the NetworkApp and the **NewsPost** classes. 
 
+[A Partial Refactor to include Inheritance ](https://github.com/BNU-CO453/ConsoleAppAnswer)
+
 You must add any images to an **images** folder (the hmtl naming convention folder names start with lower case letters) inside of the wwwroot folder.  There is no need to add code for users to upload image files.  Although that is an extension that would be needed for a full featured application.
 ## Basic Features
 The application must be re-factored to use inheritance in order to avoid unecessary code duplication as shown in the class diagram.
