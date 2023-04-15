@@ -1,4 +1,4 @@
-# Coin Chase Game
+# App05: Coin Chase Game
 ## Description
 The object of this game is for the player to collect as many coins as possible before their energy runs out.  The players energy is descreased by every move they make.  An enemy character moves around and if the enemy collides with the player a life is lost.  If the player looses three lives they have lost the game.
 ## Features
