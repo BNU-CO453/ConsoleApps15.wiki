@@ -5,7 +5,6 @@
 [BlackBoard Submission](https://github.com/BNU-CO453/ConsoleApps15/wiki/BlackBoard)     
 [Developer Survey](https://github.com/BNU-CO453/ConsoleApps15/wiki/Stack-Overflow-Survey-2019-2020)     
 [Student Surveys 2021](https://github.com/BNU-CO453/ConsoleApps15/wiki/Student-Surveys)
-
 ## Console/Web Apps
 [App01 Distance Converter](https://github.com/BNU-CO453/ConsoleApps15/wiki/App01-Distance-Converter)   
 [App02 BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02-BMI-Calculator)   
@@ -13,7 +12,6 @@
 [App04 Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04-Social-Network)    
 
 [ChatGPT App02](https://github.com/BNU-CO453/ConsoleApps15/wiki/ChatGPT-App02)
-
 ## MonoGame App
 [App05 RPG Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05-RPG-Game)   
 [Example Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/Coin-Chase)
