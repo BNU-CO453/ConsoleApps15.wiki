@@ -3,7 +3,7 @@ You might want to view this video that shows how ChatGPT can help you learn a pr
 
 [How to learn to code FAST using ChatGPT (it's a game changer seriously)](https://www.youtube.com/watch?v=VznoKyh6AXs&t=1003s&ab_channel=TinaHuang)
 
-## My question to CharGPT
+## My question to ChatGPT
 ![ChatGPT](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/ChatGPT_BMI.jpg)
 
 ~~~cs
