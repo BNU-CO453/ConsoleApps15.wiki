@@ -13,6 +13,8 @@
 [App04 Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/App04-Social-Network)  
 ## MonoGame App
 [App05 RPG Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App05-RPG-Game)   
+[Example Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/Coin-Chase)
+
 ## Alternative App05
 [App06 R-P-S Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/App06-RPS-Game)  
 
