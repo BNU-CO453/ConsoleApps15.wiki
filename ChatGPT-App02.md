@@ -6,6 +6,7 @@ You might want to view this video that shows how ChatGPT can help you learn a pr
 ## My question to ChatGPT
 ![ChatGPT](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/ChatGPT_BMI.jpg)
 
+## Full Code Produced
 ~~~cs
 using System;
 
