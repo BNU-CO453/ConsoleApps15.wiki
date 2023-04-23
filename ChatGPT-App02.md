@@ -76,3 +76,5 @@ namespace BMICalculator
     }
 }
 ~~~
+
+[ChatGPT4 and Blazor Web Assembly Apps](https://www.youtube.com/watch?v=fFMr3lFW81Q&ab_channel=PatrickGod)
