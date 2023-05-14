@@ -1,4 +1,6 @@
 # Coding Guide for C#
+[How Principled Coders Outperform the Competition](https://www.youtube.com/watch?v=q1qKv5TBaOA&ab_channel=Coderized)
+
 <img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BestPractice.jpg" width="600" />
 
 ## C# Guides
