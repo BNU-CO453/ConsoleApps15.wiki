@@ -26,7 +26,7 @@ Robert C. Martin regarded as an expert in this field has written a series of boo
 5. [Names of Parameters](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-parameters)
 ## Architectural Principles
 [Architectural Principles](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles)     
-[SOLID (5 Object-Oriented Principles)](https://www.freecodecamp.org/news/solid-principles-explained-in-plain-english/)
+[SOLID: 5 Object-Oriented Principles](https://www.freecodecamp.org/news/solid-principles-explained-in-plain-english/)
 
 ## Refactoring
 1. [Refactoring Guru](https://refactoring.guru/refactoring)     
