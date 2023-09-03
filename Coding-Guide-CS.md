@@ -15,7 +15,7 @@ The following article is a good guide to the main elements of best practice in w
 Robert C. Martin regarded as an expert in this field has written a series of books:-
 * Clean Code 2009
 * The Clean Coder 2011
-* Clean Architecture 2018
+* [Clean Architecture 2018](https://www.amazon.co.uk/Clean-Architecture-Craftsmans-Software-Structure-ebook/dp/B075LRM681/ref=sr_1_1?crid=3291SEP103X0H&keywords=bob+c+martin&qid=1693736230&s=books&sprefix=bob+c+martin%2Cstripbooks%2C67&sr=1-1)
 * Software Craftmanship 2015
 
 ## Naming Conventions
